@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27",
+ "updated": "2026-11-30",
  "competitions": [
   {
    "id": "mlh-12-ugahacks-com",
@@ -67,6 +67,29 @@
     {
      "name": "MLH",
      "url": "https://connect.events.workday.com/aiaf"
+    }
+   ]
+  },
+  {
+   "id": "mlh-cuhack-it",
+   "name": "CUhackit",
+   "organizer": "MLH 认证",
+   "official_url": "https://cuhack.it/",
+   "type": "黑客松",
+   "tags": [
+    "MLH",
+    "国际"
+   ],
+   "city": "Clemson, US",
+   "prize": null,
+   "start": "2027-02-20",
+   "deadline": null,
+   "end": "2027-02-21",
+   "description": "MLH（Major League Hacking）官方认证黑客松，报名时间以官网为准。",
+   "sources": [
+    {
+     "name": "MLH",
+     "url": "https://cuhack.it/"
     }
    ]
   },
@@ -186,29 +209,6 @@
    ]
   },
   {
-   "id": "mlh-hackeps-dev",
-   "name": "HackEPS",
-   "organizer": "MLH 认证",
-   "official_url": "https://hackeps.dev/",
-   "type": "黑客松",
-   "tags": [
-    "MLH",
-    "国际"
-   ],
-   "city": "Lleida, ES",
-   "prize": null,
-   "start": "2026-11-28",
-   "deadline": null,
-   "end": "2026-11-29",
-   "description": "MLH（Major League Hacking）官方认证黑客松，报名时间以官网为准。",
-   "sources": [
-    {
-     "name": "MLH",
-     "url": "https://hackeps.dev/"
-    }
-   ]
-  },
-  {
    "id": "mlh-hackkstate-tech",
    "name": "Hack Cats",
    "organizer": "MLH 认证",
@@ -251,29 +251,6 @@
     {
      "name": "MLH",
      "url": "https://hackncstate.org/"
-    }
-   ]
-  },
-  {
-   "id": "mlh-hacksheffield-uk",
-   "name": "HackSheffield11",
-   "organizer": "MLH 认证",
-   "official_url": "https://hacksheffield.uk",
-   "type": "黑客松",
-   "tags": [
-    "MLH",
-    "国际"
-   ],
-   "city": "Sheffield, GB",
-   "prize": null,
-   "start": "2026-11-28",
-   "deadline": null,
-   "end": "2026-11-29",
-   "description": "MLH（Major League Hacking）官方认证黑客松，报名时间以官网为准。",
-   "sources": [
-    {
-     "name": "MLH",
-     "url": "https://hacksheffield.uk"
     }
    ]
   },
@@ -366,6 +343,29 @@
     {
      "name": "MLH",
      "url": "https://nwhacks.io/"
+    }
+   ]
+  },
+  {
+   "id": "mlh-sfhacks-io",
+   "name": "SF Hacks",
+   "organizer": "MLH 认证",
+   "official_url": "https://sfhacks.io",
+   "type": "黑客松",
+   "tags": [
+    "MLH",
+    "国际"
+   ],
+   "city": "San Francisco, US",
+   "prize": null,
+   "start": "2027-02-19",
+   "deadline": null,
+   "end": "2027-02-21",
+   "description": "MLH（Major League Hacking）官方认证黑客松，报名时间以官网为准。",
+   "sources": [
+    {
+     "name": "MLH",
+     "url": "https://sfhacks.io"
     }
    ]
   },
