@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-12-01",
  "competitions": [
   {
    "id": "mlc-hub-crunchdao-com-competitions-datacrunch-2",
@@ -40,54 +40,6 @@
    "deadline": "2026-11-15",
    "end": "2026-12-05",
    "description": "Codabench 平台赛事",
-   "sources": [
-    {
-     "name": "ML Contests",
-     "url": "https://mlcontests.com/"
-    }
-   ]
-  },
-  {
-   "id": "mlc-www-codabench-org-competitions-18135",
-   "name": "Human-Aware Vision-and-Language Navigation",
-   "organizer": "Codabench",
-   "official_url": "https://www.codabench.org/competitions/18135/",
-   "type": "数据算法赛",
-   "tags": [
-    "Codabench",
-    "NeurIPS RoboPAD Workshop",
-    "国际"
-   ],
-   "city": "线上",
-   "prize": null,
-   "start": "2026-10-15",
-   "deadline": "2026-11-30",
-   "end": "2026-11-30",
-   "description": "Codabench 平台赛事 （NeurIPS RoboPAD Workshop 竞赛赛道）",
-   "sources": [
-    {
-     "name": "ML Contests",
-     "url": "https://mlcontests.com/"
-    }
-   ]
-  },
-  {
-   "id": "mlc-www-codabench-org-competitions-18333",
-   "name": "SafeDrive-VLA: Towards Safety in Autonomous Driving",
-   "organizer": "Codabench",
-   "official_url": "https://www.codabench.org/competitions/18333/",
-   "type": "数据算法赛",
-   "tags": [
-    "Codabench",
-    "NeurIPS RoboPAD Workshop",
-    "国际"
-   ],
-   "city": "线上",
-   "prize": null,
-   "start": "2026-10-15",
-   "deadline": "2026-11-30",
-   "end": "2026-11-30",
-   "description": "Codabench 平台赛事 （NeurIPS RoboPAD Workshop 竞赛赛道）",
    "sources": [
     {
      "name": "ML Contests",
@@ -204,29 +156,6 @@
    "deadline": "2027-01-13",
    "end": "2027-01-20",
    "description": "Kaggle 平台赛事",
-   "sources": [
-    {
-     "name": "ML Contests",
-     "url": "https://mlcontests.com/"
-    }
-   ]
-  },
-  {
-   "id": "mlc-www-kaggle-com-competitions-memecoins-pump-or-dump",
-   "name": "Predict Memecoin Pumps from On-Chain Launch Data",
-   "organizer": "Dmitry Dryomov",
-   "official_url": "https://www.kaggle.com/competitions/memecoins-pump-or-dump",
-   "type": "数据算法赛",
-   "tags": [
-    "Kaggle",
-    "国际"
-   ],
-   "city": "线上",
-   "prize": "$5,000",
-   "start": "2026-09-27",
-   "deadline": "2026-11-30",
-   "end": "2026-11-30",
-   "description": "Kaggle 平台赛事 Solana pump.fun launches: decide 60 seconds after a token migrates whether to buy and at what take-profit level, using the full on-chain trade tape. Metric is simulated PnL. Solutions are frozen on 1 Dec 2026; the final ranking is the sum of PnL over 14 unseen days (1-14 Dec 2026), with ",
    "sources": [
     {
      "name": "ML Contests",

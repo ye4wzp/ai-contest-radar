@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27",
+ "updated": "2026-12-01",
  "competitions": [
   {
    "id": "aibetas-103",
@@ -94,29 +94,6 @@
    ]
   },
   {
-   "id": "aibetas-639",
-   "name": "湖南青年AI短视频创作大赛",
-   "organizer": "中国移动通信集团湖南有限公司、芒果TV、咪咕数字传媒有限公司、湖南马栏山集团有限公司",
-   "official_url": "https://lego.mgtv.com/act/3_9_9/20261029hunanAInone.html?act_name=20261029hunanAInone&source=share_20261029hunanAInone",
-   "type": "AI创作赛",
-   "tags": [
-    "AI视频",
-    "AIGC"
-   ],
-   "city": null,
-   "prize": "最高30000元（税前）",
-   "start": null,
-   "deadline": "2026-11-30",
-   "end": null,
-   "description": "面向湖南省内AI创作者和AI内容制作企业征集1分钟以上AI短视频，设个人、企业两大赛道及四个创作方向。最高现金奖励3万元，2026年11月30日截止。",
-   "sources": [
-    {
-     "name": "AIBetas",
-     "url": "https://www.aibetas.com/aigc_events/hunan-youth-ai-short-video-competition-2026"
-    }
-   ]
-  },
-  {
    "id": "aibetas-641",
    "name": "“阳光下的红十字”河北省首届公益AI创作大赛作品征集启事",
    "organizer": "河北广播电视台新闻广播、河北省红十字会",
@@ -136,29 +113,6 @@
     {
      "name": "AIBetas",
      "url": "https://www.aibetas.com/aigc_events/641"
-    }
-   ]
-  },
-  {
-   "id": "aibetas-643",
-   "name": "伊春市丰林县首届AI创意视频大赛",
-   "organizer": "中共丰林县委宣传部、丰林县文体广电和旅游局、中国新闻社黑龙江分社、中新社（北京）国际传播集团有限公司黑龙江分公司",
-   "official_url": "https://mp.weixin.qq.com/s/CcAk7DUBFxjGGi-fWD_-0w",
-   "type": "AI创作赛",
-   "tags": [
-    "AI视频",
-    "AIGC"
-   ],
-   "city": null,
-   "prize": "最高30000元（公告未说明税务口径）",
-   "start": null,
-   "deadline": "2026-11-30",
-   "end": null,
-   "description": "面向全国个人及团队征集聚焦丰林冬季旅游资源与文旅活动的AI原创视频，AI生成内容比例须不低于70%。一等奖3万元，2026年11月30日截止。",
-   "sources": [
-    {
-     "name": "AIBetas",
-     "url": "https://www.aibetas.com/aigc_events/fenglin-county-ai-creative-video-competition-2026"
     }
    ]
   },
@@ -251,29 +205,6 @@
     {
      "name": "AIBetas",
      "url": "https://www.aibetas.com/aigc_events/weifang-aigc-video-competition-2026"
-    }
-   ]
-  },
-  {
-   "id": "aibetas-664",
-   "name": "「我要上跨年」2026—2027爱奇艺跨年晚会AI创作者征集",
-   "organizer": "爱奇艺",
-   "official_url": "https://nadoupro.iqiyi.com/hub/work/2313",
-   "type": "AI创作赛",
-   "tags": [
-    "AI视频",
-    "AIGC"
-   ],
-   "city": null,
-   "prize": "TOP1—10名各获人民币1万元（税前），不同作品可累计获奖",
-   "start": null,
-   "deadline": "2026-11-30",
-   "end": null,
-   "description": "爱奇艺跨年晚会通过纳逗Pro招募AI创作者，采用先报名、再创作模式，征集3—5分钟节目。TOP1—10名各获人民币1万元税前奖励；2026年11月30日报名截止，最终作品交付日期尚未公布。",
-   "sources": [
-    {
-     "name": "AIBetas",
-     "url": "https://www.aibetas.com/aigc_events/iqiyi-newyear-ai-creator-2026"
     }
    ]
   },

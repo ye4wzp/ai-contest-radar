@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "competitions": [
   {
    "id": "devpost-29135",
@@ -530,30 +530,6 @@
    ]
   },
   {
-   "id": "devpost-31775",
-   "name": "OBSCURA: Satellite AI Research Challenge",
-   "organizer": "BTAJI CREW",
-   "official_url": "https://obscura.devpost.com/",
-   "type": "黑客松",
-   "tags": [
-    "Devpost",
-    "国际"
-   ],
-   "city": "线上",
-   "prize": "$50",
-   "start": "2026-11-18",
-   "deadline": "2026-11-30",
-   "end": "2026-11-30",
-   "signup": "open",
-   "description": "Devpost 黑客松，主题：Education、Machine Learning/AI、Social Good",
-   "sources": [
-    {
-     "name": "Devpost",
-     "url": "https://devpost.com/hackathons"
-    }
-   ]
-  },
-  {
    "id": "devpost-31787",
    "name": "GenHacks",
    "organizer": "Shail & Sharaf",
@@ -570,54 +546,6 @@
    "end": "2026-12-26",
    "signup": "open",
    "description": "Devpost 黑客松，主题：Beginner Friendly、IoT、Machine Learning/AI",
-   "sources": [
-    {
-     "name": "Devpost",
-     "url": "https://devpost.com/hackathons"
-    }
-   ]
-  },
-  {
-   "id": "devpost-31789",
-   "name": "STEM2Connect AI Hackathon",
-   "organizer": "STEM2Connect",
-   "official_url": "https://stem2connect-online-hackathon.devpost.com/",
-   "type": "黑客松",
-   "tags": [
-    "Devpost",
-    "国际"
-   ],
-   "city": "线上",
-   "prize": null,
-   "start": "2026-10-17",
-   "deadline": "2026-11-29",
-   "end": "2026-11-29",
-   "signup": "open",
-   "description": "Devpost 黑客松，主题：Beginner Friendly、Education、Web",
-   "sources": [
-    {
-     "name": "Devpost",
-     "url": "https://devpost.com/hackathons"
-    }
-   ]
-  },
-  {
-   "id": "devpost-31808",
-   "name": "#BuildHybridAI 2026",
-   "organizer": "Google",
-   "official_url": "https://firebasehybridaihackathon.devpost.com/",
-   "type": "黑客松",
-   "tags": [
-    "Devpost",
-    "国际"
-   ],
-   "city": "线上",
-   "prize": "$30,000",
-   "start": "2026-11-11",
-   "deadline": "2026-11-30",
-   "end": "2026-11-30",
-   "signup": "open",
-   "description": "Devpost 黑客松，主题：Machine Learning/AI、Mobile、Web",
    "sources": [
     {
      "name": "Devpost",
@@ -1166,8 +1094,8 @@
    "city": "线上",
    "prize": null,
    "start": "2026-11-19",
-   "deadline": "2026-11-30",
-   "end": "2026-11-30",
+   "deadline": "2026-12-04",
+   "end": "2026-12-04",
    "signup": "open",
    "description": "Devpost 黑客松，主题：Enterprise、Fintech、Productivity",
    "sources": [
@@ -1226,30 +1154,6 @@
    ]
   },
   {
-   "id": "devpost-32208",
-   "name": "Agents that act. Systems that answer.",
-   "organizer": "studentchakra",
-   "official_url": "https://accountable-agents.devpost.com/",
-   "type": "黑客松",
-   "tags": [
-    "Devpost",
-    "国际"
-   ],
-   "city": "线上",
-   "prize": null,
-   "start": "2026-11-28",
-   "deadline": "2026-12-01",
-   "end": "2026-12-01",
-   "signup": "open",
-   "description": "Devpost 黑客松，主题：Education、Machine Learning/AI、Open Ended",
-   "sources": [
-    {
-     "name": "Devpost",
-     "url": "https://devpost.com/hackathons"
-    }
-   ]
-  },
-  {
    "id": "devpost-32213",
    "name": "SunnyHacks Jan 2027",
    "organizer": "SunnyHacks",
@@ -1266,30 +1170,6 @@
    "end": "2027-02-01",
    "signup": "upcoming",
    "description": "Devpost 黑客松，主题：Beginner Friendly、Machine Learning/AI、Productivity",
-   "sources": [
-    {
-     "name": "Devpost",
-     "url": "https://devpost.com/hackathons"
-    }
-   ]
-  },
-  {
-   "id": "devpost-32222",
-   "name": "National Hackathon 2026: AWS Student Builder Group COMSATS Sahiwal × ILC×Devsinc",
-   "organizer": "AWS SBG COMSATS Sahiwal",
-   "official_url": "https://aws-sbg-cui-sahiwal-hack-2026.devpost.com/",
-   "type": "黑客松",
-   "tags": [
-    "Devpost",
-    "国际"
-   ],
-   "city": "线上",
-   "prize": null,
-   "start": "2026-11-26",
-   "deadline": "2026-11-30",
-   "end": "2026-11-30",
-   "signup": "open",
-   "description": "Devpost 黑客松，主题：Machine Learning/AI、Open Ended、Productivity",
    "sources": [
     {
      "name": "Devpost",
@@ -1360,7 +1240,7 @@
    "start": "2026-12-01",
    "deadline": "2026-12-07",
    "end": "2026-12-07",
-   "signup": "upcoming",
+   "signup": "open",
    "description": "Devpost 黑客松，主题：Machine Learning/AI、Open Ended、Web",
    "sources": [
     {
@@ -1458,6 +1338,78 @@
    "end": "2026-12-05",
    "signup": "upcoming",
    "description": "Devpost 黑客松，主题：Beginner Friendly、Education、Machine Learning/AI",
+   "sources": [
+    {
+     "name": "Devpost",
+     "url": "https://devpost.com/hackathons"
+    }
+   ]
+  },
+  {
+   "id": "devpost-32285",
+   "name": "AI for Humanity",
+   "organizer": "GlobalInnovationLeague",
+   "official_url": "https://ai-for-humanity.devpost.com/",
+   "type": "黑客松",
+   "tags": [
+    "Devpost",
+    "国际"
+   ],
+   "city": "线上",
+   "prize": null,
+   "start": "2026-12-20",
+   "deadline": "2026-12-27",
+   "end": "2026-12-27",
+   "signup": "upcoming",
+   "description": "Devpost 黑客松，主题：AR/VR、Beginner Friendly、Design",
+   "sources": [
+    {
+     "name": "Devpost",
+     "url": "https://devpost.com/hackathons"
+    }
+   ]
+  },
+  {
+   "id": "devpost-32289",
+   "name": "delete",
+   "organizer": "Build305",
+   "official_url": "https://lancerhacks-x-32289.devpost.com/",
+   "type": "黑客松",
+   "tags": [
+    "Devpost",
+    "国际"
+   ],
+   "city": "线上",
+   "prize": null,
+   "start": "2027-02-27",
+   "deadline": "2027-02-28",
+   "end": "2027-02-28",
+   "signup": "upcoming",
+   "description": "Devpost 黑客松，主题：Beginner Friendly、Machine Learning/AI、Open Ended",
+   "sources": [
+    {
+     "name": "Devpost",
+     "url": "https://devpost.com/hackathons"
+    }
+   ]
+  },
+  {
+   "id": "devpost-32290",
+   "name": "LancerHacks X",
+   "organizer": "Saint Francis High School",
+   "official_url": "https://lancerhacks-x-32290.devpost.com/",
+   "type": "黑客松",
+   "tags": [
+    "Devpost",
+    "国际"
+   ],
+   "city": "Mountain View, CA, USA",
+   "prize": null,
+   "start": "2027-02-27",
+   "deadline": "2027-02-28",
+   "end": "2027-02-28",
+   "signup": "upcoming",
+   "description": "Devpost 黑客松，主题：Beginner Friendly、Machine Learning/AI、Open Ended",
    "sources": [
     {
      "name": "Devpost",
