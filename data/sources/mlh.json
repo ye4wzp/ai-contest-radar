@@ -1,29 +1,6 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-02",
  "competitions": [
-  {
-   "id": "mlh-12-ugahacks-com",
-   "name": "UGAHacks",
-   "organizer": "MLH 认证",
-   "official_url": "https://12.ugahacks.com/",
-   "type": "黑客松",
-   "tags": [
-    "MLH",
-    "国际"
-   ],
-   "city": "Athens, US",
-   "prize": null,
-   "start": "2027-02-05",
-   "deadline": null,
-   "end": "2027-02-07",
-   "description": "MLH（Major League Hacking）官方认证黑客松，报名时间以官网为准。",
-   "sources": [
-    {
-     "name": "MLH",
-     "url": "https://12.ugahacks.com/"
-    }
-   ]
-  },
   {
    "id": "mlh-2027-uottahack-ca",
    "name": "uOttaHack 9",
@@ -44,6 +21,29 @@
     {
      "name": "MLH",
      "url": "https://2027.uottahack.ca/"
+    }
+   ]
+  },
+  {
+   "id": "mlh-code-4-change-com",
+   "name": "Code for Change",
+   "organizer": "MLH 认证",
+   "official_url": "https://code-4-change.com/",
+   "type": "黑客松",
+   "tags": [
+    "MLH",
+    "国际"
+   ],
+   "city": "Gainesville, US",
+   "prize": null,
+   "start": "2027-01-30",
+   "deadline": null,
+   "end": "2027-01-31",
+   "description": "MLH（Major League Hacking）官方认证黑客松，报名时间以官网为准。",
+   "sources": [
+    {
+     "name": "MLH",
+     "url": "https://code-4-change.com/"
     }
    ]
   },
@@ -71,25 +71,25 @@
    ]
   },
   {
-   "id": "mlh-cuhack-it",
-   "name": "CUhackit",
+   "id": "mlh-datahacks-ds3ucsd-com",
+   "name": "DataHacks",
    "organizer": "MLH 认证",
-   "official_url": "https://cuhack.it/",
+   "official_url": "https://datahacks.ds3ucsd.com",
    "type": "黑客松",
    "tags": [
     "MLH",
     "国际"
    ],
-   "city": "Clemson, US",
+   "city": "La Jolla, US",
    "prize": null,
-   "start": "2027-02-20",
+   "start": "2027-01-16",
    "deadline": null,
-   "end": "2027-02-21",
+   "end": "2027-01-17",
    "description": "MLH（Major League Hacking）官方认证黑客松，报名时间以官网为准。",
    "sources": [
     {
      "name": "MLH",
-     "url": "https://cuhack.it/"
+     "url": "https://datahacks.ds3ucsd.com"
     }
    ]
   },
@@ -232,29 +232,6 @@
    ]
   },
   {
-   "id": "mlh-hackncstate-org",
-   "name": "Hack_NCState",
-   "organizer": "MLH 认证",
-   "official_url": "https://hackncstate.org/",
-   "type": "黑客松",
-   "tags": [
-    "MLH",
-    "国际"
-   ],
-   "city": "Raleigh, US",
-   "prize": null,
-   "start": "2027-02-06",
-   "deadline": null,
-   "end": "2027-02-07",
-   "description": "MLH（Major League Hacking）官方认证黑客松，报名时间以官网为准。",
-   "sources": [
-    {
-     "name": "MLH",
-     "url": "https://hackncstate.org/"
-    }
-   ]
-  },
-  {
    "id": "mlh-hackville-io",
    "name": "Hackville 2027",
    "organizer": "MLH 认证",
@@ -278,48 +255,71 @@
    ]
   },
   {
-   "id": "mlh-innovateherhacks-org",
-   "name": "InnovateHer",
+   "id": "mlh-itstechnova-org",
+   "name": "TechNova",
    "organizer": "MLH 认证",
-   "official_url": "https://innovateherhacks.org/",
+   "official_url": "https://itstechnova.org/",
    "type": "黑客松",
    "tags": [
     "MLH",
     "国际"
    ],
-   "city": "West Lafayette, US",
+   "city": "Waterloo, CA",
    "prize": null,
-   "start": "2027-02-13",
+   "start": "2027-01-22",
    "deadline": null,
-   "end": "2027-02-14",
+   "end": "2027-01-24",
    "description": "MLH（Major League Hacking）官方认证黑客松，报名时间以官网为准。",
    "sources": [
     {
      "name": "MLH",
-     "url": "https://innovateherhacks.org/"
+     "url": "https://itstechnova.org/"
     }
    ]
   },
   {
-   "id": "mlh-makeuoft-ca",
-   "name": "MakeUofT",
+   "id": "mlh-leedshack-com",
+   "name": "LeedsHack 2027",
    "organizer": "MLH 认证",
-   "official_url": "http://makeuoft.ca/",
+   "official_url": "https://leedshack.com/",
    "type": "黑客松",
    "tags": [
     "MLH",
     "国际"
    ],
-   "city": "Toronto, CA",
+   "city": "Leeds, GB",
    "prize": null,
-   "start": "2027-02-13",
+   "start": "2027-01-30",
    "deadline": null,
-   "end": "2027-02-14",
+   "end": "2027-01-31",
    "description": "MLH（Major League Hacking）官方认证黑客松，报名时间以官网为准。",
    "sources": [
     {
      "name": "MLH",
-     "url": "http://makeuoft.ca/"
+     "url": "https://leedshack.com/"
+    }
+   ]
+  },
+  {
+   "id": "mlh-makeathon9-mlsctiet-com",
+   "name": "Makeathon 9.0",
+   "organizer": "MLH 认证",
+   "official_url": "https://makeathon9.mlsctiet.com/",
+   "type": "黑客松",
+   "tags": [
+    "MLH",
+    "国际"
+   ],
+   "city": "Patiala, IN",
+   "prize": null,
+   "start": "2027-01-30",
+   "deadline": null,
+   "end": "2027-01-31",
+   "description": "MLH（Major League Hacking）官方认证黑客松，报名时间以官网为准。",
+   "sources": [
+    {
+     "name": "MLH",
+     "url": "https://makeathon9.mlsctiet.com/"
     }
    ]
   },
@@ -347,25 +347,48 @@
    ]
   },
   {
-   "id": "mlh-sfhacks-io",
-   "name": "SF Hacks",
+   "id": "mlh-qhacks-io",
+   "name": "QHacks",
    "organizer": "MLH 认证",
-   "official_url": "https://sfhacks.io",
+   "official_url": "https://qhacks.io",
    "type": "黑客松",
    "tags": [
     "MLH",
     "国际"
    ],
-   "city": "San Francisco, US",
+   "city": "Kingston, CA",
    "prize": null,
-   "start": "2027-02-19",
+   "start": "2027-01-29",
    "deadline": null,
-   "end": "2027-02-21",
+   "end": "2027-01-31",
    "description": "MLH（Major League Hacking）官方认证黑客松，报名时间以官网为准。",
    "sources": [
     {
      "name": "MLH",
-     "url": "https://sfhacks.io"
+     "url": "https://qhacks.io"
+    }
+   ]
+  },
+  {
+   "id": "mlh-sbhacks-com",
+   "name": "SB Hacks XIII",
+   "organizer": "MLH 认证",
+   "official_url": "https://sbhacks.com/",
+   "type": "黑客松",
+   "tags": [
+    "MLH",
+    "国际"
+   ],
+   "city": "Isla Vista, US",
+   "prize": null,
+   "start": "2027-01-09",
+   "deadline": null,
+   "end": "2027-01-10",
+   "description": "MLH（Major League Hacking）官方认证黑客松，报名时间以官网为准。",
+   "sources": [
+    {
+     "name": "MLH",
+     "url": "https://sbhacks.com/"
     }
    ]
   },
@@ -527,29 +550,6 @@
     {
      "name": "MLH",
      "url": "https://www.shehacks.ca/"
-    }
-   ]
-  },
-  {
-   "id": "mlh-www-spartahack-com",
-   "name": "SpartaHack",
-   "organizer": "MLH 认证",
-   "official_url": "https://www.spartahack.com/",
-   "type": "黑客松",
-   "tags": [
-    "MLH",
-    "国际"
-   ],
-   "city": "East Lansing, US",
-   "prize": null,
-   "start": "2027-02-06",
-   "deadline": null,
-   "end": "2027-02-07",
-   "description": "MLH（Major League Hacking）官方认证黑客松，报名时间以官网为准。",
-   "sources": [
-    {
-     "name": "MLH",
-     "url": "https://www.spartahack.com/"
     }
    ]
   }

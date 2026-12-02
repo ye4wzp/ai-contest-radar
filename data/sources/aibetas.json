@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "competitions": [
   {
    "id": "aibetas-103",
@@ -159,29 +159,6 @@
     {
      "name": "AIBetas",
      "url": "https://www.aibetas.com/aigc_events/taizhou-ai-comic-competition-2026"
-    }
-   ]
-  },
-  {
-   "id": "aibetas-657",
-   "name": "AI+∞开发者创作大赛第三期·AI造游戏",
-   "organizer": "魔搭社区、Qoder、盛趣游戏",
-   "official_url": "https://modelscope.cn/active/AIstudio",
-   "type": "创意应用赛",
-   "tags": [
-    "AI应用",
-    "AIGC"
-   ],
-   "city": null,
-   "prize": "最高现金奖15000元；另设NVIDIA DGX Spark、华硕ROG设备、Qoder Credits及魔粒值等奖励",
-   "start": null,
-   "deadline": "2026-12-01",
-   "end": null,
-   "description": "大赛简介 AI+∞开发者创作大赛每月围绕一个主题，邀请开发者使用AI将创意转化为可体验、可分享的作品。第三期聚 […]",
-   "sources": [
-    {
-     "name": "AIBetas",
-     "url": "https://www.aibetas.com/aigc_events/ai-infinity-game-developer-competition-3"
     }
    ]
   },

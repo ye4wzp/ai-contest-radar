@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "competitions": [
+  {
+   "id": "mlc-compete-parsewave-ai-starlight-arena",
+   "name": "Red-Team AI Agents Into Breaking Their Rules",
+   "organizer": "Parsewave",
+   "official_url": "https://compete.parsewave.ai/starlight-arena/",
+   "type": "数据算法赛",
+   "tags": [
+    "Independent",
+    "国际"
+   ],
+   "city": "线上",
+   "prize": "$50,000",
+   "start": "2026-11-24",
+   "deadline": null,
+   "end": "2026-12-13",
+   "description": "Independent 平台赛事",
+   "sources": [
+    {
+     "name": "ML Contests",
+     "url": "https://mlcontests.com/"
+    }
+   ]
+  },
   {
    "id": "mlc-hub-crunchdao-com-competitions-datacrunch-2",
    "name": "Predict Cross-sectional Equity Returns",

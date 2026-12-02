@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "competitions": [
   {
    "id": "modelscope-342",
@@ -16,50 +16,6 @@
    "deadline": "2026-12-31",
    "end": null,
    "description": "由众智FlagOS社区主办的一项多赛季、综合性赛事。大赛鼓励开发者基于统一AI系统软件栈FlagOS的能力进行创作实战和创新探索，促进AI开发者能力提升，推动开放计算生态的蓬勃发展。",
-   "sources": [
-    {
-     "name": "魔搭社区",
-     "url": "https://modelscope.cn/active"
-    }
-   ]
-  },
-  {
-   "id": "modelscope-380",
-   "name": "支付宝AI付年度黑客松",
-   "organizer": "支付宝AI付",
-   "official_url": "https://modelscope.cn/events/380",
-   "type": "黑客松",
-   "tags": [
-    "魔搭"
-   ],
-   "city": null,
-   "prize": "总奖池¥200,000",
-   "start": "2026-09-21",
-   "deadline": "2026-12-01",
-   "end": null,
-   "description": "把AI做成一门真实的生意。不只做出 Demo，更要完成从发现、使用到付款、交付的商业闭环。",
-   "sources": [
-    {
-     "name": "魔搭社区",
-     "url": "https://modelscope.cn/active"
-    }
-   ]
-  },
-  {
-   "id": "modelscope-394",
-   "name": "AI造游戏，人人都是游戏制作人｜AI+∞开发者创作大赛第三期",
-   "organizer": "魔搭社区、Qoder、盛趣游戏",
-   "official_url": "https://modelscope.cn/events/394",
-   "type": "创意应用赛",
-   "tags": [
-    "魔搭"
-   ],
-   "city": null,
-   "prize": "万元奖金+硬件大奖",
-   "start": "2026-11-02",
-   "deadline": "2026-12-01",
-   "end": null,
-   "description": "本期以「AI 造游戏」为主题，邀请你用 AI 创作一款原创游戏，发布到魔搭创空间，让大家点开就能玩。",
    "sources": [
     {
      "name": "魔搭社区",
