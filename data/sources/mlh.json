@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "competitions": [
   {
    "id": "mlh-2027-uottahack-ca",
@@ -25,6 +25,29 @@
    ]
   },
   {
+   "id": "mlh-boilermake-org",
+   "name": "Boilermake XIV",
+   "organizer": "MLH 认证",
+   "official_url": "https://boilermake.org/",
+   "type": "黑客松",
+   "tags": [
+    "MLH",
+    "国际"
+   ],
+   "city": "West Lafayette, US",
+   "prize": null,
+   "start": "2027-01-22",
+   "deadline": null,
+   "end": "2027-01-24",
+   "description": "MLH（Major League Hacking）官方认证黑客松，报名时间以官网为准。",
+   "sources": [
+    {
+     "name": "MLH",
+     "url": "https://boilermake.org/"
+    }
+   ]
+  },
+  {
    "id": "mlh-code-4-change-com",
    "name": "Code for Change",
    "organizer": "MLH 认证",
@@ -44,29 +67,6 @@
     {
      "name": "MLH",
      "url": "https://code-4-change.com/"
-    }
-   ]
-  },
-  {
-   "id": "mlh-connect-events-workday-com-aiaf",
-   "name": "Workday Internal Hackathon",
-   "organizer": "MLH 认证",
-   "official_url": "https://connect.events.workday.com/aiaf",
-   "type": "黑客松",
-   "tags": [
-    "MLH",
-    "国际"
-   ],
-   "city": "Pleasanton, US",
-   "prize": null,
-   "start": "2026-11-30",
-   "deadline": null,
-   "end": "2026-12-02",
-   "description": "MLH（Major League Hacking）官方认证黑客松，报名时间以官网为准。",
-   "sources": [
-    {
-     "name": "MLH",
-     "url": "https://connect.events.workday.com/aiaf"
     }
    ]
   },
@@ -439,29 +439,6 @@
    ]
   },
   {
-   "id": "mlh-www-beachhack-in",
-   "name": "BeachHack Season 8",
-   "organizer": "MLH 认证",
-   "official_url": "https://www.beachhack.in/",
-   "type": "黑客松",
-   "tags": [
-    "MLH",
-    "国际"
-   ],
-   "city": "Thrissur, IN",
-   "prize": null,
-   "start": "2027-02-05",
-   "deadline": null,
-   "end": "2027-02-07",
-   "description": "MLH（Major League Hacking）官方认证黑客松，报名时间以官网为准。",
-   "sources": [
-    {
-     "name": "MLH",
-     "url": "https://www.beachhack.in/"
-    }
-   ]
-  },
-  {
    "id": "mlh-www-deltahacks-com",
    "name": "DeltaHacks",
    "organizer": "MLH 认证",
@@ -481,6 +458,29 @@
     {
      "name": "MLH",
      "url": "https://www.deltahacks.com/"
+    }
+   ]
+  },
+  {
+   "id": "mlh-www-hackhive-ca",
+   "name": "HackHive",
+   "organizer": "MLH 认证",
+   "official_url": "https://www.hackhive.ca/",
+   "type": "黑客松",
+   "tags": [
+    "MLH",
+    "国际"
+   ],
+   "city": "Oshawa, CA",
+   "prize": null,
+   "start": "2027-01-29",
+   "deadline": null,
+   "end": "2027-01-31",
+   "description": "MLH（Major League Hacking）官方认证黑客松，报名时间以官网为准。",
+   "sources": [
+    {
+     "name": "MLH",
+     "url": "https://www.hackhive.ca/"
     }
    ]
   },

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "competitions": [
   {
    "id": "mlc-compete-parsewave-ai-starlight-arena",
@@ -109,29 +109,6 @@
    "start": "2026-09-14",
    "deadline": "2026-12-07",
    "end": "2026-12-14",
-   "description": "Kaggle 平台赛事",
-   "sources": [
-    {
-     "name": "ML Contests",
-     "url": "https://mlcontests.com/"
-    }
-   ]
-  },
-  {
-   "id": "mlc-www-kaggle-com-competitions-gemma-4-developer-agent",
-   "name": "Build Coding Agents with Gemma 4",
-   "organizer": "Google DeepMind",
-   "official_url": "https://www.kaggle.com/competitions/gemma-4-developer-agent",
-   "type": "数据算法赛",
-   "tags": [
-    "Kaggle",
-    "国际"
-   ],
-   "city": "线上",
-   "prize": "$65,000",
-   "start": "2026-09-23",
-   "deadline": "2026-11-25",
-   "end": "2026-12-02",
    "description": "Kaggle 平台赛事",
    "sources": [
     {
