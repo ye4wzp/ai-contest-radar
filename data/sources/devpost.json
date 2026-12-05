@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "competitions": [
   {
    "id": "devpost-29135",
@@ -482,30 +482,6 @@
    ]
   },
   {
-   "id": "devpost-31667",
-   "name": "Kiroween 2026",
-   "organizer": "Kiro",
-   "official_url": "https://kiroween.devpost.com/",
-   "type": "黑客松",
-   "tags": [
-    "Devpost",
-    "国际"
-   ],
-   "city": "线上",
-   "prize": "$100,000",
-   "start": "2026-10-30",
-   "deadline": "2026-12-04",
-   "end": "2026-12-04",
-   "signup": "open",
-   "description": "Devpost 黑客松，主题：Beginner Friendly、Machine Learning/AI、Open Ended",
-   "sources": [
-    {
-     "name": "Devpost",
-     "url": "https://devpost.com/hackathons"
-    }
-   ]
-  },
-  {
    "id": "devpost-31681",
    "name": "Decisions Modeling for Greater Philadelphia",
    "organizer": "Pennovation Works",
@@ -603,8 +579,8 @@
   },
   {
    "id": "devpost-31827",
-   "name": "AI for Human Impact: A Global BASIS Hackathon",
-   "organizer": "BASIS Independent Silicon Valley",
+   "name": "AI for Human Impact",
+   "organizer": "AI for Human Impact",
    "official_url": "https://basisglobalhackathon.devpost.com/",
    "type": "黑客松",
    "tags": [
@@ -902,8 +878,8 @@
    "city": "线上",
    "prize": null,
    "start": "2026-11-04",
-   "deadline": "2026-12-04",
-   "end": "2026-12-04",
+   "deadline": "2026-12-06",
+   "end": "2026-12-06",
    "signup": "open",
    "description": "Devpost 黑客松，主题：Beginner Friendly、Health、Machine Learning/AI",
    "sources": [
@@ -1214,8 +1190,8 @@
    "city": "线上",
    "prize": null,
    "start": "2026-11-19",
-   "deadline": "2026-12-04",
-   "end": "2026-12-04",
+   "deadline": "2026-12-05",
+   "end": "2026-12-05",
    "signup": "open",
    "description": "Devpost 黑客松，主题：Enterprise、Fintech、Productivity",
    "sources": [
@@ -1362,30 +1338,6 @@
    "end": "2026-12-07",
    "signup": "open",
    "description": "Devpost 黑客松，主题：Machine Learning/AI、Open Ended、Web",
-   "sources": [
-    {
-     "name": "Devpost",
-     "url": "https://devpost.com/hackathons"
-    }
-   ]
-  },
-  {
-   "id": "devpost-32246",
-   "name": "Fanshawe Hacks",
-   "organizer": "club",
-   "official_url": "https://fanshawe-hacks.devpost.com/",
-   "type": "黑客松",
-   "tags": [
-    "Devpost",
-    "国际"
-   ],
-   "city": "线上",
-   "prize": null,
-   "start": "2026-11-25",
-   "deadline": "2026-12-04",
-   "end": "2026-12-04",
-   "signup": "open",
-   "description": "Devpost 黑客松，主题：Machine Learning/AI",
    "sources": [
     {
      "name": "Devpost",

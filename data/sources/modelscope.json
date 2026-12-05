@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-05",
  "competitions": [
   {
    "id": "modelscope-342",
@@ -38,28 +38,6 @@
    "deadline": "2026-12-31",
    "end": null,
    "description": "方便大家组队\n比赛官网：https://modelscope.cn/active/AIstudio",
-   "sources": [
-    {
-     "name": "魔搭社区",
-     "url": "https://modelscope.cn/active"
-    }
-   ]
-  },
-  {
-   "id": "modelscope-421",
-   "name": "知乎黑客松S3 |湾区共创季",
-   "organizer": "知乎",
-   "official_url": "https://modelscope.cn/events/421",
-   "type": "黑客松",
-   "tags": [
-    "魔搭"
-   ],
-   "city": null,
-   "prize": "120,000 元总奖金池",
-   "start": "2026-11-05",
-   "deadline": "2026-12-04",
-   "end": null,
-   "description": "次赛事线下宣讲落地大湾区，面向全球开放线上报名、全程支持云参赛",
    "sources": [
     {
      "name": "魔搭社区",
