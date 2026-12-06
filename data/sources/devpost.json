@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "competitions": [
   {
    "id": "devpost-29135",
@@ -304,7 +304,7 @@
    "start": "2026-12-05",
    "deadline": "2026-12-12",
    "end": "2026-12-12",
-   "signup": "upcoming",
+   "signup": "open",
    "description": "Devpost 黑客松，主题：Beginner Friendly、Education、Machine Learning/AI",
    "sources": [
     {
@@ -554,34 +554,10 @@
    ]
   },
   {
-   "id": "devpost-31789",
-   "name": "STEM2Connect AI Hackathon",
-   "organizer": "STEM2Connect",
-   "official_url": "https://stem2connect-online-hackathon.devpost.com/",
-   "type": "黑客松",
-   "tags": [
-    "Devpost",
-    "国际"
-   ],
-   "city": "线上",
-   "prize": null,
-   "start": "2026-10-17",
-   "deadline": "2026-12-04",
-   "end": "2026-12-04",
-   "signup": "open",
-   "description": "Devpost 黑客松，主题：Beginner Friendly、Education、Web",
-   "sources": [
-    {
-     "name": "Devpost",
-     "url": "https://devpost.com/hackathons"
-    }
-   ]
-  },
-  {
    "id": "devpost-31827",
    "name": "AI for Human Impact",
    "organizer": "AI for Human Impact",
-   "official_url": "https://basisglobalhackathon.devpost.com/",
+   "official_url": "https://aiforhumanimpact.devpost.com/",
    "type": "黑客松",
    "tags": [
     "Devpost",
@@ -1118,8 +1094,8 @@
    "city": "Rainbow Towers, Harare",
    "prize": "$45,000",
    "start": "2026-12-02",
-   "deadline": "2026-12-08",
-   "end": "2026-12-08",
+   "deadline": "2026-12-06",
+   "end": "2026-12-06",
    "signup": "open",
    "description": "Devpost 黑客松，主题：Education、Fintech、Machine Learning/AI",
    "sources": [
@@ -1190,8 +1166,8 @@
    "city": "线上",
    "prize": null,
    "start": "2026-11-19",
-   "deadline": "2026-12-05",
-   "end": "2026-12-05",
+   "deadline": "2026-12-06",
+   "end": "2026-12-06",
    "signup": "open",
    "description": "Devpost 黑客松，主题：Enterprise、Fintech、Productivity",
    "sources": [
@@ -1358,8 +1334,8 @@
    "city": "线上",
    "prize": null,
    "start": "2026-11-29",
-   "deadline": "2026-12-05",
-   "end": "2026-12-05",
+   "deadline": "2026-12-06",
+   "end": "2026-12-06",
    "signup": "open",
    "description": "Devpost 黑客松，主题：Machine Learning/AI",
    "sources": [
@@ -1405,10 +1381,10 @@
    ],
    "city": "线上",
    "prize": null,
-   "start": "2026-12-20",
+   "start": "2026-12-05",
    "deadline": "2026-12-27",
    "end": "2026-12-27",
-   "signup": "upcoming",
+   "signup": "open",
    "description": "Devpost 黑客松，主题：AR/VR、Beginner Friendly、Design",
    "sources": [
     {
@@ -1490,30 +1466,6 @@
    ]
   },
   {
-   "id": "devpost-32294",
-   "name": "Hack the Ridge 2026",
-   "organizer": "Hack The Ridge",
-   "official_url": "https://hack-the-ridge-2026.devpost.com/",
-   "type": "黑客松",
-   "tags": [
-    "Devpost",
-    "国际"
-   ],
-   "city": "Iroquois Ridge Highschool",
-   "prize": null,
-   "start": "2026-12-05",
-   "deadline": "2026-12-05",
-   "end": "2026-12-05",
-   "signup": "upcoming",
-   "description": "Devpost 黑客松，主题：Beginner Friendly、Design、Machine Learning/AI",
-   "sources": [
-    {
-     "name": "Devpost",
-     "url": "https://devpost.com/hackathons"
-    }
-   ]
-  },
-  {
    "id": "devpost-32304",
    "name": "ATM: Agents, Trust & Money | Agentic Payments Hackathon Toronto 2.0",
    "organizer": "Caitlin Carter",
@@ -1540,7 +1492,7 @@
   {
    "id": "devpost-32308",
    "name": "FrostByte",
-   "organizer": "Vraelis",
+   "organizer": "FrostByte",
    "official_url": "https://frost-byte.devpost.com/",
    "type": "黑客松",
    "tags": [
@@ -1553,7 +1505,7 @@
    "deadline": "2027-01-17",
    "end": "2027-01-17",
    "signup": "upcoming",
-   "description": "Devpost 黑客松，主题：Health、Machine Learning/AI、Social Good",
+   "description": "Devpost 黑客松，主题：Health、Machine Learning/AI、Beginner Friendly",
    "sources": [
     {
      "name": "Devpost",

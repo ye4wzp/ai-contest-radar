@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "competitions": [
   {
    "id": "mlc-compete-parsewave-ai-starlight-arena",
@@ -63,29 +63,6 @@
    "deadline": "2027-03-31",
    "end": "2027-03-31",
    "description": "Independent 平台赛事 Organised by MIRACL.ai, the cardiovascular imaging research platform of AP-HP (Greater Paris University Hospitals), with the French Health Data Hub. Prize pool of EUR 25,000 (12,000 / 8,000 / 5,000). Teams of 1 to 5.",
-   "sources": [
-    {
-     "name": "ML Contests",
-     "url": "https://mlcontests.com/"
-    }
-   ]
-  },
-  {
-   "id": "mlc-www-codabench-org-competitions-17954",
-   "name": "Domain-Specific Question Answering with LLMs",
-   "organizer": "IEEE CIS",
-   "official_url": "https://www.codabench.org/competitions/17954/",
-   "type": "数据算法赛",
-   "tags": [
-    "Codabench",
-    "国际"
-   ],
-   "city": "线上",
-   "prize": "$20,000",
-   "start": "2026-09-28",
-   "deadline": "2026-11-15",
-   "end": "2026-12-05",
-   "description": "Codabench 平台赛事",
    "sources": [
     {
      "name": "ML Contests",
