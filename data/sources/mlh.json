@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-07",
  "competitions": [
   {
    "id": "mlh-2027-uottahack-ca",
@@ -117,6 +117,29 @@
    ]
   },
   {
+   "id": "mlh-hackatbrown-org",
+   "name": "Hack@Brown 2027",
+   "organizer": "MLH 认证",
+   "official_url": "https://hackatbrown.org/",
+   "type": "黑客松",
+   "tags": [
+    "MLH",
+    "国际"
+   ],
+   "city": "Providence, US",
+   "prize": null,
+   "start": "2027-02-05",
+   "deadline": null,
+   "end": "2027-02-07",
+   "description": "MLH（Major League Hacking）官方认证黑客松，报名时间以官网为准。",
+   "sources": [
+    {
+     "name": "MLH",
+     "url": "https://hackatbrown.org/"
+    }
+   ]
+  },
+  {
    "id": "mlh-hackbi-org",
    "name": "HackBI X",
    "organizer": "MLH 认证",
@@ -182,29 +205,6 @@
     {
      "name": "MLH",
      "url": "https://hackcanada.org"
-    }
-   ]
-  },
-  {
-   "id": "mlh-hackkstate-tech",
-   "name": "Hack Cats",
-   "organizer": "MLH 认证",
-   "official_url": "https://hackkstate.tech/",
-   "type": "黑客松",
-   "tags": [
-    "MLH",
-    "国际"
-   ],
-   "city": "Manhattan, US",
-   "prize": null,
-   "start": "2026-12-04",
-   "deadline": null,
-   "end": "2026-12-06",
-   "description": "MLH（Major League Hacking）官方认证黑客松，报名时间以官网为准。",
-   "sources": [
-    {
-     "name": "MLH",
-     "url": "https://hackkstate.tech/"
     }
    ]
   },

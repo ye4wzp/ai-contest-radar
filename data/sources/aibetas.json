@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-07",
  "competitions": [
   {
    "id": "aibetas-103",
@@ -21,29 +21,6 @@
     {
      "name": "AIBetas",
      "url": "https://www.aibetas.com/aigc_events/103"
-    }
-   ]
-  },
-  {
-   "id": "aibetas-612",
-   "name": "“这就是深圳”第3季短视频征集",
-   "organizer": "“学习强国”深圳学习平台",
-   "official_url": "https://www.aki.com.cn/szstory2026",
-   "type": "AI创作赛",
-   "tags": [
-    "AI视频",
-    "AIGC"
-   ],
-   "city": null,
-   "prize": "两赛道奖金合计74,000元（含税），每赛道一等奖1名、奖金10,000元；合计24个获奖名额",
-   "start": null,
-   "deadline": "2026-12-06",
-   "end": null,
-   "description": "正文 2026年“这就是深圳”（第3季）短视频征集活动以“亚太同行，AI拍深圳”为主题，围绕深圳及粤港澳大湾区 […]",
-   "sources": [
-    {
-     "name": "AIBetas",
-     "url": "https://www.aibetas.com/aigc_events/612"
     }
    ]
   },
@@ -251,6 +228,98 @@
     {
      "name": "AIBetas",
      "url": "https://www.aibetas.com/aigc_events/zhenjiang-aigc-video-competition-2026"
+    }
+   ]
+  },
+  {
+   "id": "aibetas-682",
+   "name": "千问AI创造大赛·千问创作AIGC赛道",
+   "organizer": "千问",
+   "official_url": "https://alidocs.dingtalk.com/notable/share/form/v01Jdl6m36ZEbGQvOke_hERWDMS_RIGsOih?source=link",
+   "type": "AI创作赛",
+   "tags": [
+    "AI视频",
+    "AIGC"
+   ],
+   "city": null,
+   "prize": "最佳创作奖2万元/人（税前）；另设现金、积分及基础激励",
+   "start": null,
+   "deadline": "2026-12-15",
+   "end": null,
+   "description": "千问AI创造大赛·千问创作AIGC赛道面向全网创作者征集30秒至5分钟AI视频，至少70%内容须由千问创作生成。设四个内容赛道，最佳创作奖每人2万元（税前），投稿问卷于2026年12月15日23:59截止。",
+   "sources": [
+    {
+     "name": "AIBetas",
+     "url": "https://www.aibetas.com/aigc_events/qianwen-aigc-competition-2026"
+    }
+   ]
+  },
+  {
+   "id": "aibetas-684",
+   "name": "“AI北京”城市公共品牌IP共创大赛",
+   "organizer": "北京国际设计周组委会、北京反侵权假冒联盟",
+   "official_url": "https://aibj.caasa.org.cn/#detail-2357",
+   "type": "AI创作赛",
+   "tags": [
+    "综合创作",
+    "AIGC"
+   ],
+   "city": null,
+   "prize": "赛道金奖5万元、银奖1万元、铜奖3500元；专项奖2000元（税前税后未说明）",
+   "start": null,
+   "deadline": "2027-04-15",
+   "end": null,
+   "description": "“AI北京”城市公共品牌IP共创大赛面向机构、个人、市民、青少年与家庭创作者征集北京公共文化IP作品，设设计创意、定向主题两大赛道，涵盖图文、影像、文创方案等形式。赛道金奖现金5万元，征集至2027年4月15日24时，全程不收取参赛费用。",
+   "sources": [
+    {
+     "name": "AIBetas",
+     "url": "https://www.aibetas.com/aigc_events/ai-beijing-city-ip-competition-2026"
+    }
+   ]
+  },
+  {
+   "id": "aibetas-686",
+   "name": "2026 AIGC和氏璧奖短视频创作大赛",
+   "organizer": "邯郸市文化广电和旅游局、邯郸市文化投资集团有限公司",
+   "official_url": "https://docs.qq.com/form/page/DQkxLcWVNb21Fa2FI",
+   "type": "AI创作赛",
+   "tags": [
+    "AI视频",
+    "AIGC"
+   ],
+   "city": null,
+   "prize": "作品类奖金合计45万元；一等奖10万元（税费与发放安排待公告）",
+   "start": null,
+   "deadline": "2026-12-28",
+   "end": null,
+   "description": "2026 AIGC和氏璧奖短视频创作大赛面向全国机构、团队和个人征集邯郸主题AI短视频，作品时长1—10分钟，公开通道不收报名费、评审费。作品类奖金合计45万元，一等奖10万元，2026年12月28日23:59截止；当前投稿表要求微信视频号作品链接，每人最多3部。",
+   "sources": [
+    {
+     "name": "AIBetas",
+     "url": "https://www.aibetas.com/aigc_events/handan-heshibi-aigc-video-2026"
+    }
+   ]
+  },
+  {
+   "id": "aibetas-688",
+   "name": "2026—2027紫金奖·AIGC创意大赛",
+   "organizer": "江苏省广播电视总台、南京江北新区管委会、抖音集团",
+   "official_url": "https://hd3.jstv.com/zijinaigc/register.html",
+   "type": "AI创作赛",
+   "tags": [
+    "AI视频",
+    "AIGC"
+   ],
+   "city": null,
+   "prize": "黑客松组委会特别大奖100万元（全场1个）；征集类单项奖各5万元（税前税后未说明）",
+   "start": null,
+   "deadline": "2027-03-31",
+   "end": null,
+   "description": "2026—2027紫金奖·AIGC创意大赛面向全球创作者，设参赛类AI短视频、AI中长视频及征集类AI短剧，两类可同时参加、分别提交。参赛类黑客松组委会特别大奖100万元、全场1个，报名与作品提交截止2027年3月31日24时；AI生成内容占比原则上不低于80%。",
+   "sources": [
+    {
+     "name": "AIBetas",
+     "url": "https://www.aibetas.com/aigc_events/zijin-aigc-creative-competition-2026-2027"
     }
    ]
   }
