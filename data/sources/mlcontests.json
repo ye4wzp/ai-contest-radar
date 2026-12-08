@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "competitions": [
   {
    "id": "mlc-compete-parsewave-ai-starlight-arena",
@@ -295,29 +295,6 @@
    "deadline": null,
    "end": "2027-02-17",
    "description": "Synapse 平台赛事 （ISMB 竞赛赛道）",
-   "sources": [
-    {
-     "name": "ML Contests",
-     "url": "https://mlcontests.com/"
-    }
-   ]
-  },
-  {
-   "id": "mlc-zindi-africa-competitions-caribbean-voices-hackathon",
-   "name": "Build Speech Recognition Systems for Caribbean Voices",
-   "organizer": "UWI AI Innovation Centre, CIBC, Infolytics, Data Axis, CTU",
-   "official_url": "https://zindi.africa/competitions/caribbean-voices-hackathon",
-   "type": "数据算法赛",
-   "tags": [
-    "Zindi",
-    "国际"
-   ],
-   "city": "线上",
-   "prize": "$7,500",
-   "start": "2025-11-17",
-   "deadline": "2026-12-07",
-   "end": "2026-12-07",
-   "description": "Zindi 平台赛事",
    "sources": [
     {
      "name": "ML Contests",
