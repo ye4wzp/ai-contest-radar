@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-09",
  "competitions": [
   {
    "id": "mlh-2027-uottahack-ca",
@@ -103,7 +103,7 @@
     "MLH",
     "国际"
    ],
-   "city": "Toronto, CA",
+   "city": "North York, CA",
    "prize": null,
    "start": "2027-01-29",
    "deadline": null,
@@ -205,29 +205,6 @@
     {
      "name": "MLH",
      "url": "https://hackcanada.org"
-    }
-   ]
-  },
-  {
-   "id": "mlh-hackville-io",
-   "name": "Hackville 2027",
-   "organizer": "MLH 认证",
-   "official_url": "https://hackville.io/",
-   "type": "黑客松",
-   "tags": [
-    "MLH",
-    "国际"
-   ],
-   "city": "Oakville, CA",
-   "prize": null,
-   "start": "2027-01-23",
-   "deadline": null,
-   "end": "2027-01-24",
-   "description": "MLH（Major League Hacking）官方认证黑客松，报名时间以官网为准。",
-   "sources": [
-    {
-     "name": "MLH",
-     "url": "https://hackville.io/"
     }
    ]
   },
@@ -435,6 +412,29 @@
     {
      "name": "MLH",
      "url": "https://uofthacks.com/"
+    }
+   ]
+  },
+  {
+   "id": "mlh-www-beachhack-in",
+   "name": "BeachHack Season 8",
+   "organizer": "MLH 认证",
+   "official_url": "https://www.beachhack.in/",
+   "type": "黑客松",
+   "tags": [
+    "MLH",
+    "国际"
+   ],
+   "city": "Thrissur, IN",
+   "prize": null,
+   "start": "2027-02-05",
+   "deadline": null,
+   "end": "2027-02-07",
+   "description": "MLH（Major League Hacking）官方认证黑客松，报名时间以官网为准。",
+   "sources": [
+    {
+     "name": "MLH",
+     "url": "https://www.beachhack.in/"
     }
    ]
   },

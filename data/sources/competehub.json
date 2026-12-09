@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "competitions": [
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "angelhackdatabricks-appquest",
    "name": "数据湖应用挑战赛",
    "organizer": "DATABRICKS",
@@ -303,7 +303,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "baidu798",
    "name": "飞桨学习赛：手机行为识别",
    "organizer": "百度AI STUDIO",
@@ -380,7 +380,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "baidu801",
    "name": "飞桨学习赛：螺旋桨RNA结构预测竞赛",
    "organizer": "百度AI STUDIO",
@@ -456,7 +456,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "baidu804",
    "name": "飞桨学习赛：花样滑冰选手骨骼点动作识别",
    "organizer": "百度AI STUDIO",
@@ -607,7 +607,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "devfolio1c7af64a076f43d5a088b7b65ae793a3",
    "name": "GOA 建筑马拉松27",
    "organizer": "DEVFOLIO",
@@ -628,6 +628,32 @@
     {
      "name": "AI赛事通",
      "url": "https://www.competehub.dev/zh/competitions/devfolio1c7af64a076f43d5a088b7b65ae793a3"
+    }
+   ]
+  },
+  {
+   "detail": "# Minefesto 2K27 比赛内容概括\n\n## 1. 比赛简介\n🚀 **Minefesto 2K27** 是一场由学生领导的36小时黑客马拉松，旨在为创作者、创新者和问题解决者搭建平台，让他们有机会将每一个伟大的想法变为现实。这场活动不仅是一场黑客马拉松，更是一个想象与技术相遇、大胆想法变成可工作原型、充满激情的头脑汇聚在一起创造有意义事物的空间。\n\n**比赛背景**：Minefesto 2K27旨在鼓励创新思维和技术应用，汇聚开发者、设计师和技术爱好者，共同探索新兴技术、应对现实世界的挑战。\n\n**比赛目的**：\n- 提供一个平台，让创作者、创新者和问题解决者展示他们的才华。\n- 鼓励团队合作和跨学科交流。\n- 推动技术创新和解决现实世界问题。\n\n**主要内容**：\n- **赛道**：AI/ML、Web3、游戏开发和开放创新。\n- **活动形式**：36小时黑客马拉松。\n- **参与者**：开发者、设计师和技术爱好者。\n\n## 2. 时间安排\n📅 **日期**：2027年2月13日 - 14日\n📍 **地点**：印度加尔各答\n\n## 3. 奖金\n💳 **奖金信息**：未提供具体奖金信息。\n\n## 4. 要求\n✅ **团队规模**：1 - 4人\n✅ **注册费用**：无\n✅ **参赛资格**：开发者、设计师和技术爱好者\n\n## 5. 重要细节\n- **Minefesto 2K27是线下活动**。\n- **活动将在印度加尔各答举行**。\n- **参与者需要自带设备**。",
+   "id": "devfolio33792c942aea4a4eac92e3cbdcba6c5b",
+   "name": "《矿脉宣言2K27》",
+   "organizer": "DEVFOLIO",
+   "official_url": "https://minefesto2k27.devfolio.co/",
+   "type": "黑客松",
+   "tags": [
+    "机器学习/AI",
+    "区块链",
+    "游戏"
+   ],
+   "city": "加尔各答，西孟加拉邦，印度",
+   "prize": null,
+   "start": "2027-02-13",
+   "deadline": null,
+   "end": "2027-02-14",
+   "signup": "upcoming",
+   "description": "MINEFESTO 2027 是一场由学生领导的36小时黑客马拉松，专为创作者、创新者和问题解决者设计。这是一个想象力与技术相遇、理念转化为工作原型的平台。黑客马拉松汇集开发者、设计师和技术爱好者，共同协作、创作、探索、竞争和成长。设有四个挑战赛道——AI/ML、Web3、游戏开发和开放创新——参与者将深入研究新兴技术并解决现实世界挑战。活动定于2027年2月13日至14日在印度加尔各答举行，面向有想法等待实现的个人开放。",
+   "sources": [
+    {
+     "name": "AI赛事通",
+     "url": "https://www.competehub.dev/zh/competitions/devfolio33792c942aea4a4eac92e3cbdcba6c5b"
     }
    ]
   },
@@ -727,6 +753,32 @@
     {
      "name": "AI赛事通",
      "url": "https://www.competehub.dev/zh/competitions/devfolio50e23a48e3964f43878279a3bf81339d"
+    }
+   ]
+  },
+  {
+   "detail": "$14",
+   "id": "devfolio60f12127ec07449caefff79fb2eb2aa6",
+   "name": "雷霆代码 第01季",
+   "organizer": "DEVFOLIO",
+   "official_url": "https://thunder-code-season.devfolio.co/",
+   "type": "黑客松",
+   "tags": [
+    "机器学习/AI",
+    "计算机视觉",
+    "DevOps"
+   ],
+   "city": "线上",
+   "prize": null,
+   "start": "2026-12-11",
+   "deadline": null,
+   "end": "2026-12-19",
+   "signup": "upcoming",
+   "description": "雷霆代码季01是由PatronuX举办的24小时国家级在线黑客马拉松。面向全印度学生开放，可个人或1-4人团队参赛。比赛分为三轮：PPT演示、视频演示和最终演示。报名免费，参与者将获得证书。入选者还可能获得与Saksham Bharat基于项目的真实世界开发机会。该黑客马拉松由PatronuX组织，并由Saksham Bharat支持。",
+   "sources": [
+    {
+     "name": "AI赛事通",
+     "url": "https://www.competehub.dev/zh/competitions/devfolio60f12127ec07449caefff79fb2eb2aa6"
     }
    ]
   },
@@ -884,6 +936,31 @@
    ]
   },
   {
+   "detail": "$14",
+   "id": "devfoliob6c18abf752947ea96e07c766da8b32e",
+   "name": "HackNorth：北极版",
+   "organizer": "DEVFOLIO",
+   "official_url": "https://hacknorth.devfolio.co/",
+   "type": "黑客松",
+   "tags": [
+    "机器学习/AI",
+    "计算机视觉"
+   ],
+   "city": "VIT 查伊纳，凯拉姆巴克姆 - 万达鲁尔路，查伊纳，泰米尔纳德邦，印度",
+   "prize": "¥10,100",
+   "start": "2026-12-17",
+   "deadline": null,
+   "end": "2026-12-18",
+   "signup": "upcoming",
+   "description": "HackNorth：极地版是由IEEE SSCS VIT Chennai和AI Club VIT Chennai共同举办的24小时混合黑客马拉松。活动主题围绕圣诞节和新年，面向任何大学的学生开放。参与者可以在线上或校园内构建项目，最终在VIT Chennai的Kamaraj礼堂进行现场评审。黑客马拉松设有AI与机器学习、RAG与AI代理、计算机视觉、硬件和开放创新等赛道。活动于2026年12月17日至18日举行，提交截止日期为18日。",
+   "sources": [
+    {
+     "name": "AI赛事通",
+     "url": "https://www.competehub.dev/zh/competitions/devfoliob6c18abf752947ea96e07c766da8b32e"
+    }
+   ]
+  },
+  {
    "detail": "# HACK2027 比赛内容概括\n\n## 1. 比赛简介\n🚀 **HACK2027** 是由 SIMATS Engineering (Saveetha School of Engineering)，钦奈 主办的全国级24小时混合黑客马拉松。该比赛旨在汇集来自全印度的学生创新者、开发者和问题解决者，将他们的大胆想法转化为实际可行的原型。\n\n比赛背景：HACK2027 为参与者提供了一个充满活力的环境，让他们可以合作、在压力下构建，并在行业领袖和学术专家面前展示技术创造力。\n\n比赛目的：\n- 鼓励创新思维和技术创造力\n- 促进学生之间的合作与交流\n- 为参与者提供展示自己技能的平台\n- 解决现实世界中的问题\n\n主要内容：\n- **第一轮**：在线提交项目提案/演示文稿（PPT），概述问题陈述、拟议架构、创新和可行性。根据原创性、技术深度和现实世界影响进行评估，筛选出全国排名前75的团队。\n- **第二轮**：入围决赛的团队将前往钦奈的SIMATS Engineering校园，进行24小时现场构建。团队将从零开始原型设计，在导师检查点期间获得指导，并向专家评审团展示工作解决方案。\n\n## 2. 时间安排\n📅 **决赛日期**：2027年2月18日至19日（24小时线下黑客马拉松）\n📍 **地点**：SIMATS Engineering (Saveetha School of Engineering)，钦奈，印度 Tamil Nadu\n\n## 3. 奖金\n💳 比赛将提供激动人心的现金奖励、奖项和认可。\n\n## 4. 要求\n👨‍💻 **团队规模**：2 - 4人\n📚 **注册费用**：免费\n\n## 5. 重要细节\n- 参赛者需在Devfolio上注册并提交项目提案/演示文稿（PPT）。\n- 提交将根据原创性、技术深度和现实世界影响进行评估。\n- 入围决赛的团队将前往钦奈的SIMATS Engineering校园进行24小时现场构建。\n- 团队需在导师检查点期间获得指导，并向专家评审团展示工作解决方案。\n- 比赛遵循行为准则，请参阅[行为准则](https://devfolio.co/code-of-conduct)。\n\n更多信息请访问 [HACK2027官网](https://hack2027.devfolio.co/overview)。",
    "id": "devfoliocd4f5f7185d34287a43a12910978e19d",
    "name": "HACK2027",
@@ -957,6 +1034,32 @@
     {
      "name": "AI赛事通",
      "url": "https://www.competehub.dev/zh/competitions/devfolioe800e7f7535945b59b3516a08424db39"
+    }
+   ]
+  },
+  {
+   "detail": "# CTF CICADA 2026 比赛内容概括\n\n## 1. 比赛简介\n🚀 **CTF CICADA 2026** 是一场由 IEEE 学生分会和 IET 校园分会组织的夺旗赛，灵感来源于神秘的互联网谜题现象 Cicada 3301。比赛以替代现实游戏（ARG）风格呈现，参与者将穿越 30 个关卡，每个关卡都提供一系列必须解码以解锁下一阶段的线索。\n\n**比赛背景**：Cicada 3301 是一个始于 1999 年的神秘互联网谜题现象，至今仍未解开。\n\n**比赛目的**：检验参与者的密码学、网络安全、逻辑推理、数字调查和解决非传统谜题的技能。\n\n**主要内容**：\n- **比赛格式**：夺旗赛 (CTF)，ARG 风格，完全在线。\n- **关卡数量**：30 个渐进式关卡。\n- **团队规模**：1-3 人。\n- **参与资格**：面向印度开放。\n- **持续时间**：2026 年 12 月 10 日 – 2027 年 1 月 10 日。\n\n## 2. 时间安排\n📅 比赛开始：2026 年 12 月 10 日\n📅 比赛结束：2027 年 1 月 10 日\n\n## 3. 奖金\n💳 为获胜团队提供激动人心的奖品，每位参与者提供电子证书，对杰出表现给予认可。\n\n## 4. 要求\n🤝 参与者需具备以下技能：\n- 密码学\n- 网络安全\n- 逻辑推理\n- 数字调查\n- 解决非传统谜题\n\n## 5. 重要细节\n📚 \n- 参与者需加入 Discord 社区以接收重要活动公告、指南、截止日期和通知。\n- 比赛无淘汰，参与者可以在比赛期间继续解决挑战。\n- 组织者：IEEE 学生分会 & IET 校园分会，Birla 工程技术学院，达拉特·梅特拉。",
+   "id": "devfoliof70d5bcd5515445b82f0f5342157b20a",
+   "name": "CTF 蝉翼 2026",
+   "organizer": "DEVFOLIO",
+   "official_url": "https://ctf-cicada26.devfolio.co/",
+   "type": "黑客松",
+   "tags": [
+    "网络安全",
+    "计算机视觉",
+    "游戏"
+   ],
+   "city": "线上",
+   "prize": null,
+   "start": "2026-12-10",
+   "deadline": null,
+   "end": "2027-01-10",
+   "signup": "upcoming",
+   "description": "CTF CICADA 2026 是由 IEEE 学生分会和 IET 校园部在 BIT Mesra 组织的夺旗比赛。它是一种替代现实游戏（ARG）风格体验，包含 30 个级别的谜题和谜题。活动面向全印度参与者，从 2026 年 12 月 10 日至 2027 年 1 月 10 日举行。这是一个完全在线活动，免费注册。奖品包括获胜团队的丰厚奖励、所有参与者的电子证书以及优秀表现的认可。",
+   "sources": [
+    {
+     "name": "AI赛事通",
+     "url": "https://www.competehub.dev/zh/competitions/devfoliof70d5bcd5515445b82f0f5342157b20a"
     }
    ]
   },
@@ -1121,28 +1224,6 @@
   },
   {
    "detail": "暂无内容",
-   "id": "devpost31644",
-   "name": "Reddit每日游戏黑客松",
-   "organizer": "REDDIT",
-   "official_url": "https://redditgameofday2026.devpost.com/",
-   "type": "黑客松",
-   "tags": [],
-   "city": "线上",
-   "prize": "¥252,000",
-   "start": "2026-11-11",
-   "deadline": null,
-   "end": "2026-12-08",
-   "signup": "open",
-   "description": "",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/devpost31644"
-    }
-   ]
-  },
-  {
-   "detail": "暂无内容",
    "id": "devpost31715",
    "name": "北极马拉松",
    "organizer": "BIDAYA",
@@ -1253,23 +1334,23 @@
   },
   {
    "detail": "暂无内容",
-   "id": "devpost32091",
-   "name": "经济网E-Novate黑客松2026",
-   "organizer": "ECONET WIRELESS ZIMBABWE",
-   "official_url": "https://econet-e-novate-hackathon-2026.devpost.com/",
+   "id": "devpost32071",
+   "name": "AWS合作伙伴关系：重新想象 - 代理与自动化黑客松",
+   "organizer": "AMAZON",
+   "official_url": "https://awspartnerautomation.devpost.com/",
    "type": "黑客松",
    "tags": [],
-   "city": "彩虹塔，哈拉雷",
-   "prize": "¥324,000",
-   "start": "2026-12-02",
+   "city": "线上",
+   "prize": "¥288,000",
+   "start": "2026-11-18",
    "deadline": null,
-   "end": "2026-12-08",
+   "end": "2027-01-20",
    "signup": "open",
    "description": "",
    "sources": [
     {
      "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/devpost32091"
+     "url": "https://www.competehub.dev/zh/competitions/devpost32071"
     }
    ]
   },
@@ -1296,7 +1377,29 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "暂无内容",
+   "id": "devpost32230",
+   "name": "HackTheFashion Global'26\n黑客时尚全球'26",
+   "organizer": "AI SKILLS LAB KIET",
+   "official_url": "https://hackthefashion-global-26.devpost.com/",
+   "type": "黑客松",
+   "tags": [],
+   "city": "线上",
+   "prize": "¥36,000",
+   "start": "2026-12-08",
+   "deadline": null,
+   "end": "2026-12-31",
+   "signup": "open",
+   "description": "",
+   "sources": [
+    {
+     "name": "AI赛事通",
+     "url": "https://www.competehub.dev/zh/competitions/devpost32230"
+    }
+   ]
+  },
+  {
+   "detail": "$14",
    "id": "dorahacks2418",
    "name": "Cortensor黑客松#5",
    "organizer": "CORTENSOR",
@@ -1399,7 +1502,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "dorahacksqday",
    "name": "永恒建造挑战 #1",
    "organizer": "QDAY",
@@ -1600,7 +1703,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "heroxenergy-district-cup",
    "name": "能源区杯：2026-2027",
    "organizer": "AMERICAN-MADE PROGRAM",
@@ -2210,28 +2313,6 @@
    ]
   },
   {
-   "detail": "# Growth Hacking Workshop + Build Evening for Sidepreneurs 比赛内容概括\n\n## 1. 比赛简介\n🚀 **增长黑客工作坊 + 副项目创始人构建之夜** 是一场专注于副项目创始人的活动，旨在通过实际操作和互动交流，帮助参与者提升他们的副项目增长策略。活动背景是副项目创始人面临的挑战，即如何将他们的想法转化为可行的业务。活动目的在于提供一个平台，让参与者能够学习、分享和实施有效的增长策略，同时与其他有抱负的创始人建立联系。\n\n**主要内容**:\n- **无产品建造之夜**: 活动不涉及产品建造，而是专注于现有副项目的增长。\n- **执行优先**: 强调实际操作和执行，而非单纯的教育。\n- **增长策略快速跑**: 提供快速有效的增长策略分享。\n- **个人项目工作**: 参与者可以携带自己的项目，与其他创始人一起工作，解决增长问题。\n- **免费工具**: 提供如sidething和precut等工具，帮助规划行动和制作视频。\n- **真诚反馈**: 参与者将获得来自其他创始人的真诚反馈和新鲜视角。\n\n## 2. 时间安排\n📅 **日期**: 12月8日星期二\n🕒 **时间**: 18:00 - 21:00 GMT\n\n## 3. 要求\n✅ **参与者资格**: 已经有一个他们认为世界需要的副项目的人。\n✅ **准备**: 带上笔记本电脑和最大增长问题。\n✅ **审查**: 报名需要主办人审核。\n\n## 4. 重要细节\n- **地点**: 注册后可见。\n- **主办方**: sidething，帮助将副项目转变为初创企业的应用程序。\n- **名额**: 有限，每个注册都将被审查。\n- **互动**: 无观众，无提案比赛，仅日常业务建立和互相帮助。",
-   "id": "luma2a641f609e70290368f9080bdc38a12f",
-   "name": "增长黑客工作坊+副业者建造之夜",
-   "organizer": "SIDETHING",
-   "official_url": "https://luma.com/orftnk30",
-   "type": "AI大模型赛",
-   "tags": [],
-   "city": "伦敦，英国",
-   "prize": null,
-   "start": "2026-12-08",
-   "deadline": null,
-   "end": "2026-12-08",
-   "signup": "upcoming",
-   "description": "现在可以建了。可能卖不了。我们今晚解决。增长之夜回归。上次，61位副项目创始人聚在一起，度过了一个充满增长、正能量和真正聪明才智的夜晚。所以，我们再次举办。更大的房间，同样的能量，这次我们更注重参与者。这是一个有转折的建夜：没人建产品。大家专注于现有业务的收入。我们相信执行胜于教育。我们将以实际有效增长策略的快速跑开篇。然后轮到你了。带上你的笔记本电脑和最大的增长难题。开展外联，精炼定位，创作内容，或寻求其他创始人的帮助来解决问题。我们将分享免费工具助你一臂之力，包括sidething来规划下一步行动和precut将原始素材剪辑成值得发布的视频。带着增长难题来，带着解决方案离开。",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/luma2a641f609e70290368f9080bdc38a12f"
-    }
-   ]
-  },
-  {
    "detail": "$19",
    "id": "luma2a9196060c0e6e417608d5c84c27929c",
    "name": "活动实验室冬季黑客之夜！",
@@ -2321,28 +2402,6 @@
     {
      "name": "AI赛事通",
      "url": "https://www.competehub.dev/zh/competitions/luma358d91def104125abc599ecbad4cfe28"
-    }
-   ]
-  },
-  {
-   "detail": "# AI Hack DJ Party 🎧 — AIに関わる人が集まる、年末の夜 比赛内容概括\n\n## 1. 比赛简介\nAI Hack DJ Party 🎧 是一场年末的AI爱好者聚会，旨在为AI开发者、研究者、企业家、学生等提供一个交流的平台。活动背景是AI技术的快速发展，以及社会对AI应用的需求日益增长。比赛目的是促进AI领域的交流与合作，激发创新思维，共同探讨AI的未来。\n\n**主要内容**:\n- **参与者**: AI开发者、研究者、企业家、学生等。\n- **活动形式**: 无正式会议，边听音乐边交流。\n- **活动流程**:\n  - 18:55-19:15 报到\n  - 19:15-19:30 开场\n  - 19:30-21:30 DJ时间及自由交流\n  - 21:30 结束\n- **地点**: 株式会社イノベイティア（JR代々木站步行30秒）\n\n## 2. 时间安排\n- **日期**: 12月8日星期二\n- **时间**: 19:00 - 21:30 GMT+9\n\n## 3. 奖金\n- **奖金信息**: 无\n\n## 4. 要求\n- **参与者要求**: AI工程师、创业者、学生等。\n- **活动要求**:\n  - 20岁以下禁止饮酒。\n  - 垃圾请自携带走。\n  - 音乐播放时请保持适当音量。\n  - 活动期间可能拍照录像并公开。\n  - 非邀请目的的参与将被拒绝。\n  - 19:15前报到，迟到者恕不接待。\n\n## 5. 重要细节\n- **免费活动**: 请自备饮料。\n- **地点**: 株式会社イノベイティア（JR代々木站步行30秒）。",
-   "id": "luma3cf8e61388349d4c3c3501fa22164051",
-   "name": "AI黑客DJ派对 🎧——年末AI爱好者聚会",
-   "organizer": "NEXT AI LEADERS",
-   "official_url": "https://luma.com/v0apkpzc",
-   "type": "AI大模型赛",
-   "tags": [],
-   "city": "株式会社イノベイティア 涩谷，日本",
-   "prize": null,
-   "start": "2026-12-08",
-   "deadline": null,
-   "end": "2026-12-08",
-   "signup": "upcoming",
-   "description": "AI开发者、研究者、从业者、学习者齐聚一堂，抛开身份，共度夜晚。无正式会议，手持音乐与饮品，畅谈AI及其他话题。",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/luma3cf8e61388349d4c3c3501fa22164051"
     }
    ]
   },
@@ -2888,32 +2947,6 @@
    ]
   },
   {
-   "detail": "# Runpod x Entire HolidAI Hack Night 比赛内容概括\n\n## 1. 比赛简介\n🚀 **比赛概述**：Runpod x Entire HolidAI Hack Night 是一场结合了假日庆祝和人工智能（AI）技术的黑客马拉松活动。该活动旨在通过构建和创意项目，加强Runpod和Entire团队之间的社区联系，同时提供一个平台，让参与者展示他们的AI技能和创新思维。\n\n🎯 **背景**：随着人工智能技术的快速发展，越来越多的企业和个人开始探索AI在各个领域的应用。Runpod作为AI开发云平台，致力于提供便捷的AI开发环境。Entire团队则专注于AI技术的创新应用。\n\n✅ **目的**：本次活动的主要目的是：\n- 促进Runpod和Entire团队之间的社区交流与合作。\n- 鼓励参与者发挥创意，利用AI技术解决实际问题。\n- 展示AI技术的最新进展和应用潜力。\n\n📚 **主要内容**：\n- 参与者将利用Runpod平台和Entire团队提供的资源，进行AI项目的开发。\n- 项目主题将围绕假日庆祝，鼓励创新和实用性。\n- 活动结束后，将组织评审团对项目进行评选，并颁发奖项。\n\n## 2. 时间安排\n📅 **活动日期**：2023年12月8日星期二\n🕒 **活动时间**：18:00 - 20:30\n\n## 3. 奖金\n💳 **奖金信息**：活动设置了丰厚的奖金，以鼓励参与者发挥最佳水平。具体奖金数额和分配方式将在活动详情中公布。\n\n## 4. 要求\n📝 **参与要求**：\n- 参与者需具备一定的AI技术基础，熟悉Runpod平台。\n- 参与者需在活动期间完成一个AI项目，并提交相关成果。\n- 参与者需遵守活动规则，尊重知识产权。\n\n## 5. 重要细节\n🤝 **主办方**：Runpod和Entire团队\n🛠️ **技术支持**：Runpod平台和Entire团队提供的资源\n👨‍💻 **参与方式**：报名参加活动，需经过主办方审核\n📈 **评选标准**：创新性、实用性、技术实现难度等\n🎯 **活动地址**：注册后查看具体地址",
-   "id": "lumaa3af5de975d1c76ff26b1e357de1d2f7",
-   "name": "Runpod x 全域HolidAI黑客之夜",
-   "organizer": "RUNPOD AND ENTIRE",
-   "official_url": "https://luma.com/muxrxr91",
-   "type": "AI大模型赛",
-   "tags": [
-    "机器学习/AI",
-    "计算机视觉",
-    "DevOps"
-   ],
-   "city": "请注册查看具体位置",
-   "prize": null,
-   "start": "2026-12-08",
-   "deadline": null,
-   "end": "2026-12-08",
-   "signup": "upcoming",
-   "description": "庆祝节日，共度AI构建、创意项目和社区交流之夜。与开发者同行，探索AI工具，与Runpod和Entire团队一起打造乐趣。美食美酒任享！",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/lumaa3af5de975d1c76ff26b1e357de1d2f7"
-    }
-   ]
-  },
-  {
    "detail": "# hack night v0.197 - Wynwood 比赛内容概括\n\n## 1. 比赛简介\n**🚀 比赛概述**  \nhack night v0.197 是在 Miami Wynwood 举办的一场编程和创意活动。它是一个聚集地，旨在为硬件和软件工程师提供一个平台，分享项目、学习新技术，并与其他极客和建造者合作。\n\n**🎯 活动目的**  \n- 促进编程和硬件创新的交流与合作。\n- 为参与者提供一个展示自己项目的机会。\n- 学习和探索新技术。\n\n**📚 主要内容**  \n- 分享项目：参与者可以展示自己的项目，获取反馈。\n- 学习新技术：参与者可以学习最新的编程和硬件技术。\n- 合作：参与者可以与其他极客和建造者合作，共同创造。\n\n## 2. 时间安排\n**⏰ 时间表**  \n- **6:30pm**：活动开始，开门。\n- **8:30pm**：短暂展示，介绍，然后开始建造。\n- **1:00am**：活动结束，关灯。\n\n## 4. 要求\n- **🧑‍💻 参与者**：通常为硬件和软件工程师，视容量而定。\n- **📍 地点**：联合办公空间，良好的Wi-Fi，良好的氛围。\n- **📆 时间**：每周二晚6:30 - 1am。\n\n## 5. 重要细节\n- **😎 氛围**：低音音乐。展示后，活动更加严肃，要求不建造的人离开。\n- **ℹ️ 停车**：街对面的停车场或周边街道有付费停车。Uber或公共交通也是选项。\n- **📬 报名**：需要审核，可以通过私信报名短暂展示。",
    "id": "lumaa4600b1ad038bb428bc6943ae4655ab6",
    "name": "黑客之夜 v0.197 - Wynwood",
@@ -2984,54 +3017,6 @@
     {
      "name": "AI赛事通",
      "url": "https://www.competehub.dev/zh/competitions/lumaac500b392bd650cd43388ff78c05dba5"
-    }
-   ]
-  },
-  {
-   "detail": "# AI Tinkerers Paris: Builders Day — Neo4j Mini-Hackathon 比赛内容概括\n\n## 1. 比赛简介\n🚀 **比赛概述**：AI Tinkerers Paris 社区举办的 Neo4j Mini-Hackathon 是一场针对技术爱好者和专业人士的编程挑战赛。该活动旨在提供一个平台，让参与者通过构建基于 Neo4j 图数据库的创新项目来展示他们的技术技能和创造力。\n\n🎯 **背景**：AI Tinkerers Paris 是一个由 4647 名技术专业人士组成的社区，成员在 Python、机器学习、深度学习、自然语言处理和大型语言模型等领域具有深厚的技能。\n\n✅ **目的**：通过这次比赛，社区希望鼓励成员之间的知识分享和技能提升，同时促进基于 Neo4j 的创新解决方案的开发。\n\n📚 **主要内容**：\n- 参与者需要使用 Neo4j 图数据库构建一个创新项目。\n- 项目可以涉及任何领域，如社交网络分析、推荐系统、知识图谱等。\n- 参赛者需在规定时间内完成项目，并提交项目演示和文档。\n\n## 5. 重要细节\n- **地点**：请注册以查看此活动的具体地点。\n- **语言**：比赛将使用英语进行。\n- **提交截止时间**：请关注官方通知以获取具体日期。\n- **评审标准**：项目的创新性、技术实现、文档质量等。\n- **奖项**：获奖者将获得奖品和社区内的认可。",
-   "id": "lumab2d64e359f38e58ba9e8062eff446403",
-   "name": "AI爱好者巴黎：建造者日——Neo4j迷你黑客松",
-   "organizer": "AI TINKERERS PARIS",
-   "official_url": "https://luma.com/rkk11q7i",
-   "type": "黑客松",
-   "tags": [
-    "机器学习/AI",
-    "数据库",
-    "计算机视觉"
-   ],
-   "city": "巴黎，法国",
-   "prize": null,
-   "start": "2026-12-08",
-   "deadline": null,
-   "end": "2026-12-08",
-   "signup": "upcoming",
-   "description": "在实验、编码和指导的下午，用Neo4j构建实践应用。探索知识图谱、GraphRAG和图增强AI应用。",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/lumab2d64e359f38e58ba9e8062eff446403"
-    }
-   ]
-  },
-  {
-   "detail": "$14",
-   "id": "lumab327f8e1bb7aec4515155a8ea4409293",
-   "name": "某处属于我：全体受邀！",
-   "organizer": "DCU TEACHING ENHANCEMENT UNIT AND DCU INNOVATE: CATALYST",
-   "official_url": "https://docs.google.com/forms/d/e/1FAIpQLSf7NRldIrphnLaQ2HGjdUqo3qrWs5aUo9y13Pf-uOlnLhGdnA/viewform",
-   "type": "黑客松",
-   "tags": [],
-   "city": "火花，阿尔伯特学院，都柏林大学格拉斯诺文校区",
-   "prize": "¥300",
-   "start": "2026-12-08",
-   "deadline": null,
-   "end": "2026-12-08",
-   "signup": "upcoming",
-   "description": "如果你想改变学生对归属感的认识，就来参加我们独特的黑客马拉松吧。12月8日星期二，DCU学生和教职工被邀请共同创造提升教学和学习体验中归属感和联系感的解决方案。高等教育署（HEA）的挑战伙伴和DCU学生会将设定场景，而DCU教学提升单位的朋友和DCU创新：催化剂的朋友将保持活力。",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/lumab327f8e1bb7aec4515155a8ea4409293"
     }
    ]
   },
@@ -4408,7 +4393,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "lumaevt-8w9AkoZHCeItY9G",
    "name": "香港Solana AI构建者日",
    "organizer": "PERSONAL、SOLAR (SOLANA中文社群)、MIKE MA、DANIEL ZHANG",
@@ -4789,31 +4774,6 @@
    ]
   },
   {
-   "detail": "# Swift学生挑战2027比赛内容概括\n\n## 1. 比赛简介\n🚀 由Swift编码俱乐部和iOS开发中心主办的Swift学生挑战2027，旨在提供一个互动平台，让对Swift编程和iOS开发感兴趣的学生们能够展示他们的技能和创造力。🎯 比赛背景是鼓励年轻开发者学习Swift编程语言，并激发他们在移动应用开发领域的兴趣。🌍 活动将于12月8日星期二在印度加尔戈蒂亚斯大学举行，为期一天。\n\n**目的：**\n- 提供一个实践Swift编程的平台。\n- 激发学生对iOS开发的兴趣。\n- 培养学生的创新思维和团队协作能力。\n\n**主要内容：**\n- 互动日，由Mustafa Yusuf主持。\n- 学生可以探索项目想法，获取实用技巧。\n- 参与者需带上自己的Mac和创造力。\n- 活动适合所有有想法或需要灵感的学生。\n\n## 2. 时间安排\n- 日期：12月8日星期二\n- 时间：9:30 - 17:00 GMT+5:30\n\n## 4. 要求\n- 参与者需带上自己的Mac。\n- 需要具备一定的Swift编程基础。\n- 活动需要提前报名，并经过审核。\n\n## 5. 重要细节\n- 地点：加尔戈蒂亚斯大学，印度乌塔拉普拉邦诺伊达市，Yamuna Expy 2号地块，Buddha国际赛道对面，17A区。\n- 报名方式：通过活动页面选择门票类型，并填写相关信息。\n- 联系主办人：[Swift编码俱乐部](https://luma.com/user/scc_isdp_gu) 和 [iOS开发中心](https://luma.com/user/usr-okahZbuAEN36Hj5)。",
-   "id": "lumaevt-Bjyiis9dGVsJRsZ",
-   "name": "准备2027年Swift学生挑战赛",
-   "organizer": "PERSONAL、SWIFT CODING CLUB、IOS DEVELOPMENT CENTRE",
-   "official_url": "https://luma.com/bneepx1y",
-   "type": "黑客松",
-   "tags": [
-    "移动开发",
-    "教育"
-   ],
-   "city": "加尔戈提亚斯大学，乌塔拉普拉德什邦，诺伊达市，第17A区，雅穆纳高速公路2号地块，佛陀国际赛道对面，203201",
-   "prize": null,
-   "start": "2026-12-08",
-   "deadline": null,
-   "end": "2026-12-08",
-   "signup": "upcoming",
-   "description": "",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/lumaevt-Bjyiis9dGVsJRsZ"
-    }
-   ]
-  },
-  {
    "detail": "# 比赛简介\n🚀 **Builder's Rooftop v2.0** 是一场专注于科技领域的聚会活动，旨在聚集行业重量级人物和一群技术领域的优秀学生，共同度过一个充满晚餐和演示的夜晚。该活动由 **404 builders** 主办，旨在为行业建设者提供与年轻创新者交流的机会，同时也为年轻建设者提供向成功人士学习的机会。\n\n🎯 **背景**：随着科技行业的快速发展，许多有才华的年轻人在这个领域努力奋斗。然而，他们往往缺乏与行业领袖交流的机会。为了解决这个问题，404 builders 决定举办这场活动，为行业建设者和年轻建设者提供一个交流的平台。\n\n✅ **目的**：\n- 促进行业建设者与年轻建设者之间的交流与合作。\n- 分享行业经验，帮助年轻建设者成长。\n- 为参与者提供一个寻找潜在合作伙伴、客户或建设者的机会。\n\n📚 **主要内容**：\n- **晚餐和演示**：参与者将有机会展示他们正在开发的项目，并从其他参与者那里获得反馈和建议。\n- **行业经验分享**：行业领袖将分享他们的经验和见解，帮助年轻建设者了解行业动态和成功的关键因素。\n- **交流与合作**：参与者将有机会与其他参与者建立联系，寻找潜在的合作机会。\n\n# 重要细节\n- **活动时间**：2027年1月13日星期三，18:00 - 20:00 GMT-5。\n- **地点**：请注册以查看具体地点。\n- **报名方式**：需要审核，请注册申请加入。\n- **参与人数**：还剩1个名额。",
    "id": "lumaevt-BkDwQoNmaBHIipp",
    "name": "建筑屋顶V2.0",
@@ -5124,7 +5084,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "lumaevt-DzpvnLKIFU77DHe",
    "name": "Qwen：AutoRAG黑客松2026",
    "organizer": "PERSONAL、신승엽、박주연、JEFFREY KIM、SOO、JAE",
@@ -6161,31 +6121,6 @@
     {
      "name": "AI赛事通",
      "url": "https://www.competehub.dev/zh/competitions/lumaevt-LYgoDpwrtp4Hwgl"
-    }
-   ]
-  },
-  {
-   "detail": "# Meet Manus 2.0: Hackathon | Villejuif\n\n## 1. 比赛简介\n🚀 Meet Manus 2.0: Hackathon 是一场由 Maxime Vidal 和 Manus Community 主办的技术挑战赛。该比赛旨在鼓励创新思维，激发开发者利用人工智能技术解决实际问题。比赛背景是当前人工智能技术的快速发展，以及其在各个领域的广泛应用。比赛目的在于推动人工智能技术的进步，促进开发者之间的交流与合作，同时为参赛者提供一个展示自己才华的平台。\n\n比赛主要内容是围绕人工智能技术进行创新项目开发，参赛者需在规定时间内完成一个具有创新性和实用性的项目。项目可以涉及但不限于以下领域：\n- 人工智能在医疗健康领域的应用\n- 人工智能在教育领域的创新\n- 人工智能在工业自动化和智能制造中的应用\n- 人工智能在数据分析与预测领域的应用\n\n## 2. 时间安排\n📅 比赛时间：12月7日 8:30 - 12月8日 18:00 GMT+1\n\n## 3. 奖金\n💳 比赛奖金信息未提供。\n\n## 4. 要求\n📚 参赛者需具备一定的编程能力和人工智能知识，能够独立完成项目开发。\n✅ 参赛者需在规定时间内完成项目，并提交项目演示和文档。\n🤝 参赛者需遵守比赛规则，不得抄袭他人作品。\n\n## 5. 重要细节\n📍 比赛地点：Hôtel Mercure Paris Ouest Saint-Germain, 11 Av. des Loges, 78100 Saint-Germain-en-Laye, France\n📞 联系主办人：Maxime Vidal\n🌍 主办方：Maxime Vidal 和 Manus Community\n📸 活动封面图片：![Meet Manus 2.0: Hackathon | Villejuif 的封面图片](https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=2,background=white,quality=75,width=400,height=400/gallery-images/x1/11a76033-3f05-479f-97e3-7a140bf272ff)",
-   "id": "lumaevt-LtNBPvdDgAutgqd",
-   "name": "遇见 Manus 2.0：黑客马拉松 | 维尔朱伊夫",
-   "organizer": "PERSONAL、MAXIME VIDAL、MANUS COMMUNITY",
-   "official_url": "https://luma.com/3z5y7jz6",
-   "type": "黑客松",
-   "tags": [
-    "机器学习/AI",
-    "计算机视觉"
-   ],
-   "city": "巴黎圣日耳曼默克酒店，法国圣日耳曼昂莱78100，洛日大道11号",
-   "prize": null,
-   "start": "2026-12-07",
-   "deadline": null,
-   "end": "2026-12-08",
-   "signup": "upcoming",
-   "description": "",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/lumaevt-LtNBPvdDgAutgqd"
     }
    ]
   },
@@ -7676,7 +7611,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "lumaevt-YJ67macieIllYMo",
    "name": "第一层：3D打印黑客松",
    "organizer": "LOCALHOST:NYC、SOMYA GUPTA、OLIVIA IARMAK、CELIA DAVIS",
@@ -7749,32 +7684,6 @@
     {
      "name": "AI赛事通",
      "url": "https://www.competehub.dev/zh/competitions/lumaevt-YmqHczZ4lTnFzNh"
-    }
-   ]
-  },
-  {
-   "detail": "# Build Your Balanced Team: A Miro x Devin Buildathon 比赛内容概括\n\n## 1. 比赛简介\n🚀 **比赛名称**：Build Your Balanced Team: A Miro x Devin Buildathon\n🎯 **比赛目的**：在两小时内，将提供的启动应用变成人工智能辅导应用。\n📚 **比赛背景**：由Jerry Pierre和其他6人共同主办，旨在通过团队协作和创新思维，将现有应用转化为具有人工智能辅导功能的应用。\n🌍 **主要内容**：参赛者需要在规定时间内，利用Miro平台和Devin的技术支持，将启动应用转化为人工智能辅导应用。\n\n## 2. 时间安排\n📅 **日期**：12月7日星期一\n⏰ **时间**：18:00 - 21:00 GMT-5\n\n## 4. 要求\n✅ **参赛资格**：需要注册并经过审核。\n✅ **参赛地点**：Miami, FL，具体地点需注册后查看。\n\n## 5. 重要细节\n🤝 **主办人**：Jerry Pierre、Mia Pendergast、nader dabit、Devin、Matt Bergland、Sam Shaqour、Miro Community Team\n📈 **奖品与赞助商**：具体奖品和赞助商信息未提及，需注册后了解。\n🛠️ **技术支持**：Miro平台和Devin的技术支持。",
-   "id": "lumaevt-YuFp7zRRMbOBRqH",
-   "name": "构建平衡团队：Miro x Devin 构建挑战",
-   "organizer": "PERSONAL、JERRY PIERRE、MIA PENDERGAST、NADER DABIT、DEVIN、MATT BERGLAND、SAM SHAQOUR、MIRO COMMUNITY TEAM",
-   "official_url": "https://luma.com/os4376pi",
-   "type": "黑客松",
-   "tags": [
-    "机器学习/AI",
-    "教育",
-    "新手友好"
-   ],
-   "city": "迈阿密，佛罗里达",
-   "prize": null,
-   "start": "2026-12-07",
-   "deadline": null,
-   "end": "2026-12-08",
-   "signup": "upcoming",
-   "description": "",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/lumaevt-YuFp7zRRMbOBRqH"
     }
    ]
   },
@@ -8435,7 +8344,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "lumaevt-g6NAgFUHp5MlCV1",
    "name": "GTM工程黑客松编码手册——华沙",
    "organizer": "CODEX COMMUNITY EVENTS、ARTUR WALA、MAKS MAJER",
@@ -9401,32 +9310,6 @@
    ]
   },
   {
-   "detail": "# Demo Night @ WorkOS (December)\n\n## 1. 比赛简介\nDemo Night @ WorkOS 是一个专注于展示和交流的平台，旨在让开发者们分享他们的作品，获取反馈，并结识社区中的其他开发者。该活动由 WorkOS 主办，为参与者提供了一个展示创新技术和解决方案的绝佳机会。活动背景是科技行业的快速发展，以及开发者社区对于交流和学习的重要需求。通过这样的活动，WorkOS 希望能够促进技术创新，加强开发者之间的联系，并推动整个行业的进步。\n\n活动的主要内容是展示各种技术演示（Demos），参与者可以展示他们的项目、应用或技术解决方案。这些演示不仅限于特定的技术领域，而是涵盖了广泛的创新和创意。目的在于激发灵感，促进知识共享，并帮助开发者们从彼此的经验中学习。\n\n## 2. 时间安排\n- **日期**：12月7日\n- **时间**：17:30 - 20:00\n\n## 3. 奖金\n（此部分信息未提供）\n\n## 4. 要求\n- **参与者**：开发者、技术爱好者、创新者\n- **内容**：展示的技术、项目或解决方案\n- **形式**：技术演示（Demos）\n\n## 5. 重要细节\n- **地点**：WorkOS San Francisco, CA\n- **报名**：需要提前报名参加\n- **主办人**：Michael Grinich\n- **相关链接**：\n  - [活动日历](https://luma.com/calendar/cal-Z1tslEBMjjCh4fd)\n  - [WorkOS Events](https://luma.com/calendar/cal-Z1tslEBMjjCh4fd)\n  - [主办人 Michael Grinich](https://luma.com/user/grinich)\n  - [科技](https://luma.com/tech)\n  - [探索](https://luma.com/discover)\n  - [定价](https://luma.com/pricing)\n  - [帮助](https://help.luma.com)\n  - [下载 App](https://luma.com/app)",
-   "id": "lumaevt-rGoxcxRUwVLpCGZ",
-   "name": "工作OS演示之夜（12月）",
-   "organizer": "WORKOS EVENTS、MICHAEL GRINICH、WORKOS",
-   "official_url": "https://luma.com/demo-night-dec2026",
-   "type": "黑客松",
-   "tags": [
-    "机器学习/AI",
-    "区块链",
-    "DevOps"
-   ],
-   "city": "WorkOS，660 Market St，旧金山，CA 94104，美国",
-   "prize": null,
-   "start": "2026-12-08",
-   "deadline": null,
-   "end": "2026-12-08",
-   "signup": "upcoming",
-   "description": "",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/lumaevt-rGoxcxRUwVLpCGZ"
-    }
-   ]
-  },
-  {
    "detail": "# HackFusion - Ai Hackathon\n\n## 1. 比赛简介\n🚀 HackFusion 是一场人工智能领域的黑客马拉松，旨在激发创新思维、促进协作，并鼓励参与者将他们的创意转化为现实。这场比赛由 Aditya Bansal 主办，为参与者提供了一个展示自己技术能力和创造力的平台。\n\n比赛背景：\n- 人工智能技术的快速发展为各行各业带来了无限可能。\n- HackFusion 致力于挖掘和培养新一代的 AI 创新者。\n\n比赛目的：\n- 鼓励参与者探索 AI 技术的边界。\n- 促进跨学科合作，解决现实世界中的问题。\n- 为优秀的 AI 项目提供展示和交流的机会。\n\n主要内容：\n- 参赛者将在规定时间内，围绕 AI 领域的某个主题进行创意开发。\n- 比赛鼓励创新思维，注重实际应用和用户体验。\n- 参赛者需在比赛结束后提交他们的项目成果，包括代码、演示视频等。\n\n## 2. 时间安排\n- 1月10日星期日 10:00 - 16:00 GMT+5:30\n- 地点：Nagarro Corporate Office\n\n## 4. 要求\n- 参赛者需具备一定的编程和 AI 技术基础。\n- 参赛者需在比赛期间保持在线，并与其他参与者协作。\n- 参赛者需遵守比赛规则和道德规范。\n\n## 5. 重要细节\n- 比赛需要审核报名，请确保提供真实有效的信息。\n- 参赛者需在比赛结束后提交项目成果，包括代码、演示视频等。\n- 优秀的项目将有机会获得奖金和荣誉。\n- 欢迎注册参加，共同探索 AI 领域的无限可能！",
    "id": "lumaevt-s1pyJYBpJjx0b9L",
    "name": "黑客融合 - AI黑客松",
@@ -9757,32 +9640,6 @@
    ]
   },
   {
-   "detail": "# AI Builders Guild Vancouver: Holiday Demo Night 比赛内容概括\n\n## 1. 比赛简介\n🚀 **AI Builders Guild Vancouver: Holiday Demo Night** 是一场专注于人工智能（AI）技术的社区活动，旨在为开发者、创始人、设计师等AI爱好者提供一个展示和交流的平台。活动由知名AI专家John Bura主办，于12月7日在加拿大温哥华的The Beaumont Studios举行。\n\n🎯 **背景**：随着人工智能技术的飞速发展，越来越多的创新项目和应用涌现出来。为了促进AI技术的交流与合作，AI Builders Guild Vancouver举办了这场节日演示之夜。\n\n✅ **目的**：通过现场演示和互动交流，展示AI技术的无限可能，激发创新思维，促进AI社区的繁荣发展。\n\n📚 **主要内容**：\n- **五场现场演示**：五名AI建造者将展示他们的创意项目，展示AI技术在各个领域的应用。\n- **社区演示之夜**：参与者可以现场观看演示，并与演示者进行互动交流。\n- **节日版**：活动将以节日氛围呈现，为参与者带来欢乐的体验。\n\n## 2. 时间安排\n🕒 12月7日星期一，18:30 - 21:30 GMT-7\n\n## 4. 要求\n👨‍💻 参与者需具备一定的AI技术基础，对AI技术感兴趣。\n\n## 5. 重要细节\n- **地点**：The Beaumont Studios, 316 W 5th Ave, Vancouver, BC V5Y 1J5, Canada\n- **报名**：请通过活动页面进行报名。\n- **主办人**：John Bura\n- **联系方式**：[John Bura](https://luma.com/user/johnbura) 或 [John Bura](https://x.com/johnbura)",
-   "id": "lumaevt-wTXPDCXAC6mSk4M",
-   "name": "温哥华AI建造师公会：假日演示之夜",
-   "organizer": "PERSONAL、JOHN BURA",
-   "official_url": "https://luma.com/ekojkmms",
-   "type": "黑客松",
-   "tags": [
-    "机器学习/AI",
-    "计算机视觉",
-    "艺术/设计"
-   ],
-   "city": "贝蒙特工作室，加拿大不列颠哥伦比亚省温哥华市，西五街316号，V5Y 1J5",
-   "prize": null,
-   "start": "2026-12-08",
-   "deadline": null,
-   "end": "2026-12-08",
-   "signup": "upcoming",
-   "description": "",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/lumaevt-wTXPDCXAC6mSk4M"
-    }
-   ]
-  },
-  {
    "detail": "# Shelf Life: The CPG Hackathon 比赛内容概括\n\n## 1. 比赛简介\n🚀 **Shelf Life: The CPG Hackathon** 是一场面向工程师、设计师、创始人和CPG运营人员的现场黑客马拉松。该活动旨在解决真实CPG品牌的实际问题，并构建出最终可能出现在实际货架、广告活动和供应链上的工具。\n\n**背景**：随着消费者品牌竞相应用AI，许多进展缓慢。Shelf Life Hackathon旨在加速这一进程，让纽约的构建者们在一天内解决实际问题。\n\n**目的**：\n- 构建出能够解决CPG行业实际问题的工具。\n- 促进工程师、设计师、创始人和CPG运营人员之间的合作。\n- 推动AI在CPG行业的应用。\n\n**主要内容**：\n- **问题陈述**：使用AI帮助CPG品牌更智能地销售、更快地推出或更好地了解其客户。\n- **挑战主题**：\n  - 货架和零售智能：在买家打电话之前捕捉缺货。\n  - 零售媒体和营销：在几分钟内提供50个品牌广告变体。\n  - 消费者洞察：将数千条评论转化为品牌团队能够阅读的见解。\n  - 供应链和需求：在承诺库存之前预测促销活动的提升。\n- **活动流程**：\n  - 品牌提供的真实挑战，由拥有者本人展示。\n  - 赞助商的开场演示。\n  - 约6小时的专注构建。\n  - 决赛选手在品牌领导和评委面前进行演示。\n\n## 2. 时间安排\n📅 2027年1月16日星期六，9:00 - 18:00 GMT-5\n\n## 3. 奖金\n💳 奖项待定\n\n## 4. 要求\n🤝 参赛者需具备以下背景：\n- 建立在消费者、零售或商业领域的创始人。\n- CPG运营人员：品牌经理、品类经理、零售媒体和供应链人员。\n- 工程师（全栈、后端、前端、AI/ML）。\n- 设计师和产品人员。\n- 任何曾站在杂货架上想“我可以解决这个问题”的人。\n\n## 5. 重要细节\n- **主办方**：localhost:nyc\n- **地点**：请注册以查看此活动的具体地点。\n- **赞助商**：待定\n- **评委**：待定",
    "id": "lumaevt-whGp8egmrojNl1q",
    "name": "货架寿命：消费品黑客松",
@@ -10015,7 +9872,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "lumaevt-yXU1EcOnf8eICOm",
    "name": "呵呵黑客：人工智能安全与代理AI黑客松",
    "organizer": "INNOVIS VC、TYMON SOSNOWSKI、KACPER CZAPSKI、MAREK SWIATEK、MIKOŁAJ SAPEK",
@@ -10112,32 +9969,6 @@
     {
      "name": "AI赛事通",
      "url": "https://www.competehub.dev/zh/competitions/lumaevt-ynnluSstXlnxhvt"
-    }
-   ]
-  },
-  {
-   "detail": "# Degrees of Freedom: Embodied AI Builders Night @ Mission Robotics\n\n## 1. 比赛简介\n🚀 **比赛概述**：Degrees of Freedom: Embodied AI Builders Night 是由 Mission Robotics 主办的一场专注于人工智能（AI）和机器人技术的活动。该活动旨在提供一个平台，让参与者能够探索和构建具有自主性的机器人，并展示他们的创新成果。\n\n🎯 **背景**：随着人工智能技术的快速发展，机器人技术也在不断进步。Mission Robotics 致力于推动机器人技术的创新和应用，希望通过举办此类活动，激发更多人对机器人技术的兴趣，并促进相关领域的交流与合作。\n\n✅ **目的**：\n- 促进人工智能和机器人技术的创新与发展。\n- 为参与者提供一个展示自己技能和创造力的平台。\n- 增强参与者之间的交流与合作。\n\n📚 **主要内容**：\n- 参与者将有机会展示他们设计的机器人，并与其他参与者交流心得。\n- 活动将包括专家讲座、技术分享和互动环节。\n- 参与者可以学习到最新的机器人技术和人工智能应用。\n\n## 2. 时间安排\n📅 **日期**：12月7日（周一）\n🕒 **时间**：18:00-21:00\n\n## 4. 要求\n🤖 **参与者要求**：\n- 对人工智能和机器人技术有浓厚兴趣。\n- 拥有相关技能和经验，如编程、机械设计等。\n- 准备好展示自己的机器人作品。\n\n## 5. 重要细节\n📍 **地点**：San Francisco, United States\n👨‍💻 **主办人**：Lisa Cheng\n📈 **参加人数**：164人\n📝 **注册方式**：报名参加活动以获取详细地址信息。",
-   "id": "lumaevt-ys4jOrhHZ61KCEU",
-   "name": "自由度：具身AI建造者之夜 @ 使命机器人",
-   "organizer": "MISSION ROBOTICS、LISA CHENG、MATTIE FAIRCHILD",
-   "official_url": "https://luma.com/mission-khoj",
-   "type": "黑客松",
-   "tags": [
-    "机器学习/AI",
-    "机器人",
-    "计算机视觉"
-   ],
-   "city": "旧金山，加州",
-   "prize": null,
-   "start": "2026-12-08",
-   "deadline": null,
-   "end": "2026-12-08",
-   "signup": "upcoming",
-   "description": "",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/lumaevt-ys4jOrhHZ61KCEU"
     }
    ]
   },
@@ -10647,6 +10478,50 @@
    ]
   },
   {
+   "detail": "# Craft N Code (UP) 比赛内容概括\n\n## 1. 比赛简介\nCraft N Code (UP) 是由国际信息技术学院 (IIIT), Bhubaneswar 主办的一项编程竞赛。该比赛旨在为乌塔拉普拉邦各大学院的学生提供一个展示创新、创造力和编码技能的平台。参赛者将有机会开发技术驱动型解决方案，并争取进入由 IIIT Bhubaneswar 主办的 Craft N Code National Hackathon。\n\n**比赛背景**：Craft N Code 比赛旨在鼓励学生参与科技创新，提升他们的编程能力和问题解决技巧。\n\n**比赛目的**：\n- 提升学生的编程技能和创新思维。\n- 为学生提供一个展示自己才能的舞台。\n- 促进学生之间的交流和合作。\n\n**主要内容**：\n- 参赛者需组成 2-4 人的团队。\n- 比赛形式为问答 & 寻宝游戏。\n- 团队需在规定时间内完成挑战，并开发技术解决方案。\n\n## 2. 时间安排\n- **注册截止日期**：2026年12月31日，上午10:29。\n- **决赛时间**：2027年2月5日，凌晨2:30至2:30。\n\n## 3. 奖金\n- **总奖金**：₹ 50,000 现金。\n- **获奖者**：将获得证书和奖杯。\n- **参与者**：将获得参与证书。\n\n## 4. 要求\n- **参赛资格**：本科生、研究生、工程学生、管理、艺术、商业、科学、法律、医学等相关专业学生。\n- **团队规模**：2-4 人。\n\n## 5. 重要细节\n- **比赛平台**：通过 Unstop 平台提交。\n- **决赛形式**：线下决赛，在 IIIT Bhubaneswar 校园内进行。\n- **更多信息**：请访问比赛官网或联系组织者获取详细信息。",
+   "id": "unstop1730325",
+   "name": "工艺N码（UP）",
+   "organizer": null,
+   "official_url": "https://unstop.com/hackathons/craft-n-code-up-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-bhu-1730325",
+   "type": "黑客松",
+   "tags": [],
+   "city": "线上",
+   "prize": "¥4,300",
+   "start": "2026-11-27",
+   "deadline": null,
+   "end": "2027-02-06",
+   "signup": "open",
+   "description": "Craft N Code (UP) 黑客马拉松是由IIIT Bhubaneswar举办的省级选拔赛，专门面向乌塔拉普拉邦各高校的学生。这是学生展示创新、创造力和编程技能的机会。黑客马拉松遵循结构化评估流程，团队将有机会了解挑战、头脑风暴创新想法、开发技术驱动解决方案并展示他们的项目。活动注册截止日期为2026年12月31日，最终提交截止日期为2027年2月6日。总决赛将在IIIT Bhubaneswar校内线下举行。奖品价值50,000卢比，包括冠军证书和参与证书。",
+   "sources": [
+    {
+     "name": "AI赛事通",
+     "url": "https://www.competehub.dev/zh/competitions/unstop1730325"
+    }
+   ]
+  },
+  {
+   "detail": "# Craft N Code (Maharashtra) 比赛内容概括\n\n## 1. 比赛简介\nCraft N Code (Maharashtra) 是一场面向马哈拉施特拉邦各大学学生的编程竞赛。该比赛旨在提供一个平台，让学生展示他们的创新、创造力和编程技能。参赛者将有机会开发技术驱动型解决方案，并争取进入由IIIT Bhubaneswar主办的Craft N Code National Hackathon。\n\n比赛由ACM学生分会和VNIT纳格普尔共同组织，面向所有学科背景的学生，包括本科生、研究生、工程学生、管理、艺术、商业、科学、法律和医学等。\n\n## 2. 时间安排\n- **1月8日**：纳格普尔VNIT的离线黑客马拉松\n- **2月5日**：在IIIT Bhubaneswar的离线决赛\n\n## 3. 奖金\n- **总奖金**：₹ 50,000\n- **冠军**：₹ 50,000现金、证书、奖杯\n- **参与证书**：所有参赛者都将获得参与证书\n\n## 4. 要求\n- **团队规模**：2 - 4人\n- **参赛资格**：本科生、研究生、工程学生、管理、艺术、商业、科学、法律和医学等学科背景的学生\n\n## 5. 重要细节\n- **比赛形式**：离线黑客马拉松\n- **比赛内容**：开发技术驱动型解决方案\n- **报名方式**：通过Unstop平台注册\n- **注册费用**：₹ 299\n- **更多信息**：请访问Unstop平台获取更多详细信息",
+   "id": "unstop1747120",
+   "name": "工艺N代码（马哈拉施特拉邦）",
+   "organizer": null,
+   "official_url": "https://unstop.com/hackathons/craft-n-code-maharashtra-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-1747120",
+   "type": "黑客松",
+   "tags": [],
+   "city": "ACM学生分会，印度，纳西克，马哈拉施特拉邦，VNIT",
+   "prize": "¥4,300",
+   "start": "2027-01-08",
+   "deadline": null,
+   "end": "2027-02-06",
+   "signup": "upcoming",
+   "description": "Craft N Code（马哈拉施特拉邦）黑客马拉松是专为马哈拉施特拉邦各高校学生举办的省级选拔赛。由纳格浦尔VNIT的ACM学生分会组织，该黑客马拉松旨在展示创新、创造力和编程技能。来自工程、管理、艺术、科学等多个学科的2-4人团队均有资格参加。黑客马拉松包括在纳格浦尔VNIT的线下初赛，随后在IIIT布巴内斯瓦尔进行线下决赛。活动提供价值50,000卢比奖金，包括现金和证书，以及所有参与者的参与证书。",
+   "sources": [
+    {
+     "name": "AI赛事通",
+     "url": "https://www.competehub.dev/zh/competitions/unstop1747120"
+    }
+   ]
+  },
+  {
    "detail": "暂无内容",
    "id": "unstop1761846",
    "name": "拉宾贾顿：Prime 1",
@@ -10847,7 +10722,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "unstop1798287",
    "name": "2026种子黑客松",
    "organizer": null,
@@ -10869,6 +10744,30 @@
     {
      "name": "AI赛事通",
      "url": "https://www.competehub.dev/zh/competitions/unstop1798287"
+    }
+   ]
+  },
+  {
+   "detail": "# OrbitX - Cosmos科学俱乐部主办的首席黑客马拉松\n\n## 1. 比赛简介\nOrbitX - Cosmos科学俱乐部主办的首席黑客马拉松是由Manipal大学（MU）在斋普尔举办的软件开发和活动管理竞赛。该比赛旨在激发创新思维，鼓励学生团队通过技术解决方案解决实际问题。比赛分为三个阶段，涵盖在线提交、黑客马拉松阶段和展示环节。\n\n## 2. 时间安排\n- **注册截止日期**：2027年1月4日，10:30 AM\n- **第一轮（在线）**：2026年12月25日中午12:00 IST至2027年1月5日中午12:00 IST\n- **第二轮（黑客马拉松阶段）**：2027年1月13日晚上8:00 IST至2027年1月14日早上6:00 IST\n- **第三轮（展示阶段）**：2027年1月14日下午3:00 IST至1月15日...\n\n## 3. 奖金\n- **总奖金池**：₹25,000 + 独家好礼\n- **第一名**：₹10,000现金\n- **第二名**：₹7,000现金\n- **第三名**：₹5,000现金\n- **第四名**：₹2,000现金\n- **第五名**：₹1,000现金\n- **所有参与者**：参与证书\n- **实物奖品**：给顶尖表现者的纪念品\n\n## 4. 要求\n- **团队规模**：1至4名成员\n- **资格**：任何人都可以申请\n\n## 5. 重要细节\n- **活动格式**：分为三个阶段，包括在线提交、黑客马拉松阶段和展示环节。\n- **第一轮**：通过Unstop平台提交。\n- **第二轮**：在Unstop上进行的夜间黑客和提交窗口。\n- **第三轮**：团队展示他们的项目。\n\n🚀🎯✅🌍🤖🏥💳📚📈💡🤝⚙️👨‍💻🛠️",
+   "id": "unstop1801235",
+   "name": "轨道X - 宇宙：科学俱乐部顶级黑客马拉松",
+   "organizer": null,
+   "official_url": "https://unstop.com/hackathons/orbitx-premier-hackathon-by-cosmos-the-science-club-manipal-university-mu-jaipur-1801235",
+   "type": "黑客松",
+   "tags": [
+    "机器学习/AI"
+   ],
+   "city": "印度，IN",
+   "prize": "¥2,100",
+   "start": "2026-12-25",
+   "deadline": null,
+   "end": "2027-01-15",
+   "signup": "upcoming",
+   "description": "OrbitX - Cosmos：科学俱乐部顶级黑客马拉松：由印度斋普尔的 Manipal 大学组织的黑客马拉松。面向 1 至 4 人的团队，聚焦软件开发和活动管理。活动分为三轮：在线提交、离线黑客攻击和提交、以及展示环节。黑客马拉松总奖金池为 25,000 印度卢比，设有现金奖和获奖证书。活动对所有人均开放，旨在鼓励参与者之间的创新与合作。",
+   "sources": [
+    {
+     "name": "AI赛事通",
+     "url": "https://www.competehub.dev/zh/competitions/unstop1801235"
     }
    ]
   },
@@ -11002,7 +10901,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "unstop1810554",
    "name": "曼特拉斯特拉",
    "organizer": null,
@@ -11155,6 +11054,32 @@
    ]
   },
   {
+   "detail": "# VishwaNova 2.0 比赛内容概括\n\n## 1. 比赛简介\nVishwaNova 2.0 是由 AViNYA 在印度普纳的 Dr. Vishwanath Karad MIT World Peace University 举办的全国级开放创新展。该比赛旨在提供一个平台，让创意思考者、创新者、开发者和有抱负的企业家将他们的想法转化为有影响力的解决方案，并展示他们的创新。比赛没有预定义的主题、路线或软件与硬件限制，参与者可以自由展示他们所构建或希望构建的任何东西，无论是工作原型、基于研究的设备、应用程序、机器还是社会影响解决方案。\n\n## 2. 时间安排\n- **第一轮 - 在线**:\n  - **注册截止日期**: 2026年12月25日，上午10:30\n  - **提交PPT和视频截止日期**: 2026年12月25日，上午10:29\n  - **第一轮结果公布**: 2027年1月5日\n\n## 3. 奖金\n- **总奖金价值**: ₹3,00,000\n- **冠军**: ₹50,000 现金 + 证书\n- **亚军**: ₹30,000 现金 + 证书\n- **季军**: ₹10,000 现金 + 证书\n- **安慰奖**: ₹10,000 现金 + 证书\n- **类别奖**: 现金奖励 + 证书\n- **学校排名奖**: 现金奖励 + 证书\n- **参与证书**: 所有参与者都将获得参与证书\n\n## 4. 要求\n- **团队人数**: 2 - 4 人\n- **参赛者资格**: 本科生、研究生、工程学生、管理、艺术、商业、科学、法律、医学等领域的在校学生\n- **注册费**: 每队 ₹200\n- **提交材料**: \n  - 解释项目的PPT\n  - 2-3分钟的视频，解释并展示原型\n\n## 5. 重要细节\n- **比赛主题**: 开放创新\n- **比赛地点**: Dr. Vishwanath Karad MIT World Peace University, Pune, Maharashtra\n- **比赛形式**: 在线提交PPT和视频\n- **比赛目标**: 鼓励创新思维，展示学生和年轻创业者的创新成果\n- **合作伙伴**: AViNYA",
+   "id": "unstop1830666",
+   "name": "维世诺瓦2.0",
+   "organizer": null,
+   "official_url": "https://unstop.com/hackathons/vishwanova-20-mit-world-peace-university-pune-maharashtra-1830666",
+   "type": "黑客松",
+   "tags": [
+    "开放式",
+    "工程开发",
+    "社会公益"
+   ],
+   "city": "印度，IN",
+   "prize": "¥26,000",
+   "start": "2026-12-14",
+   "deadline": null,
+   "end": "2026-12-25",
+   "signup": "upcoming",
+   "description": "VishwaNova 2.0 是由 AViNYA 在浦那的维什瓦纳特·卡拉德MIT世界和平大学举办的国家级开放创新博览会。旨在汇聚创意思考者、创新者、开发者和有志创业的年轻人。鼓励来自印度的学生将他们的想法转化为有影响力的解决方案并展示他们的创新。活动面向包括本科生、研究生以及来自工程、管理、艺术、商业、科学、法律、医学和中小学在内的广泛学生群体。黑客马拉松对每队收取200卢比的注册费，并设有提交环节，要求团队提交PPT和视频来解释和展示他们的原型。奖品总额为30万卢比，包括现金奖、证书和认可。",
+   "sources": [
+    {
+     "name": "AI赛事通",
+     "url": "https://www.competehub.dev/zh/competitions/unstop1830666"
+    }
+   ]
+  },
+  {
    "detail": "# Craft N Code (安得拉邦) 比赛内容概括\n\n## 1. 比赛简介\nCraft N Code 是由国际信息技术学院 (IIIT) 巴布纳举办的全国性黑客马拉松活动的一部分。该活动旨在为安得拉邦各高校的学生提供一个展示创新、创造力和编码技能的平台。参赛者将有机会开发技术驱动型解决方案，并争取进入全国黑客马拉松的资格。\n\n**背景**：Craft N Code 是一个旨在鼓励学生创新和技术发展的竞赛，它为有才华的学生提供了一个展示自己技能的机会。\n\n**目的**：\n- 鼓励学生创新和技术发展。\n- 提供一个展示技能和创造力的平台。\n- 促进团队合作和技术交流。\n\n**主要内容**：\n- 参赛者需组成2-4人的团队。\n- 团队需开发一个技术驱动型解决方案。\n- 演示是强制性的，原型是可选的。\n- 比赛分为线上提交和线下决赛两个阶段。\n\n## 2. 时间安排\n- **注册截止日期**：2026年12月31日，上午10:29\n- **线上提交截止日期**：2027年2月5日，凌晨2:30\n- **线下决赛**：在IIIT Bhubaneswar校园内举行\n\n## 3. 奖金\n- **总奖金**：₹ 50,000\n- **冠军**：₹ 50,000 现金、证书、奖杯\n- **参与证书**：所有参赛者都将获得参与证书\n\n## 4. 要求\n- **团队规模**：2-4人\n- **参赛资格**：本科生、研究生、工程学生、管理、艺术、商业、科学、法律、医学等领域的学生均可参加\n\n## 5. 重要细节\n- **地点**：线上提交，线下决赛在IIIT Bhubaneswar校园内举行\n- **提交方式**：通过Unstop平台提交\n- **演示和原型**：演示是强制性的，原型是可选的\n- **重要日期**：注册截止日期为2026年12月31日，上午10:29\n- **联系方式**：向组织者发送查询",
    "id": "unstop1831381",
    "name": "工艺N代码（安得拉邦）",
@@ -11277,7 +11202,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "unstop1832178",
    "name": "2026 BuildWithBold 印度全国黑客马拉松",
    "organizer": null,
@@ -11502,6 +11427,329 @@
    ]
   },
   {
+   "detail": "$14",
+   "id": "unstop1840666",
+   "name": "2026 DCC黑客马拉松 - 网络攻击 | 根探针",
+   "organizer": null,
+   "official_url": "https://unstop.com/hackathons/dcc-hackathon-2026-cyberstrike-root-probe-jai-hind-college-mumbai-maharashtra-1840666",
+   "type": "黑客松",
+   "tags": [
+    "网络安全",
+    "机器学习/AI"
+   ],
+   "city": "贾伊·欣德学院，孟买，马哈拉施特拉邦，印度",
+   "prize": null,
+   "start": "2026-12-15",
+   "deadline": null,
+   "end": "2026-12-16",
+   "signup": "upcoming",
+   "description": "DCC黑客马拉松2026 – 网络打击 | 根探针是由DOT COM Club（DCC）和孟买贾伊·欣德学院共同举办的为期两天的线下创新活动。旨在汇集创意思考者、问题解决者和有志开发者，共同协作，开发针对现实挑战的创新解决方案。活动面向本科生、研究生、工程学生以及来自管理、艺术、商业、科学、法律和医学等各个学科的学生。活动将于2026年12月15日至16日在孟买贾伊·欣德学院举行。参与者将在竞争环境中展示他们的技术技能、创造力、团队合作和问题解决能力。报名截止日期为2026年12月13日。奖品和奖励将很快揭晓。",
+   "sources": [
+    {
+     "name": "AI赛事通",
+     "url": "https://www.competehub.dev/zh/competitions/unstop1840666"
+    }
+   ]
+  },
+  {
+   "detail": "# Bitathon 2027 比赛内容概括\n\n## 1. 比赛简介\nBitathon 2027 是由戈亚管理学院（GIM）的数据科学和分析俱乐部Cognition主办的数据分析和挖掘锦标赛，与SAS合作。该比赛旨在鼓励对数据处理、数据操作和分析充满热情的本科生和研究生接受具有挑战性的数据问题并细致地解决它们。\n\n**背景**：随着数据科学和分析在各个行业中的重要性日益增加，Bitathon 2027 为年轻才智提供了一个展示其技能和创造力的平台。\n\n**目的**：\n- 鼓励学生参与数据分析和挖掘。\n- 培养学生的创新思维和解决问题的能力。\n- 提供与行业领导者SAS合作的宝贵机会。\n\n**主要内容**：\n- 比赛分为三个阶段：在线测试、黑客马拉松和成果展示。\n- 参赛者需要解决由SAS发布的数据问题。\n- 团队需要提交代码、报告和演示文稿供评审团审阅。\n\n## 2. 时间安排\n- **1月22日**：注册截止日期。\n- **1月23日至24日**：在线测试（SAS平台）。\n- **2月10日至11日**：戈亚GIM校园黑客马拉松（SAS平台）。\n- **2月13日**：成果展示。\n\n## 3. 奖金\n- **冠军**：SAS培训（价值高达9拉克）和现金奖50,000卢比。\n- **亚军**：SAS培训（价值高达6拉克）和现金奖30,000卢比。\n- **季军**：SAS培训（价值高达3拉克）和现金奖20,000卢比。\n\n## 4. 要求\n- 参赛者必须是全日制本科或研究生课程的学生。\n- 每个团队可以由1至3人组成。\n- 提供免费住宿。\n\n## 5. 重要细节\n- 比赛地点：戈亚管理学院，桑奎利姆，戈亚，印度。\n- 参赛资格：工程学生、本科生、研究生、管理、艺术、商业、科学及其他。\n- 比赛语言：由参与者自行决定。\n- 评审标准：能力、基础SAS、数据科学和统计学知识。",
+   "id": "unstop1842626",
+   "name": "比特马拉松2027",
+   "organizer": null,
+   "official_url": "https://unstop.com/hackathons/bitathon-2027-goa-institute-of-management-gim-goa-1842626",
+   "type": "黑客松",
+   "tags": [
+    "机器学习/AI"
+   ],
+   "city": "印度果阿，圣奎利姆，果阿管理学院",
+   "prize": "¥4,300",
+   "start": "2027-01-22",
+   "deadline": null,
+   "end": "2027-02-13",
+   "signup": "upcoming",
+   "description": "2027年Bitathon是一项由Goa管理学院认知-数据科学与分析俱乐部主办的数据分析和挖掘锦标赛。它面向来自各个学科的研究生和研究生，包括工程、管理、艺术、商业、科学等。黑客马拉松分为三个阶段：在线测试、GIM Goa校园黑客马拉松和最终展示。参与者将解决数据问题，并基于他们的能力、SAS、数据科学和统计学知识进行评判。活动提供包括SAS数据科学培训和认证以及最高19卢比的现金奖。",
+   "sources": [
+    {
+     "name": "AI赛事通",
+     "url": "https://www.competehub.dev/zh/competitions/unstop1842626"
+    }
+   ]
+  },
+  {
+   "detail": "# WCE黑客马拉松2027\n\n## 比赛简介\n🚀 **WCE黑客马拉松2027** 是由沃尔昌理工学院举办的第11届旗舰黑客马拉松，旨在鼓励创新、协作和解决现实世界挑战。比赛分为两轮，第一轮在线进行，包括注册、理念提交和在线展示环节。第二轮为离线实施环节，在沃尔昌理工学院举行。\n\n## 时间安排\n📅 **注册截止日期**：12月22日，10:29 AM\n\n### 第一轮 - 理念提交（在线）\n📅 12月5日 - 12月26日，10:29 AM\n\n### 第一轮 – 在线展示环节\n📅 12月23日 - 12月31日，10:29 AM\n\n### 第二轮 – 实施（离线）\n📅 1月26日，7:30 PM - 1月27日，7:30 PM\n\n## 奖金\n💳 **总奖金**：₹ 1,50,000\n\n### 专家赛道\n🏆 **冠军**：₹45,000 现金 + 证书\n🏆 **亚军**：₹20,000 现金 + 证书\n🏆 **季军**：₹10,000 现金 + 证书\n\n### 初学者赛道\n🏆 **冠军**：₹35,000 现金 + 证书\n🏆 **亚军**：₹25,000 现金 + 证书\n🏆 **季军**：₹10,000 现金 + 证书\n\n## 要求\n🤝 **团队规模**：2 - 4 名成员\n🤝 **资格要求**：本科生、研究生、工程学生、管理专业学生\n\n## 重要细节\n📚 **比赛地点**：沃尔昌理工学院，桑利，马哈拉施特拉邦，印度\n📚 **比赛内容**：软件开发、测验 & 寻宝游戏\n📚 **比赛目标**：创新、协作并开发解决现实世界挑战的解决方案",
+   "id": "unstop1844833",
+   "name": "2027 WCE黑客马拉松",
+   "organizer": null,
+   "official_url": "https://unstop.com/hackathons/wce-hackathon-2027-walchand-college-of-engineering-1844833",
+   "type": "黑客松",
+   "tags": [
+    "新手友好",
+    "计算机视觉",
+    "机器学习/AI"
+   ],
+   "city": "印度马哈拉施特拉邦桑格利瓦卡尔汉德工程学院",
+   "prize": "¥13,000",
+   "start": "2026-12-05",
+   "deadline": null,
+   "end": "2027-01-27",
+   "signup": "open",
+   "description": "WCE黑客马拉松2027是WCE ACM学生分会组织的旗舰黑客马拉松的第11届。这是一场以问答和寻宝为主题的软件开发黑客马拉松。该活动面向本科生、研究生工程和管理学生。活动分为两轮：在线提交和展示环节，随后在桑利的瓦昌理工学院进行线下实施环节。专家组和新手组的顶尖三支队伍将争夺价值15万卢比的大奖。",
+   "sources": [
+    {
+     "name": "AI赛事通",
+     "url": "https://www.competehub.dev/zh/competitions/unstop1844833"
+    }
+   ]
+  },
+  {
+   "detail": "# Realms 2.0 – 国家XR黑客马拉松\n\n## 1. 比赛简介\nRealms 2.0 – 国家XR黑客马拉松是由K.J. Somaiya工程学院Team Vision组织的一项国家级扩展现实（XR）黑客马拉松。作为SIIF节的一部分，与riidl合作，该比赛旨在挑战学生和创新者将想法转化为功能性的虚拟现实（VR）和增强现实（AR）解决方案。\n\n**背景**：随着技术的进步，XR技术在工业、医疗、教育等领域展现出巨大的潜力。Realms 2.0旨在激发创新思维，推动XR技术的实际应用。\n\n**目的**：\n- 鼓励学生和创新者探索XR技术的潜力。\n- 解决工业、医疗和教育领域的现实世界问题。\n- 培养团队合作精神和创新思维。\n\n**主要内容**：\n- 参与者将在三个领域的现实世界问题陈述上工作：工业与培训、医疗/医疗技术、教育/教育技术。\n- 目标是构建可展示沉浸式技术实际影响的可工作原型。\n\n## 2. 时间安排\n- **12月4日 - 12月30日**：第一轮 – 在线想法提交\n- **1月6日 - 1月15日**：第二轮 – 导师辅导 & 原型开发\n- **1月16日 - 1月18日**：最终决赛 – 线下黑客马拉松\n\n## 3. 奖金\n- **一等奖**：10万卢比现金，riidl预孵化，行业路演 & 50%种子资金\n- **二等奖**：5万卢比现金，riidl预孵化，行业路演 & 50%种子资金\n- **优秀团队**：riidl预孵化支持，包括辅导、实验室访问和创业指导\n\n## 4. 要求\n- **团队规模**：2 - 4名成员\n- **参赛资格**：本科生、研究生、工程学生、管理、艺术、商业、科学、法律、医学、经验丰富的专业人士\n\n## 5. 重要细节\n- **报名截止日期**：12月20日\n- **比赛地点**：K.J. Somaiya工程学院，孟买，马哈拉施特拉邦\n- **联系方式**：向组织者发送查询",
+   "id": "unstop1844916",
+   "name": "领域2.0 - 国家XR黑客松",
+   "organizer": null,
+   "official_url": "https://unstop.com/hackathons/realms-20-national-xr-hackathon-kj-somaiya-college-of-science-commerce-mumbai-maharashtra-1844916",
+   "type": "黑客松",
+   "tags": [
+    "AR/VR",
+    "机器学习/AI",
+    "教育"
+   ],
+   "city": "印度，IN",
+   "prize": "¥13,000",
+   "start": "2026-12-04",
+   "deadline": "2026-12-20",
+   "end": "2027-01-18",
+   "signup": "open",
+   "description": "《领域2.0 – 国家XR黑客马拉松》是由团队愿景、K.J.索马里亚工程学院组织的国家级扩展现实（XR）黑客马拉松，作为SIIF节的一部分。这是与riidl的合作，挑战学生和创新者开发功能性的虚拟现实（VR）和增强现实（AR）解决方案。黑客马拉松面向本科生、研究生、工程学生以及来自管理、艺术、商业、科学、法律、医疗等领域以及经验丰富的专业人士。该活动奖金池为15万卢比。参与者将在三个领域的现实世界问题陈述上工作：行业与培训、医疗/医疗技术、教育/教育技术。黑客马拉松分为三个阶段：在线创意提交、辅导与原型开发，以及最终决赛——在K.J.索马里亚工程学院举办的线下黑客马拉松。目标是构建能够展示沉浸",
+   "sources": [
+    {
+     "name": "AI赛事通",
+     "url": "https://www.competehub.dev/zh/competitions/unstop1844916"
+    }
+   ]
+  },
+  {
+   "detail": "# Gronex工程杯#2：生产事件调试竞赛\n\n## 1. 比赛简介\n🚀 **Gronex工程杯#2** 是由Gronex（gronex.org）举办的免费、公开的60分钟实时生产事件竞赛。Gronex是一个专注于机器编码、低级设计和生产调试面试的练习平台。\n\n**背景**： 该竞赛旨在提供一个实践平台，让参与者能够解决真实的生产事件，提升他们的调试技能。\n\n**目的**： \n- 提升参与者的生产事件调试技能。\n- 为参与者提供一个展示自己技能的舞台。\n- 促进软件测试领域的知识交流。\n\n**主要内容**：\n- 参与者将面对一个真实的生产事件。\n- 提供的资料包括日志、指标和损坏的代码库。\n- 参与者需要找到问题的根本原因，并在Gronex在线IDE上用Java、Python、Node.js或C++发布修复。\n- 提交将在可见和隐藏的测试上自动评分。\n\n## 2. 时间安排\n📅 **竞赛时间**： 2026年12月18日星期五，7:00 PM至8:00 PM IST。\n\n## 3. 奖金\n💳 **奖品**：\n- 前3名获胜者每人获得1个月的Gronex Premium免费服务。\n- 所有提交者都将获得证书。\n\n## 4. 要求\n📝 **要求**：\n- 个人参与。\n- 熟悉Java、Python、Node.js或C++编程语言。\n- 对软件测试和生产事件调试有基本的了解。\n\n## 5. 重要细节\n🤝 **重要细节**：\n- 所有人均可参与，包括学生和在职专业人士。\n- 参赛者需要在Unstop上注册，然后在gronex.org上使用相同的电子邮件注册竞赛。\n- 竞赛将在在线平台gronex.org上进行。",
+   "id": "unstop1847086",
+   "name": "格罗内克斯工程杯#2：生产事故调试大赛",
+   "organizer": null,
+   "official_url": "https://unstop.com/hackathons/gronex-engineering-cup-2-production-incident-debugging-contest-gronex-1847086",
+   "type": "黑客松",
+   "tags": [
+    "DevOps",
+    "机器学习/AI"
+   ],
+   "city": "线上",
+   "prize": null,
+   "start": "2026-12-18",
+   "deadline": null,
+   "end": "2026-12-18",
+   "signup": "upcoming",
+   "description": "格罗内克斯工程杯#2：生产事件调试竞赛是一个免费、公开的60分钟现场生产事件竞赛，在格罗内克斯（gronex.org）平台上举行，该平台是机器编码、低级设计和生产调试面试的实践平台。竞赛对所有人均开放，包括学生和在职专业人士。参赛者将面临一个真实的生产事件，提供日志、指标和损坏的代码库，必须找到根本原因并在Java、Python、Node.js或C++中发布修复方案。提交将在可见和隐藏测试上自动评分。竞赛将于2026年12月18日星期五晚上7:00至8:00 IST举行。获胜者将免费获得一个月的格罗内克斯高级会员资格，所有参赛者都将获得证书。",
+   "sources": [
+    {
+     "name": "AI赛事通",
+     "url": "https://www.competehub.dev/zh/competitions/unstop1847086"
+    }
+   ]
+  },
+  {
+   "detail": "# CGCU AgentForge 2027 – Building the Future of Enterprise AI & Autonomous Systems\n\n## 1. 比赛简介\n🚀 **比赛背景**：CGCU AgentForge 2027 是一场聚焦于企业人工智能和自主系统领域的黑客松活动，旨在鼓励创新和跨学科合作，推动人工智能技术的发展和应用。\n\n🎯 **比赛目的**：通过比赛，鼓励参与者探索和展示他们在人工智能代理、自主系统、企业自动化解决方案等领域的创新能力和技术实力。\n\n**主要内容**：\n- 人工智能代理和代理人工智能应用\n- 自主人工智能系统和多代理架构\n- 企业人工智能自动化解决方案\n- 生成式人工智能和大型语言模型应用\n- 人工智能驱动的机器人和智能自动化\n- 人工智能在医疗保健、教育、农业和智能城市中的应用\n- 人工智能驱动的网络安全和金融科技解决方案\n- 人工智能在治理、可持续性和社会影响中的应用\n- 工业4.0、数字孪生和智能制造\n- 人工智能研究、新颖算法和应用人工智能创新\n\n## 2. 时间安排\n📅 **日期**：2027年4月18日至22日\n📍 **地点**：CGC University, Mohali, Punjab, India\n\n## 3. 奖金\n💳 **奖金总额**：₹1,58,000\n- 一等奖（印度国家类别）：₹1,00,000 现金 + 证书\n- 二等奖（印度国家类别）：₹50,000 现金 + 证书\n- 一等奖（国际项目类别）：$3,000 现金 + 证书\n- 二等奖（国际项目类别）：$5,000 现金 + 证书\n\n## 4. 要求\n🤝 **团队规模**：1 - 5 Members\n📚 **资格要求**：本科生、研究生、工程学生、管理、艺术、商业、科学及其他领域的学生均可参加。\n\n## 5. 重要细节\n- **项目展示 & 创新挑战**：参与者需展示他们的创新项目，涉及上述提到的多个领域。\n- **相关机会**：比赛期间，参与者有机会了解和参与其他相关活动和竞赛。\n- **反馈 & 评分**：参与者可以提供反馈和评分，以促进比赛的改进和发展。",
+   "id": "unstop1847292",
+   "name": "CGCU AgentForge 2027 - 构建企业AI与自主系统未来",
+   "organizer": null,
+   "official_url": "https://unstop.com/hackathons/cgcu-agentforge-2027-building-the-future-of-enterprise-ai-autonomous-systems-cgc-university-mohali-1847292",
+   "type": "黑客松",
+   "tags": [
+    "机器学习/AI",
+    "计算机视觉",
+    "机器人"
+   ],
+   "city": "CGC大学，旁遮普邦，莫哈利，印度",
+   "prize": "¥13,700",
+   "start": "2027-04-18",
+   "deadline": null,
+   "end": "2027-04-22",
+   "signup": "upcoming",
+   "description": "CGCU AgentForge 2027黑客马拉松是由莫哈利CGC大学组织的项目展示和创新挑战活动。它邀请来自印度各大学和研究机构的本科生、研究生、创新者和跨学科团队展示他们在人工智能和自主系统各个领域的成果。黑客马拉松聚焦于AI代理、自主AI系统、企业AI自动化解决方案、生成式AI、AI机器人、AI在各行各业的应用、AI网络安全、AI治理、工业4.0等主题。活动定于2027年4月18日至4月22日在印度莫哈利CGC大学举行。奖品总额为158,000卢比，包括现金和获奖者证书。黑客马拉松对本科生、研究生、工程学生以及来自管理、艺术、商业、科学和其他学科的学生开放。",
+   "sources": [
+    {
+     "name": "AI赛事通",
+     "url": "https://www.competehub.dev/zh/competitions/unstop1847292"
+    }
+   ]
+  },
+  {
+   "detail": "# MeetAndHack黑客马拉松\n\n## 1. 比赛简介\nMeetAndHack黑客马拉松是一个面向全球的在线黑客马拉松，旨在鼓励创新和技术解决方案的开发。比赛由BuildX主办，面向本科生、研究生、工程学生以及来自艺术、商业、科学和其他领域的参与者。比赛的主要目的是提供一个平台，让参与者通过构建技术解决方案来应对现实世界的问题，同时提升他们的技术技能和团队合作能力。\n\n比赛分为三个阶段：\n- **轮次1 - MeetAndHack黑客马拉松**：团队通过结构化的PDF展示他们的提案解决方案。\n- **轮次2：功能产品开发**：通过第一轮的团队将提案想法转化为一个具有工作中心工作流程的功能产品。\n- **轮次3：最终产品改进**：团队完成核心功能，解决主要问题，并在第二轮中承诺的三项改进。\n\n## 2. 时间安排\n- **注册截止日期**：12月26日，下午8:30\n- **第一轮 - MeetAndHack黑客马拉松**：12月26日，下午8:30 - 12月30日，上午4:31\n- **第二轮：功能产品开发**：12月26日，下午8:30 - 1月2日，下午8:31\n- **第三轮：最终产品改进**：1月4日 - 1月7日，下午8:31\n\n## 3. 奖金\n- **前三名团队**：30,000卢比奖金池\n- **每位参与者**：免费.xyz域名\n- **每位参与者**：100美元的Inkloom AI积分，500美元的Adaption积分\n- **每位参与者**：可验证的数字证书\n\n## 4. 要求\n- **团队规模**：1 - 4人\n- **赛道**：代理AI、全栈产品工程\n- **资格**：本科生、研究生、工程学生、艺术、商业、科学及其他领域\n\n## 5. 重要细节\n- **活动方式**：完全在线\n- **官方群组**：[https://chat.whatsapp.com/BgJv9gp3SD6EUkNpSBDOnd](https://chat.whatsapp.com/BgJv9gp3SD6EUkNpSBDOnd?utm_source=chatgpt.com)\n- **奖励和机会**：带薪实习机会、孵化机会、可验证的数字证书、积分等",
+   "id": "unstop1847820",
+   "name": "MeetAndHack黑客马拉松",
+   "organizer": null,
+   "official_url": "https://unstop.com/hackathons/meetandhack-hackathon-buildx-1847820",
+   "type": "黑客松",
+   "tags": [
+    "机器学习/AI",
+    "计算机视觉"
+   ],
+   "city": "线上",
+   "prize": "¥2,600",
+   "start": "2026-12-29",
+   "deadline": null,
+   "end": "2027-01-08",
+   "signup": "upcoming",
+   "description": "MeetAndHack黑客马拉松，由BuildX主办，是一个面向本科生、研究生、工程学生以及艺术、商业、科学和管理学生的虚拟活动。黑客马拉松聚焦于代理人工智能和全栈产品工程赛道。1至4人组成的团队可以参加。活动分为三个阶段：报名阶段、开发阶段和最终产品改进阶段。优胜团队将获得30,000 Rs的奖金池、带薪实习机会以及其他奖励，包括免费.xyz域名、Inkloom AI积分、Adaption积分和可验证的数字证书。黑客马拉松完全在线进行，定于2026年12月29日至2027年1月8日举行。",
+   "sources": [
+    {
+     "name": "AI赛事通",
+     "url": "https://www.competehub.dev/zh/competitions/unstop1847820"
+    }
+   ]
+  },
+  {
+   "detail": "$14",
+   "id": "unstop1847928",
+   "name": "英格尼乌姆PRAGYAN'27 - 硬件黑客松",
+   "organizer": null,
+   "official_url": "https://unstop.com/hackathons/ingenium-pragyan27-hardware-hackathon-national-institute-of-technology-nit-tiruchirappalli-1847928",
+   "type": "黑客松",
+   "tags": [
+    "工程开发",
+    "网络安全",
+    "机器学习/AI"
+   ],
+   "city": "线上",
+   "prize": "¥13,000",
+   "start": "2026-12-09",
+   "deadline": null,
+   "end": "2027-02-21",
+   "signup": "upcoming",
+   "description": "Ingenium PRAGYAN'27 - 硬件黑客马拉松是由印度理工学院（NIT）提鲁奇拉帕利举办的国家级硬件黑客马拉松。旨在汇聚最杰出的工程人才，开发具有影响力的现实世界硬件解决方案。黑客马拉松包含来自国防和太空技术领域公司的挑战问题，让参与者能够解决与国家优先事项和工业期望相符的挑战。黑客马拉松分为三个阶段：摘要提交、在线展示和最终决赛，决赛将在NIT特拉奇举行的Pragyan 2027上举行。总价值为1,50,000卢比的奖品待赢取，不同领域设有单独奖项。活动面向本科生、研究生工程学生以及其他学科的学生开放。",
+   "sources": [
+    {
+     "name": "AI赛事通",
+     "url": "https://www.competehub.dev/zh/competitions/unstop1847928"
+    }
+   ]
+  },
+  {
+   "detail": "# CodeHive Open Tournament 比赛内容概括\n\n## 1. 比赛简介\n🚀 **CodeHive Open Tournament** 是一个免费的在线数据结构与算法（DSA）锦标赛，旨在为参与者提供一个体验现场1v1竞技编程的平台。该比赛由CodeHive平台举办，面向本科生、研究生、工程学生和管理专业的学生。\n\n该比赛的主要内容如下：\n- **活动日期**：2026年12月11日\n- **活动方式**：在线\n- **报名费**：免费\n- **参与平台**：CodeHive\n\n比赛的目标是：\n- 为参与者提供一个展示编程技能的舞台。\n- 通过解决DSA问题，在时间限制下竞争，体验面对面的编码竞赛的刺激。\n- 帮助参与者探索CodeHive平台，并体验竞技编程的乐趣。\n\n## 2. 时间安排\n📅 **报名截止日期**：2026年12月11日上午3:30\n\n## 3. 奖金\n💳 比赛奖金信息未提供。\n\n## 4. 要求\n🤝 参赛者需满足以下要求：\n- **资格**：本科生、研究生、工程学生、管理专业学生\n- **个人参与**：比赛为个人参与，不接受团队报名\n\n## 5. 重要细节\n- **锦标赛格式**：\n  - 现场1v1 DSA编码对决\n  - 时间限制编程挑战\n  - 多轮竞赛\n  - 通过CodeHive在线参与\n- **重要信息**：\n  - 完全免费，无注册费或入场费\n- **联系方式**：\n  - 向组织者发送查询：![user_filled](https://cdn.unstop.com/assets/icons/user_filled.svg) _向组织者发送查询_\n\n🌍 比赛面向全球参与者开放，无需地域限制。👨‍💻 参与者需具备一定的编程基础和DSA知识，以便在比赛中取得好成绩。祝所有参赛者取得优异成绩！",
+   "id": "unstop1848111",
+   "name": "码巢公开赛",
+   "organizer": null,
+   "official_url": "https://unstop.com/hackathons/codehive-open-tournament-code-hive-1848111",
+   "type": "黑客松",
+   "tags": [
+    "教育",
+    "工程开发",
+    "网络安全"
+   ],
+   "city": "线上",
+   "prize": null,
+   "start": "2026-12-11",
+   "deadline": "2026-12-11",
+   "end": "2026-12-11",
+   "signup": "upcoming",
+   "description": "CodeHive 开放锦标赛是一个免费的在线数据结构与算法（DSA）锦标赛，旨在让学生进行实时编码对决。参与者可以进行1对1的DSA编码对决、限时编程挑战和多个回合的竞赛。该活动对所有本科生、研究生、工程和管理学生开放。参加完全免费，无需注册或报名费。锦标赛在CodeHive平台上举办，旨在为参与者提供一个探索平台和体验竞技编码的平台。",
+   "sources": [
+    {
+     "name": "AI赛事通",
+     "url": "https://www.competehub.dev/zh/competitions/unstop1848111"
+    }
+   ]
+  },
+  {
+   "detail": "# Promptwar hack2skill 比赛内容概括\n\n## 1. 比赛简介\nPromptwar hack2skill 是由 Lovely Professional University (LPU) 在 Punjab 举办的编程竞赛。该比赛旨在提供一个平台，让参与者应用人工智能和提示工程的知识，通过 Google Gemini 和 AI 工具将他们的想法转化为实际可工作的应用程序。比赛背景是开发者聚会的扩展，现在已成为一个更大的活动。\n\n**比赛目的：**\n- 促进人工智能和提示工程的应用\n- 鼓励创新思维和创意实现\n- 为参与者提供一个展示自己技能的舞台\n\n**主要内容：**\n- 参与者需独立注册，个人参与，团队规模为1人\n- 使用 Google Gemini 和 AI 工具开发应用程序\n- 比赛结果将根据创新性、实用性和技术实现进行评估\n\n## 2. 时间安排\n- **注册截止日期**：2026年12月8日，下午5:30\n- **比赛日期**：2026年12月9日，上午9:00开始\n- **比赛方式**：在线（Google Meet）\n\n## 3. 奖金\n- 奖金高达₹50,000！\n\n## 4. 要求\n- **参赛资格**：本科生、研究生、管理、艺术、商业、科学及其他领域的学生\n- **团队规模**：1人\n- **参赛方式**：个人注册，独立参赛\n\n## 5. 重要细节\n- 所有奖品和证书将在活动结束后30天内发布\n- 参赛者需具备人工智能和提示工程的相关知识\n- 比赛结果将根据创新性、实用性和技术实现进行评估",
+   "id": "unstop1848639",
+   "name": "即时战黑客2技能",
+   "organizer": null,
+   "official_url": "https://unstop.com/hackathons/promptwar-hack2skill-lovely-professional-university-lpu-punjab-1848639",
+   "type": "黑客松",
+   "tags": [
+    "机器学习/AI",
+    "计算机视觉"
+   ],
+   "city": "线上",
+   "prize": "¥4,300",
+   "start": "2026-12-08",
+   "deadline": null,
+   "end": "2026-12-09",
+   "signup": "open",
+   "description": "'Promptwar hack2skill' 是由 Lovely Professional University（LPU）在旁遮普邦举办的AI黑客马拉松。这是一场个人比赛，不允许团队参与。黑客马拉松聚焦于应用AI和提示工程，参与者将使用Google Gemini和AI工具将他们的想法转化为实际应用。活动定于2026年12月9日早上9点开始，将通过Google Meet在线举行。报名截止日期为2026年12月8日下午5:30。黑客马拉松提供最高50,000卢比的现金奖励和所有参与者的参与证书。该活动旨在为个人提供一个实验、构建、竞争和展示他们在AI和应用开发能力的机会的平台。",
+   "sources": [
+    {
+     "name": "AI赛事通",
+     "url": "https://www.competehub.dev/zh/competitions/unstop1848639"
+    }
+   ]
+  },
+  {
+   "detail": "# Code Kombat 比赛内容概括\n\n## 1. 比赛简介\n**Code Kombat** 是由印度信息科技学院（IIIT）举办的旗舰编程竞赛，是 D³ Fest 2026-27 的一部分。该比赛旨在为编程爱好者提供一个挑战性的环境，以测试他们的算法思维、团队合作和编码技能。比赛分为两个阶段：在线预赛和线下决赛。\n\n### 背景\nCode Kombat 受国际大学生程序设计竞赛（ICPC）的启发，旨在为所有编程爱好者提供一个展示自己技能的平台。\n\n### 目的\n- 激励编程爱好者提升自己的编程技能。\n- 促进团队合作和算法思维。\n- 为参赛者提供一个展示自己能力的平台。\n\n### 主要内容\n- **预赛**：在线进行，由 3 人组成的团队参与，解决 9 道不同难度的编程问题。\n- **决赛**：在 IIIT Bhubaneswar 举行，由预赛中脱颖而出的团队参与，解决 7 道ICPC风格的编程问题。\n\n## 2. 时间安排\n- **注册截止日期**：2027年1月5日\n- **预赛**：2027年1月16日\n- **决赛**：2027年2月7日\n\n## 3. 奖金\n- 总奖金价值 30,000 印度卢比。\n\n## 4. 要求\n- **团队规模**：3 人\n- **参赛资格**：本科生、研究生、管理、艺术、商业、科学和其他领域的学生均可参加。\n\n## 5. 重要细节\n- **预赛格式**：在线，9 道编程问题，随机顺序。\n- **决赛格式**：线下，7 道ICPC风格的编程问题。\n- **禁止使用**：AI 工具和团队间合作。\n- **参赛工具**：参赛者需自带笔记本电脑、充电器和书写材料。\n- **禁止物品**：书籍、笔记本、打印材料、AI 工具和外部合作。",
+   "id": "unstop1848744",
+   "name": "代码格斗",
+   "organizer": null,
+   "official_url": "https://unstop.com/hackathons/code-kombat-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-bhubane-1848744",
+   "type": "黑客松",
+   "tags": [],
+   "city": "线上",
+   "prize": "¥2,600",
+   "start": "2027-01-15",
+   "deadline": null,
+   "end": "2027-02-07",
+   "signup": "upcoming",
+   "description": "Code Kombat 是 2026-27 D³ Fest 的旗舰编程竞赛，由科技协会、IIIT Bhubaneswar 主办。它以 ICPC 格式为灵感，对所有问题解决爱好者开放。比赛分为两轮：线上初赛和 IIIT Bhubaneswar 的线下决赛。三人为一组的队伍将参加编码问题比赛，初赛在线进行，决赛线下进行。黑客马拉松提供价值 30,000 卢比的奖品，面向本科生、研究生、管理、艺术、商业、科学和其他学生开放。初赛定于 2027 年 1 月 16 日，决赛定于 2027 年 2 月 7 日。",
+   "sources": [
+    {
+     "name": "AI赛事通",
+     "url": "https://www.competehub.dev/zh/competitions/unstop1848744"
+    }
+   ]
+  },
+  {
+   "detail": "暂无内容",
+   "id": "unstop1848793",
+   "name": "技尼卡27",
+   "organizer": null,
+   "official_url": "https://unstop.com/hackathons/technika-27-birla-institute-of-technology-bit-mesra-patna-campus-1848793",
+   "type": "黑客松",
+   "tags": [],
+   "city": "线上",
+   "prize": null,
+   "start": "2026-12-08",
+   "deadline": null,
+   "end": "2027-02-06",
+   "signup": "open",
+   "description": "",
+   "sources": [
+    {
+     "name": "AI赛事通",
+     "url": "https://www.competehub.dev/zh/competitions/unstop1848793"
+    }
+   ]
+  },
+  {
+   "detail": "# 2026年技能信息应用设计挑战赛 – 设计技能信息的未来\n\n## 1. 比赛简介\n🚀 **比赛背景**：技能信息邀请学生、设计师和创意人士参与2026年技能信息应用设计挑战赛，旨在为技能信息设计一个移动应用程序，展示UI/UX设计技能并在真实世界设计项目中工作。\n\n🎯 **比赛目的**：设计一个简单、吸引人、用户友好的移动应用程序，代表技能信息和其服务，提升用户体验。\n\n📚 **主要内容**：\n- 参与者需为官方技能信息移动应用程序设计一个完整的UI/UX概念。\n- 设计应包括登录和注册、首页、用户仪表板、实习项目、项目和学习、活动等主要屏幕。\n- 提交包含应用程序屏幕和设计说明的PDF演示文稿，以及Figma项目链接和交互式原型链接（如有）。\n\n## 2. 时间安排\n📅 **提交轮次**：\n- 2026年12月14日 10:30 AM - 2026年12月19日 10:30 AM\n\n## 3. 要求\n📝 **资格要求**：\n- 本科生\n- 研究生\n- 工程学生\n- 管理\n- 艺术、商业、科学及其他\n- 法律\n- 医学\n- 应届毕业生\n- 经验丰富的专业人士\n\n## 4. 重要细节\n🤝 **团队规模**：个人参与\n\n🌍 **比赛类型**：产品设计、UI/UX设计\n\n🏥 **比赛主办方**：技能信息\n\n💡 **挑战目标**：设计一个布局良好、易于导航、用户体验流畅的完整移动应用程序。\n\n📈 **奖项**：所有参与者都将获得证书。",
+   "id": "unstop1849209",
+   "name": "2026技能坊设计挑战——设计技能坊的未来",
+   "organizer": null,
+   "official_url": "https://unstop.com/hackathons/skillinf-app-design-challenge-2026-design-the-future-of-skillinf-skillinf-1849209",
+   "type": "黑客松",
+   "tags": [
+    "艺术/设计",
+    "移动开发"
+   ],
+   "city": "线上",
+   "prize": null,
+   "start": "2026-12-14",
+   "deadline": null,
+   "end": "2026-12-19",
+   "signup": "upcoming",
+   "description": "2026年Skillinf应用设计挑战赛是一个在线黑客马拉松，邀请学生、设计师和创意人士为Skillinf设计移动应用。参赛者必须为官方Skillinf移动应用设计完整的UI/UX概念，包括屏幕和设计说明。该挑战旨在展示参赛者的UI/UX设计技能，并涉及创建一个代表Skillinf及其服务的用户友好型应用。活动对所有经验水平和教育背景的个人开放，包括本科生、研究生、工程学生和来自各个领域的专业人士。提交截止日期为2026年12月19日，所有参赛者都将获得证书。",
+   "sources": [
+    {
+     "name": "AI赛事通",
+     "url": "https://www.competehub.dev/zh/competitions/unstop1849209"
+    }
+   ]
+  },
+  {
    "detail": "# 重磅赛事｜2026“AI生成世界”——AI图像图形技术创新大赛火热报名中！\n\n## 1. 比赛简介\n近年来，人工智能成为国家战略核心力量，政策驱动下需加快技术创新、基础攻关与人才培养。在此背景下，中国图像图形学会发起2026年“AI生成世界”——AI图像图形技术创新大赛，旨在推动AI图像图形技术创新，培养相关领域人才。\n\n**比赛背景**： \n- 人工智能成为国家战略核心力量\n- 政策驱动下需加快技术创新、基础攻关与人才培养\n\n**比赛目的**：\n- 推动AI图像图形技术创新\n- 培养相关领域人才\n\n**主要内容**：\n- 开放双赛道：AI生成图像赛道和AI生成视频赛道\n- 参赛对象：全国高校在校大学生（包含研究生、本科生、专科生、高职高专等，不限专业）\n- 报名时间：即日起-12月31日\n- 作品提交时间：8月31日-10月31日（第二场）、11月1日-12月31日（第三场）\n- 考察内容：AI生成图像和AI生成视频\n- 奖项设置：一、二、三等奖及成功参赛奖\n\n## 2. 时间安排\n- 报名时间：即日起-12月31日\n- 第二场作品提交时间：8月31日-10月31日\n- 第三场作品提交时间：11月1日-12月31日\n\n## 3. 奖金\n（无奖金信息）\n\n## 4. 要求\n- 参赛对象：全国高校在校大学生（包含研究生、本科生、专科生、高职高专等，不限专业）\n- 作品要求：AI生成图像或AI生成视频\n- 评估标准：图像/视频质量、创意性、技术实现等\n\n## 5. 重要细节\n- 报名后无需选择场次，作品提交时间决定所参与的场次\n- 比赛为平行赛事，效力相同仅时间不同\n- 报名后只能选择一场参与\n- 成功参赛奖：完整参与竞赛并获得60分以上可获得该奖项",
    "id": "urls1a786964b3e2e6169add286be5879354",
    "name": "2026“AI生成世界”——AI图像图形技术创新大赛",
@@ -11527,7 +11775,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "urls3df7d355e7e2a5cf8c90ecded24809ff",
    "name": "暗壳AI×M+设计大赛｜「AIGC创新设计奖」专项赛道开启！火热征稿中",
    "organizer": "暗壳AI",
@@ -11552,7 +11800,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "urls4130a2986dae07f5a506a3c0deb9e9af",
    "name": "第十五屆中國創新創業大賽前海港澳台大賽",
    "organizer": "工业和信息化部火炬高技術產業開發中心、广东省科学技术厅、广东省人民政府港澳事务办公室、广东省人民政府台湾事务办公室、工业和信息化部火炬中心中部中心、前海深港青年梦工场、深圳市前海深港现代服务业合作区管理局、各地市科学技术局、各地市港澳办（局）、市台办（局）、台港澳事务局、广东国科慧龙科技服务有限公司",
@@ -11628,7 +11876,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "urlscb7e1ddf89ff51f8d301090c1aa0a626",
    "name": "AI4S黑客松",
    "organizer": "新物种SINOVUM联合主办",
@@ -11777,6 +12025,32 @@
     {
      "name": "AI赛事通",
      "url": "https://www.competehub.dev/zh/competitions/zindidischem-product-data-entichment-challenge"
+    }
+   ]
+  },
+  {
+   "detail": "# ITU CSIR-INSTI FarmEdge TinyML 挑战赛\n\n## 1. 比赛简介\n🚀 **比赛背景**: 非洲撒哈拉以南地区的小农在种植作物时面临高风险决策，缺乏农业专家和互联网连接，导致数字咨询工具难以使用。此挑战旨在开发一个低成本、离线运行的AI设备，帮助小农追踪作物生长并预测产量。\n\n🎯 **比赛目的**: \n- 开发一个基于ESP32的离线固件项目，从照片中分类玉米或豆类植物的生长阶段。\n- 使用土壤、天气和灌溉数据预测季节末谷物产量、当前植物高度和叶片数。\n- 培养嵌入式AI技能，实现可持续发展目标。\n\n📚 **主要内容**:\n- 基于LSACROFT豆类和玉米品种试验数据集，包括土壤传感器、环境和灌溉数据，以及每周的植物照片。\n- 参与者使用提供的QEMU模拟器或物理ESP32进行开发和运行演示。\n- 构建成本低于10美元的作物咨询设备，使用电池或小型太阳能板运行。\n\n## 2. 时间安排\n- 开始时间：2026年12月4日\n- 结束时间：2027年3月1日\n- 揭晓时间：2027年3月2日\n\n## 3. 奖金\n💳 **奖金设置**:\n- 全球最佳：$400\n- 非洲最佳：$300\n- 最佳本科生：$300\n- Zindi积分：3,000个\n\n## 4. 要求\n- 使用开源语言和工具构建模型。\n- 每个团队或个人参赛者最多提交三个Markdown文稿。\n- 最大团队规模为4人。\n\n## 5. 重要细节\n- 比赛分为两个阶段：第一阶段为演示文稿和初选，第二阶段为最终硬件评估。\n- 初选阶段提交Markdown格式的演示文稿，使用QEMU模拟器或物理ESP32进行展示。\n- 最终硬件评估阶段，组织者审查和重建初选项目，在同一台物理ESP32-DevKitC上运行两个任务。\n- 准确度评分和效率评分将决定最终得分和奖项顺序。",
+   "id": "zindifarmedge-tinyml-challenge",
+   "name": "CSIR-INSTI农场边缘TinyML挑战赛",
+   "organizer": null,
+   "official_url": "https://zindi.africa/competitions/farmedge-tinyml-challenge",
+   "type": "数据算法赛",
+   "tags": [
+    "机器学习/AI",
+    "计算机视觉",
+    "物联网"
+   ],
+   "city": "线上",
+   "prize": "¥14,400",
+   "start": "2026-12-04",
+   "deadline": null,
+   "end": "2027-03-01",
+   "signup": "open",
+   "description": "",
+   "sources": [
+    {
+     "name": "AI赛事通",
+     "url": "https://www.competehub.dev/zh/competitions/zindifarmedge-tinyml-challenge"
     }
    ]
   },
