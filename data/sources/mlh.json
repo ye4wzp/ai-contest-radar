@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "competitions": [
   {
    "id": "mlh-2027-uottahack-ca",
@@ -393,6 +393,29 @@
    ]
   },
   {
+   "id": "mlh-th27-tamuhack-org",
+   "name": "TAMUhack 2027",
+   "organizer": "MLH 认证",
+   "official_url": "https://th27.tamuhack.org/",
+   "type": "黑客松",
+   "tags": [
+    "MLH",
+    "国际"
+   ],
+   "city": "College Station, US",
+   "prize": null,
+   "start": "2027-01-30",
+   "deadline": null,
+   "end": "2027-01-31",
+   "description": "MLH（Major League Hacking）官方认证黑客松，报名时间以官网为准。",
+   "sources": [
+    {
+     "name": "MLH",
+     "url": "https://th27.tamuhack.org/"
+    }
+   ]
+  },
+  {
    "id": "mlh-uofthacks-com",
    "name": "UofTHacks",
    "organizer": "MLH 认证",
@@ -412,29 +435,6 @@
     {
      "name": "MLH",
      "url": "https://uofthacks.com/"
-    }
-   ]
-  },
-  {
-   "id": "mlh-www-beachhack-in",
-   "name": "BeachHack Season 8",
-   "organizer": "MLH 认证",
-   "official_url": "https://www.beachhack.in/",
-   "type": "黑客松",
-   "tags": [
-    "MLH",
-    "国际"
-   ],
-   "city": "Thrissur, IN",
-   "prize": null,
-   "start": "2027-02-05",
-   "deadline": null,
-   "end": "2027-02-07",
-   "description": "MLH（Major League Hacking）官方认证黑客松，报名时间以官网为准。",
-   "sources": [
-    {
-     "name": "MLH",
-     "url": "https://www.beachhack.in/"
     }
    ]
   },

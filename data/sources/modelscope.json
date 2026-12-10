@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-10",
  "competitions": [
   {
    "id": "modelscope-342",
@@ -113,7 +113,7 @@
   },
   {
    "id": "modelscope-451",
-   "name": "【测试专用】Build on SGLang 线上黑客松",
+   "name": "Build on SGLang 线上黑客松",
    "organizer": "SGLang",
    "official_url": "https://modelscope.cn/events/451",
    "type": "黑客松",

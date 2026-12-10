@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "competitions": [
   {
    "id": "devpost-29135",
@@ -698,30 +698,6 @@
    ]
   },
   {
-   "id": "devpost-31907",
-   "name": "Build Your First AI App",
-   "organizer": "Yasir Insights",
-   "official_url": "https://build-your-first-ai-app.devpost.com/",
-   "type": "黑客松",
-   "tags": [
-    "Devpost",
-    "国际"
-   ],
-   "city": "线上",
-   "prize": null,
-   "start": "2026-10-27",
-   "deadline": "2026-12-09",
-   "end": "2026-12-09",
-   "signup": "open",
-   "description": "Devpost 黑客松，主题：Education、Machine Learning/AI、Web",
-   "sources": [
-    {
-     "name": "Devpost",
-     "url": "https://devpost.com/hackathons"
-    }
-   ]
-  },
-  {
    "id": "devpost-31924",
    "name": "HACKRISE'26",
    "organizer": "Mulearn MBCCET ",
@@ -1094,8 +1070,8 @@
    "city": "线上",
    "prize": null,
    "start": "2026-11-19",
-   "deadline": "2026-12-09",
-   "end": "2026-12-09",
+   "deadline": "2026-12-11",
+   "end": "2026-12-11",
    "signup": "open",
    "description": "Devpost 黑客松，主题：Enterprise、Fintech、Productivity",
    "sources": [
@@ -1170,30 +1146,6 @@
    "end": "2027-02-01",
    "signup": "upcoming",
    "description": "Devpost 黑客松，主题：Beginner Friendly、Machine Learning/AI、Productivity",
-   "sources": [
-    {
-     "name": "Devpost",
-     "url": "https://devpost.com/hackathons"
-    }
-   ]
-  },
-  {
-   "id": "devpost-32225",
-   "name": "PromptWarsXSyntaxSquad",
-   "organizer": "syntaxsquad",
-   "official_url": "https://promptwarsxsyntaxsquad.devpost.com/",
-   "type": "黑客松",
-   "tags": [
-    "Devpost",
-    "国际"
-   ],
-   "city": "线上",
-   "prize": "₹ 30,000",
-   "start": "2026-12-09",
-   "deadline": "2026-12-09",
-   "end": "2026-12-09",
-   "signup": "open",
-   "description": "Devpost 黑客松，主题：Beginner Friendly、Machine Learning/AI、Web",
    "sources": [
     {
      "name": "Devpost",
@@ -1476,36 +1428,12 @@
     "国际"
    ],
    "city": "线上",
-   "prize": "$59,793",
+   "prize": "$64,343",
    "start": "2027-01-02",
    "deadline": "2027-01-17",
    "end": "2027-01-17",
    "signup": "upcoming",
    "description": "Devpost 黑客松，主题：Health、Machine Learning/AI、Beginner Friendly",
-   "sources": [
-    {
-     "name": "Devpost",
-     "url": "https://devpost.com/hackathons"
-    }
-   ]
-  },
-  {
-   "id": "devpost-32309",
-   "name": "Codeathon '27",
-   "organizer": "SECE",
-   "official_url": "https://codeathon-27.devpost.com/",
-   "type": "黑客松",
-   "tags": [
-    "Devpost",
-    "国际"
-   ],
-   "city": "线上",
-   "prize": "₹ 35,000",
-   "start": "2026-12-07",
-   "deadline": "2027-01-06",
-   "end": "2027-01-06",
-   "signup": "open",
-   "description": "Devpost 黑客松，主题：Blockchain、Cybersecurity、Machine Learning/AI",
    "sources": [
     {
      "name": "Devpost",
@@ -1576,8 +1504,32 @@
    "start": "2026-12-10",
    "deadline": "2027-01-10",
    "end": "2027-01-10",
-   "signup": "upcoming",
+   "signup": "open",
    "description": "Devpost 黑客松，主题：Beginner Friendly、Fintech、Machine Learning/AI",
+   "sources": [
+    {
+     "name": "Devpost",
+     "url": "https://devpost.com/hackathons"
+    }
+   ]
+  },
+  {
+   "id": "devpost-32348",
+   "name": "TechFiesta'27",
+   "organizer": "Pune Institute of Computer Technology",
+   "official_url": "https://techfiesta-27.devpost.com/",
+   "type": "黑客松",
+   "tags": [
+    "Devpost",
+    "国际"
+   ],
+   "city": "线上",
+   "prize": "₹ 350,000",
+   "start": "2026-12-15",
+   "deadline": "2026-12-20",
+   "end": "2026-12-20",
+   "signup": "upcoming",
+   "description": "Devpost 黑客松，主题：Fintech、Machine Learning/AI、Education",
    "sources": [
     {
      "name": "Devpost",
@@ -1626,6 +1578,54 @@
    "end": "2027-01-22",
    "signup": "upcoming",
    "description": "Devpost 黑客松，主题：Beginner Friendly、Mobile、Web",
+   "sources": [
+    {
+     "name": "Devpost",
+     "url": "https://devpost.com/hackathons"
+    }
+   ]
+  },
+  {
+   "id": "devpost-32367",
+   "name": "Tether Caribe Hack 2026",
+   "organizer": "Tether Caribe Hackathon",
+   "official_url": "https://tether-caribe-hack-2026.devpost.com/",
+   "type": "黑客松",
+   "tags": [
+    "Devpost",
+    "国际"
+   ],
+   "city": "Universidad Americana, sede Cosmos",
+   "prize": "$1,500",
+   "start": "2026-12-09",
+   "deadline": "2026-12-10",
+   "end": "2026-12-10",
+   "signup": "open",
+   "description": "Devpost 黑客松，主题：Machine Learning/AI、Social Good、Web",
+   "sources": [
+    {
+     "name": "Devpost",
+     "url": "https://devpost.com/hackathons"
+    }
+   ]
+  },
+  {
+   "id": "devpost-32368",
+   "name": "Haxiom Winter Hackathon",
+   "organizer": "Haxiom",
+   "official_url": "https://haxiom-winter-hackathon-32368.devpost.com/",
+   "type": "黑客松",
+   "tags": [
+    "Devpost",
+    "国际"
+   ],
+   "city": "Redmond, WA, USA",
+   "prize": null,
+   "start": "2027-01-09",
+   "deadline": "2027-01-10",
+   "end": "2027-01-10",
+   "signup": "upcoming",
+   "description": "Devpost 黑客松，主题：Machine Learning/AI、Mobile、Web",
    "sources": [
     {
      "name": "Devpost",

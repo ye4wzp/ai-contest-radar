@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-10",
  "competitions": [
   {
    "id": "aibetas-103",
@@ -113,29 +113,6 @@
     {
      "name": "AIBetas",
      "url": "https://www.aibetas.com/aigc_events/weifang-aigc-video-competition-2026"
-    }
-   ]
-  },
-  {
-   "id": "aibetas-666",
-   "name": "SHEIN AI创新挑战赛",
-   "organizer": "SHEIN（广州希音国际进出口有限公司）",
-   "official_url": "https://survey.sheincorp.cn/s/BcbY8vYp00005A?outside-the-enterprise=1",
-   "type": "创意应用赛",
-   "tags": [
-    "AI应用",
-    "AIGC"
-   ],
-   "city": null,
-   "prize": "总奖金10万元（税前），每赛道一等奖1.5万元，单项奖可兼得",
-   "start": null,
-   "deadline": "2026-12-09",
-   "end": null,
-   "description": "SHEIN AI创新挑战赛面向在校大学生，支持1—4人跨校组队，设全球智能运营、全球智能履约两大赛道及8道赛题。总奖金10万元（税前），报名与初赛作品提交截至2026年12月9日23:59（北京时间）。",
-   "sources": [
-    {
-     "name": "AIBetas",
-     "url": "https://www.aibetas.com/aigc_events/shein-ai-innovation-challenge-2026"
     }
    ]
   },
