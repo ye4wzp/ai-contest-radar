@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "competitions": [
   {
    "id": "devpost-29135",
@@ -770,30 +770,6 @@
    ]
   },
   {
-   "id": "devpost-31994",
-   "name": "AI OpenBuild",
-   "organizer": "AI OpenBuild",
-   "official_url": "https://ai-openbuild.devpost.com/",
-   "type": "黑客松",
-   "tags": [
-    "Devpost",
-    "国际"
-   ],
-   "city": "线上",
-   "prize": "$150",
-   "start": "2026-11-05",
-   "deadline": "2026-12-10",
-   "end": "2026-12-10",
-   "signup": "open",
-   "description": "Devpost 黑客松，主题：Beginner Friendly、Machine Learning/AI、Open Ended",
-   "sources": [
-    {
-     "name": "Devpost",
-     "url": "https://devpost.com/hackathons"
-    }
-   ]
-  },
-  {
    "id": "devpost-32000",
    "name": "EagleHacks 2027",
    "organizer": "INIT FGCU",
@@ -930,30 +906,6 @@
    "end": "2027-03-21",
    "signup": "upcoming",
    "description": "Devpost 黑客松，主题：Machine Learning/AI、Mobile、Web",
-   "sources": [
-    {
-     "name": "Devpost",
-     "url": "https://devpost.com/hackathons"
-    }
-   ]
-  },
-  {
-   "id": "devpost-32073",
-   "name": "Mel AI Demo Day & Vice City Game Night",
-   "organizer": "mel ",
-   "official_url": "https://miami-ai-hackathon.devpost.com/",
-   "type": "黑客松",
-   "tags": [
-    "Devpost",
-    "国际"
-   ],
-   "city": "miami dade college",
-   "prize": null,
-   "start": "2026-12-10",
-   "deadline": "2026-12-10",
-   "end": "2026-12-10",
-   "signup": "upcoming",
-   "description": "Devpost 黑客松，主题：Beginner Friendly、E-commerce/Retail、Gaming",
    "sources": [
     {
      "name": "Devpost",
@@ -1586,22 +1538,22 @@
    ]
   },
   {
-   "id": "devpost-32367",
-   "name": "Tether Caribe Hack 2026",
-   "organizer": "Tether Caribe Hackathon",
-   "official_url": "https://tether-caribe-hack-2026.devpost.com/",
+   "id": "devpost-32360",
+   "name": "Students in AI Build Challenge",
+   "organizer": "Students in AI",
+   "official_url": "https://students-in-ai-build-challenge.devpost.com/",
    "type": "黑客松",
    "tags": [
     "Devpost",
     "国际"
    ],
-   "city": "Universidad Americana, sede Cosmos",
-   "prize": "$1,500",
-   "start": "2026-12-09",
-   "deadline": "2026-12-10",
-   "end": "2026-12-10",
-   "signup": "open",
-   "description": "Devpost 黑客松，主题：Machine Learning/AI、Social Good、Web",
+   "city": "线上",
+   "prize": null,
+   "start": "2027-01-09",
+   "deadline": "2027-02-01",
+   "end": "2027-02-01",
+   "signup": "upcoming",
+   "description": "Devpost 黑客松，主题：Beginner Friendly、Machine Learning/AI、Social Good",
    "sources": [
     {
      "name": "Devpost",
@@ -1626,6 +1578,30 @@
    "end": "2027-01-10",
    "signup": "upcoming",
    "description": "Devpost 黑客松，主题：Machine Learning/AI、Mobile、Web",
+   "sources": [
+    {
+     "name": "Devpost",
+     "url": "https://devpost.com/hackathons"
+    }
+   ]
+  },
+  {
+   "id": "devpost-32375",
+   "name": "AI-Agentathon",
+   "organizer": "Students in AI",
+   "official_url": "https://ai-agentathon.devpost.com/",
+   "type": "黑客松",
+   "tags": [
+    "Devpost",
+    "国际"
+   ],
+   "city": "Sri Eshwar College of Engineering",
+   "prize": "$375",
+   "start": "2027-01-12",
+   "deadline": "2027-01-18",
+   "end": "2027-01-18",
+   "signup": "upcoming",
+   "description": "Devpost 黑客松，主题：Education、Machine Learning/AI",
    "sources": [
     {
      "name": "Devpost",
