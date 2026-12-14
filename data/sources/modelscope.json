@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-14",
  "competitions": [
   {
    "id": "modelscope-342",
@@ -92,7 +92,7 @@
   {
    "id": "modelscope-451",
    "name": "Build on SGLang 线上黑客松",
-   "organizer": "SGLang",
+   "organizer": "SGLang、Datawhale、AMD、魔搭",
    "official_url": "https://modelscope.cn/events/451",
    "type": "黑客松",
    "tags": [
@@ -121,7 +121,7 @@
     "魔搭"
    ],
    "city": null,
-   "prize": null,
+   "prize": "现金+实物奖品+真格合伙人 1v1+实习/校招机会+联合证书",
    "start": "2026-12-11",
    "deadline": "2027-01-10",
    "end": null,
