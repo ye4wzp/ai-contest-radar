@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "competitions": [
   {
    "id": "mlc-hub-crunchdao-com-competitions-datacrunch-2",
@@ -64,29 +64,6 @@
    "deadline": "2026-10-15",
    "end": "2026-12-15",
    "description": "Codabench 平台赛事 （ICRA 竞赛赛道）",
-   "sources": [
-    {
-     "name": "ML Contests",
-     "url": "https://mlcontests.com/"
-    }
-   ]
-  },
-  {
-   "id": "mlc-www-kaggle-com-competitions-enveda-CASMI26-molecule-id-mass-spectra",
-   "name": "Predict 2D Chemical Structures From Mass Spectra",
-   "organizer": "Enveda",
-   "official_url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra",
-   "type": "数据算法赛",
-   "tags": [
-    "Kaggle",
-    "国际"
-   ],
-   "city": "线上",
-   "prize": "$50,000",
-   "start": "2026-09-14",
-   "deadline": "2026-12-07",
-   "end": "2026-12-14",
-   "description": "Kaggle 平台赛事",
    "sources": [
     {
      "name": "ML Contests",

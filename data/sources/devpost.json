@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "competitions": [
   {
    "id": "devpost-29135",
@@ -950,8 +950,8 @@
    "city": "线上",
    "prize": null,
    "start": "2026-11-19",
-   "deadline": "2026-12-14",
-   "end": "2026-12-14",
+   "deadline": "2026-12-15",
+   "end": "2026-12-15",
    "signup": "open",
    "description": "Devpost 黑客松，主题：Enterprise、Fintech、Productivity",
    "sources": [
@@ -1002,6 +1002,54 @@
    "end": "2026-12-20",
    "signup": "open",
    "description": "Devpost 黑客松，主题：Beginner Friendly、Machine Learning/AI",
+   "sources": [
+    {
+     "name": "Devpost",
+     "url": "https://devpost.com/hackathons"
+    }
+   ]
+  },
+  {
+   "id": "devpost-32175",
+   "name": "checkpoint 2 — build it better",
+   "organizer": "Checkpoint",
+   "official_url": "https://checkpoint-2.devpost.com/",
+   "type": "黑客松",
+   "tags": [
+    "Devpost",
+    "国际"
+   ],
+   "city": "线上",
+   "prize": null,
+   "start": "2027-07-09",
+   "deadline": "2027-07-11",
+   "end": "2027-07-11",
+   "signup": "upcoming",
+   "description": "Devpost 黑客松，主题：Beginner Friendly、Machine Learning/AI、Open Ended",
+   "sources": [
+    {
+     "name": "Devpost",
+     "url": "https://devpost.com/hackathons"
+    }
+   ]
+  },
+  {
+   "id": "devpost-32189",
+   "name": "SS Hacker Team Cybersecurity & AI Global Challenge 2.0",
+   "organizer": "ss hacker team",
+   "official_url": "https://ss-hacker-team-2-0.devpost.com/",
+   "type": "黑客松",
+   "tags": [
+    "Devpost",
+    "国际"
+   ],
+   "city": "Global Online virtual online",
+   "prize": null,
+   "start": "2027-04-24",
+   "deadline": "2027-04-30",
+   "end": "2027-04-30",
+   "signup": "upcoming",
+   "description": "Devpost 黑客松，主题：Cybersecurity、Machine Learning/AI、Web",
    "sources": [
     {
      "name": "Devpost",
@@ -1116,7 +1164,7 @@
     "国际"
    ],
    "city": "线上",
-   "prize": "$2,090",
+   "prize": "$4,590",
    "start": "2027-02-05",
    "deadline": "2027-02-12",
    "end": "2027-02-12",
@@ -1194,30 +1242,6 @@
    "end": "2026-12-27",
    "signup": "open",
    "description": "Devpost 黑客松，主题：AR/VR、Beginner Friendly、Design",
-   "sources": [
-    {
-     "name": "Devpost",
-     "url": "https://devpost.com/hackathons"
-    }
-   ]
-  },
-  {
-   "id": "devpost-32289",
-   "name": "delete",
-   "organizer": "Build305",
-   "official_url": "https://lancerhacks-x-32289.devpost.com/",
-   "type": "黑客松",
-   "tags": [
-    "Devpost",
-    "国际"
-   ],
-   "city": "线上",
-   "prize": null,
-   "start": "2027-02-27",
-   "deadline": "2027-02-28",
-   "end": "2027-02-28",
-   "signup": "upcoming",
-   "description": "Devpost 黑客松，主题：Beginner Friendly、Machine Learning/AI、Open Ended",
    "sources": [
     {
      "name": "Devpost",
@@ -1418,30 +1442,6 @@
    ]
   },
   {
-   "id": "devpost-32348",
-   "name": "TechFiesta'27",
-   "organizer": "Pune Institute of Computer Technology",
-   "official_url": "https://techfiesta-27.devpost.com/",
-   "type": "黑客松",
-   "tags": [
-    "Devpost",
-    "国际"
-   ],
-   "city": "线上",
-   "prize": "₹ 350,000",
-   "start": "2026-12-15",
-   "deadline": "2026-12-20",
-   "end": "2026-12-20",
-   "signup": "upcoming",
-   "description": "Devpost 黑客松，主题：Fintech、Machine Learning/AI、Education",
-   "sources": [
-    {
-     "name": "Devpost",
-     "url": "https://devpost.com/hackathons"
-    }
-   ]
-  },
-  {
    "id": "devpost-32350",
    "name": "CSAI RESEARCH | WINTER 26",
    "organizer": "Cal Poly San Luis Obispo",
@@ -1538,30 +1538,6 @@
    ]
   },
   {
-   "id": "devpost-32375",
-   "name": "AI-Agentathon",
-   "organizer": "Students in AI",
-   "official_url": "https://ai-agentathon.devpost.com/",
-   "type": "黑客松",
-   "tags": [
-    "Devpost",
-    "国际"
-   ],
-   "city": "Sri Eshwar College of Engineering",
-   "prize": "$375",
-   "start": "2027-01-12",
-   "deadline": "2027-01-18",
-   "end": "2027-01-18",
-   "signup": "upcoming",
-   "description": "Devpost 黑客松，主题：Education、Machine Learning/AI",
-   "sources": [
-    {
-     "name": "Devpost",
-     "url": "https://devpost.com/hackathons"
-    }
-   ]
-  },
-  {
    "id": "devpost-32377",
    "name": "Moss Inference Hackathon (Bengaluru Edition)",
    "organizer": "Moss",
@@ -1602,6 +1578,30 @@
    "end": "2026-12-22",
    "signup": "upcoming",
    "description": "Devpost 黑客松，主题：Machine Learning/AI、Open Ended、Voice skills",
+   "sources": [
+    {
+     "name": "Devpost",
+     "url": "https://devpost.com/hackathons"
+    }
+   ]
+  },
+  {
+   "id": "devpost-32395",
+   "name": "checkpoint x lineage — unfinished business",
+   "organizer": "Checkpoint",
+   "official_url": "https://checkpoint-x-lineage.devpost.com/",
+   "type": "黑客松",
+   "tags": [
+    "Devpost",
+    "国际"
+   ],
+   "city": "线上",
+   "prize": "$16,000",
+   "start": "2026-12-21",
+   "deadline": "2026-12-27",
+   "end": "2026-12-27",
+   "signup": "upcoming",
+   "description": "Devpost 黑客松，主题：Beginner Friendly、Machine Learning/AI、Open Ended",
    "sources": [
     {
      "name": "Devpost",
