@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-16",
  "competitions": [
   {
    "id": "aibetas-103",
@@ -182,29 +182,6 @@
     {
      "name": "AIBetas",
      "url": "https://www.aibetas.com/aigc_events/zhenjiang-aigc-video-competition-2026"
-    }
-   ]
-  },
-  {
-   "id": "aibetas-682",
-   "name": "千问AI创造大赛·千问创作AIGC赛道",
-   "organizer": "千问",
-   "official_url": "https://alidocs.dingtalk.com/notable/share/form/v01Jdl6m36ZEbGQvOke_hERWDMS_RIGsOih?source=link",
-   "type": "AI创作赛",
-   "tags": [
-    "AI视频",
-    "AIGC"
-   ],
-   "city": null,
-   "prize": "最佳创作奖2万元/人（税前）；另设现金、积分及基础激励",
-   "start": null,
-   "deadline": "2026-12-15",
-   "end": null,
-   "description": "千问AI创造大赛·千问创作AIGC赛道面向全网创作者征集30秒至5分钟AI视频，至少70%内容须由千问创作生成。设四个内容赛道，最佳创作奖每人2万元（税前），投稿问卷于2026年12月15日23:59截止。",
-   "sources": [
-    {
-     "name": "AIBetas",
-     "url": "https://www.aibetas.com/aigc_events/qianwen-aigc-competition-2026"
     }
    ]
   },

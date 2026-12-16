@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "competitions": [
   {
    "id": "devpost-29135",
@@ -210,30 +210,6 @@
    "end": "2026-12-21",
    "signup": "open",
    "description": "Devpost 黑客松，主题：Beginner Friendly、Machine Learning/AI、Open Ended",
-   "sources": [
-    {
-     "name": "Devpost",
-     "url": "https://devpost.com/hackathons"
-    }
-   ]
-  },
-  {
-   "id": "devpost-31083",
-   "name": "QNX Global Hackathon",
-   "organizer": "QNX",
-   "official_url": "https://qnx.devpost.com/",
-   "type": "黑客松",
-   "tags": [
-    "Devpost",
-    "国际"
-   ],
-   "city": "线上",
-   "prize": "$50,000",
-   "start": "2026-11-02",
-   "deadline": "2026-12-15",
-   "end": "2026-12-15",
-   "signup": "open",
-   "description": "Devpost 黑客松，主题：IoT、Machine Learning/AI、Open Ended",
    "sources": [
     {
      "name": "Devpost",
@@ -674,30 +650,6 @@
    ]
   },
   {
-   "id": "devpost-31960",
-   "name": "ML Empowerment Build Challenge 4.0 (250K IN PRIZES!)",
-   "organizer": "ML Empowerment Foundation",
-   "official_url": "https://ml-build-challenge-4.devpost.com/",
-   "type": "黑客松",
-   "tags": [
-    "Devpost",
-    "国际"
-   ],
-   "city": "线上",
-   "prize": null,
-   "start": "2026-11-01",
-   "deadline": "2026-12-16",
-   "end": "2026-12-16",
-   "signup": "open",
-   "description": "Devpost 黑客松，主题：Beginner Friendly、Machine Learning/AI、Social Good",
-   "sources": [
-    {
-     "name": "Devpost",
-     "url": "https://devpost.com/hackathons"
-    }
-   ]
-  },
-  {
    "id": "devpost-31972",
    "name": "SLAY HACKS",
    "organizer": "cite & slayy",
@@ -950,8 +902,8 @@
    "city": "线上",
    "prize": null,
    "start": "2026-11-19",
-   "deadline": "2026-12-15",
-   "end": "2026-12-15",
+   "deadline": "2026-12-17",
+   "end": "2026-12-17",
    "signup": "open",
    "description": "Devpost 黑客松，主题：Enterprise、Fintech、Productivity",
    "sources": [
@@ -1523,7 +1475,7 @@
     "Devpost",
     "国际"
    ],
-   "city": "Redmond, WA, USA",
+   "city": "DigiPen Redmond + Online (hybrid)",
    "prize": null,
    "start": "2027-01-09",
    "deadline": "2027-01-10",
@@ -1596,7 +1548,7 @@
     "国际"
    ],
    "city": "线上",
-   "prize": "$16,000",
+   "prize": "$19,600",
    "start": "2026-12-21",
    "deadline": "2026-12-27",
    "end": "2026-12-27",

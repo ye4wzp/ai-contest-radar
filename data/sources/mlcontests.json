@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "competitions": [
   {
    "id": "mlc-hub-crunchdao-com-competitions-datacrunch-2",
@@ -40,30 +40,6 @@
    "deadline": "2027-03-31",
    "end": "2027-03-31",
    "description": "Independent 平台赛事 Organised by MIRACL.ai, the cardiovascular imaging research platform of AP-HP (Greater Paris University Hospitals), with the French Health Data Hub. Prize pool of EUR 25,000 (12,000 / 8,000 / 5,000). Teams of 1 to 5.",
-   "sources": [
-    {
-     "name": "ML Contests",
-     "url": "https://mlcontests.com/"
-    }
-   ]
-  },
-  {
-   "id": "mlc-www-codabench-org-competitions-18366",
-   "name": "PhyRC 2027: Robot-Assisted Dressing in Simulation",
-   "organizer": "Hello Robot",
-   "official_url": "https://www.codabench.org/competitions/18366/",
-   "type": "数据算法赛",
-   "tags": [
-    "Codabench",
-    "ICRA",
-    "国际"
-   ],
-   "city": "线上",
-   "prize": null,
-   "start": "2026-10-15",
-   "deadline": "2026-10-15",
-   "end": "2026-12-15",
-   "description": "Codabench 平台赛事 （ICRA 竞赛赛道）",
    "sources": [
     {
      "name": "ML Contests",

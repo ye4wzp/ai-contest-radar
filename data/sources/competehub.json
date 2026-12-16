@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "competitions": [
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "angelhackdatabricks-appquest",
    "name": "数据湖应用挑战赛",
    "organizer": "DATABRICKS",
@@ -151,7 +151,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "baidu784",
    "name": "飞桨学习赛：文档检测优化赛",
    "organizer": "百度AI STUDIO",
@@ -176,7 +176,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "baidu785",
    "name": "飞桨学习赛：水印智能消除赛",
    "organizer": "百度AI STUDIO",
@@ -226,7 +226,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "baidu787",
    "name": "飞桨学习赛：文档图像摩尔纹消除",
    "organizer": "百度AI STUDIO",
@@ -303,7 +303,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "baidu798",
    "name": "飞桨学习赛：手机行为识别",
    "organizer": "百度AI STUDIO",
@@ -329,7 +329,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "baidu799",
    "name": "飞桨学习赛：吃鸡排名预测挑战赛",
    "organizer": "百度AI STUDIO",
@@ -355,7 +355,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "baidu800",
    "name": "飞桨学习赛：半监督学习目标定位",
    "organizer": "百度AI STUDIO",
@@ -380,7 +380,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "baidu801",
    "name": "飞桨学习赛：螺旋桨RNA结构预测竞赛",
    "organizer": "百度AI STUDIO",
@@ -405,7 +405,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "baidu802",
    "name": "飞桨学习赛：产品评论观点提取",
    "organizer": "百度AI STUDIO",
@@ -456,7 +456,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "baidu804",
    "name": "飞桨学习赛：花样滑冰选手骨骼点动作识别",
    "organizer": "百度AI STUDIO",
@@ -481,7 +481,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "baidu805",
    "name": "飞桨学习赛：视杯视盘分割（GAMMA挑战赛任务三）",
    "organizer": "百度AI STUDIO",
@@ -507,7 +507,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "baidu806",
    "name": "飞桨学习赛：黄斑中央凹定位（GAMMA挑战赛任务二）",
    "organizer": "百度AI STUDIO",
@@ -607,7 +607,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "devfolio1c7af64a076f43d5a088b7b65ae793a3",
    "name": "GOA 建筑马拉松27",
    "organizer": "DEVFOLIO",
@@ -1089,28 +1089,6 @@
   },
   {
    "detail": "暂无内容",
-   "id": "devpost31083",
-   "name": "QNX全球黑客马拉松",
-   "organizer": "QNX",
-   "official_url": "https://qnx.devpost.com/",
-   "type": "黑客松",
-   "tags": [],
-   "city": "线上",
-   "prize": "¥360,000",
-   "start": "2026-11-02",
-   "deadline": null,
-   "end": "2026-12-15",
-   "signup": "open",
-   "description": "",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/devpost31083"
-    }
-   ]
-  },
-  {
-   "detail": "暂无内容",
    "id": "devpost31571",
    "name": "Cloud9 x JetBrains：2026无限天空黑客松",
    "organizer": "CLOUD9",
@@ -1433,7 +1411,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "hackculture_hackathons_observability_hackathon_2026",
    "name": "2026可观测性黑客马拉松",
    "organizer": "GRAFANA & FRIENDS MUMBAI、HACKCULTURE",
@@ -1484,7 +1462,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "heroxcommunitymaternalhealth2.0",
    "name": "社区母婴健康2.0连接",
    "organizer": "EUNICE KENNEDY SHRIVER NATIONAL INSTITUTE OF CHILD HEALTH AND HUMAN DEVELOPMENT",
@@ -1586,7 +1564,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "heroxteceprize",
    "name": "部落能源能力扩展奖",
    "organizer": "AMERICAN-MADE PROGRAM",
@@ -2156,7 +2134,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "luma64e36bd8071c38c5ebb367b995970710",
    "name": "暗工厂黑客马拉松与BAND",
    "organizer": "STARFIELD LABS",
@@ -2280,56 +2258,6 @@
     {
      "name": "AI赛事通",
      "url": "https://www.competehub.dev/zh/competitions/luma7a055e5b0d34ba83c9bf048029bc74f3"
-    }
-   ]
-  },
-  {
-   "detail": "# HACK THE MEMORY 比赛内容概括\n\n## 1. 比赛简介\n🎯 **HACK THE MEMORY** 是一场由 Devnovate 主办的高能 Agentic AI 黑客马拉松活动。该活动旨在聚集科技、创意和创新领域的顶尖人才，在旧金山的标志性 AWS Builder Loft 中共同打造、学习和连接。\n\n比赛背景：随着人工智能技术的飞速发展，Agentic AI 作为一种新兴的 AI 技术逐渐受到关注。此次黑客马拉松活动旨在推动 Agentic AI 技术的应用和发展，激发参赛者的创新潜能。\n\n比赛目的：\n- 促进 Agentic AI 技术的应用和创新\n- 为参赛者提供一个展示才华的平台\n- 增进行业内的交流与合作\n\n主要内容：\n- 8小时黑客马拉松\n- 挑战性项目\n- 奖品\n- 行业领袖展示机会\n\n## 2. 时间安排\n📅 **活动时间**：2026年12月15日 上午9:30 - 下午7:00\n📍 **活动地点**：AWS Builder Loft, San Francisco, CA 94105, USA\n\n## 3. 奖金\n💳 比赛奖金信息未提供。\n\n## 4. 要求\n👨‍💻 参赛者需具备一定的编程能力和 AI 技术基础。\n🤝 所有参与者必须年满18岁，并出示有效政府颁发的身份证件。\n\n## 5. 重要细节\n- 活动地点：AWS Builder Loft, First Market Tower, 525 Market St Entrance, San Francisco, CA 94105, USA\n- 报名方式：需要审核，欢迎注册参加！\n- 合作伙伴：Novita、Entire.io、Snyk\n- 主办人：Aviral\n- 联系方式：[Aviral](https://luma.com/user/usr-kpQUGVbfViXAj2x) (Instagram, Twitter)",
-   "id": "luma80066b5c4fe3cbc50b1424fa1afd9cf7",
-   "name": "AI代理黑客松——AWS Builder Loft，SF 8小时黑客松",
-   "organizer": "DEVNOVATE",
-   "official_url": "https://luma.com/6dpnq6rm",
-   "type": "AI Agent 挑战赛",
-   "tags": [
-    "机器学习/AI",
-    "网络安全",
-    "DevOps"
-   ],
-   "city": "AWS构建阁",
-   "prize": null,
-   "start": "2026-12-15",
-   "deadline": null,
-   "end": "2026-12-15",
-   "signup": "upcoming",
-   "description": "加入我们，在旧金山参加Agentic AI黑客马拉松，一场激动人心的8小时马拉松，汇聚科技、创意和创新领域的顶尖人才——在标志性的AWS Builder Loft举行！无论你是经验丰富的黑客、新晋程序员、设计大师还是创意机器，这是你与城市中最热情的问题解决者一起构建、学习和交流的机会。",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/luma80066b5c4fe3cbc50b1424fa1afd9cf7"
-    }
-   ]
-  },
-  {
-   "detail": "# Thrive Together: People, Planet and Prosperity Hackathon\n\n## 1. 比赛简介\n🚀 **应对气候行动和公平经济增长 | LSE Generate 可持续性和社会影响项目**\n🌍 本黑客松旨在探讨如何在促进经济繁荣的同时采取大胆的气候行动。参与者将团队协作，设计满足人类需求同时不超过地球极限的创新方案，并学习如何战略性地思考自己的社会和可持续创新职业。\n\n### 背景与目的\n- **背景**：面对全球气候变化和经济增长的挑战，需要创新解决方案来平衡人类需求与环境保护。\n- **目的**：鼓励参与者提出创新方案，以促进可持续发展和公平经济增长。\n\n### 主要内容\n- **第一天**：了解黑客松，学习圆环经济和商业圆环设计，设计思维过程，团队会面，获得导师反馈。\n- **第二天**：原型设计，展示想法，闭幕研讨会，了解展示赛优胜者。\n\n## 2. 时间安排\n- **日期**：2026年12月14日（第一天）和12月15日（第二天）\n- **时间**：英国时间每天13:00-17:00\n\n## 3. 要求\n- **参与者**：LSE和外部参与者，名额有限。\n- **背景**：对气候、经济和社会变革感兴趣，并希望建立有影响力的职业生涯的人。\n- **经验**：无需社会和可持续创新、设计思维或黑客松的先前经验。\n\n## 4. 重要细节\n- **格式**：在线（注册时提供Zoom链接）\n- **费用**：免费\n- **名额**：名额有限，立即注册！\n- **出席**：请尽量参加两天，因为项目从第一天逐步发展至第二天\n- **活动前**：注册后，将发送注册表以收集您参与活动的背景和动机，以及有关活动后勤的进一步更新和详细信息。\n- **关于LSE Generate**：LSE Generate是伦敦政治经济学院的学生创业和社会创新中心，支持人们为积极的社会和环境影响构建想法。",
-   "id": "luma845a7b2469b04bdab64d2bb28f85e738",
-   "name": "共同繁荣：人、地球与繁荣黑客松",
-   "organizer": "LSE GENERATE",
-   "official_url": "https://luma.com/tcxoc6ac",
-   "type": "黑客松",
-   "tags": [
-    "社会公益"
-   ],
-   "city": "线上",
-   "prize": null,
-   "start": "2026-12-14",
-   "deadline": null,
-   "end": "2026-12-15",
-   "signup": "upcoming",
-   "description": "应对气候行动与公平经济增长 | LSE 生成可持续性和社会影响项目\n\n我们能建立一个既造福人类又保护地球的经济吗？",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/luma845a7b2469b04bdab64d2bb28f85e738"
     }
    ]
   },
@@ -2477,28 +2405,6 @@
    ]
   },
   {
-   "detail": "# hack night v0.197 - Wynwood 比赛内容概括\n\n## 1. 比赛简介\n**🚀 比赛概述**  \nhack night v0.197 是在 Miami Wynwood 举办的一场编程和创意活动。它是一个聚集地，旨在为硬件和软件工程师提供一个平台，分享项目、学习新技术，并与其他极客和建造者合作。\n\n**🎯 活动目的**  \n- 促进编程和硬件创新的交流与合作。\n- 为参与者提供一个展示自己项目的机会。\n- 学习和探索新技术。\n\n**📚 主要内容**  \n- 分享项目：参与者可以展示自己的项目，获取反馈。\n- 学习新技术：参与者可以学习最新的编程和硬件技术。\n- 合作：参与者可以与其他极客和建造者合作，共同创造。\n\n## 2. 时间安排\n**⏰ 时间表**  \n- **6:30pm**：活动开始，开门。\n- **8:30pm**：短暂展示，介绍，然后开始建造。\n- **1:00am**：活动结束，关灯。\n\n## 4. 要求\n- **🧑‍💻 参与者**：通常为硬件和软件工程师，视容量而定。\n- **📍 地点**：联合办公空间，良好的Wi-Fi，良好的氛围。\n- **📆 时间**：每周二晚6:30 - 1am。\n\n## 5. 重要细节\n- **😎 氛围**：低音音乐。展示后，活动更加严肃，要求不建造的人离开。\n- **ℹ️ 停车**：街对面的停车场或周边街道有付费停车。Uber或公共交通也是选项。\n- **📬 报名**：需要审核，可以通过私信报名短暂展示。",
-   "id": "lumaa4600b1ad038bb428bc6943ae4655ab6",
-   "name": "黑客之夜 v0.197 - Wynwood",
-   "organizer": "HELLO_MIAMI",
-   "official_url": "https://luma.com/hello-t5pw",
-   "type": "工程开发赛",
-   "tags": [],
-   "city": "DOCK，400 NW 26th St，迈阿密",
-   "prize": null,
-   "start": "2026-12-15",
-   "deadline": null,
-   "end": "2026-12-15",
-   "signup": "upcoming",
-   "description": "迈阿密建酷炫之物。",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/lumaa4600b1ad038bb428bc6943ae4655ab6"
-    }
-   ]
-  },
-  {
    "detail": "# Hack Apertus 学生奖\n\n## 1. 比赛简介\nHack Apertus 学生奖是一项旨在表彰和展示学生在 Hack Apertus 项目中发展成果的活动。该活动由卢塞恩应用科学大学（HSLU）主办，并与 Hack Apertus 合作。整个秋季学期，来自 HSLU、FHNW、OST 和 ZHAW 等合作大学的学生在 Apertus 基础上发展项目，并在学习中展示成果。学生奖将最具实力的项目汇集一堂，举办海报展览和颁奖典礼。\n\n**背景：**\nHack Apertus 是一个开源项目，旨在推动视频制作和广播技术的创新。该项目由 Phoeniqs、CSCS、圣加仑州、Innosuisse、伯尔尼州、BaselTech 和 Wikimedia CH 等主要合作伙伴支持。\n\n**目的：**\n- 展示学生在 Hack Apertus 项目中的创新成果。\n- 促进学生之间的交流和合作。\n- 建立与瑞士 AI 和学术社区的连接。\n\n**主要内容：**\n- **海报展览**：学生展示并讨论他们的项目。\n- **投资者路演**：团队向评委展示他们的项目。\n- **颁奖典礼**：庆祝最杰出的作品。\n- **建立联系**：与瑞士 AI 和学术社区建立联系。\n\n## 2. 时间安排\n📅 日期：2026年12月18日，17:00\n📍 地点：HSLU，Rotkreuz\n🌐 语言：英语\n👥 对象：所有 Hack Apertus 学术合作伙伴、学生和受邀嘉宾\n\n## 4. 要求\n- 参赛者必须是 Hack Apertus 项目中的学生。\n- 项目需基于 Apertus 开源项目进行开发。\n- 项目需在秋季学期内完成。\n\n## 5. 重要细节\n- **地点**：卢塞恩应用科学大学 – 计算机科学，Campus Zug-Rotkreuz，Suurstoffi 1，6343 Risch-Rotkreuz，瑞士\n- **主办方**：HSLU，与 Hack Apertus 合作\n- **特别嘉宾**：Thomas Taroni，凤凰科技 AG 执行董事长\n- **参与方式**：报名参加活动",
    "id": "lumaa9703188d759427fc30266db7f3dce8a",
    "name": "Hack Apertus 学生奖",
@@ -2569,28 +2475,6 @@
     {
      "name": "AI赛事通",
      "url": "https://www.competehub.dev/zh/competitions/lumaba7058e331cb0cc362284f69c175b2c3"
-    }
-   ]
-  },
-  {
-   "detail": "# Agentic AI Hackathon 2.0 - SF 比赛内容概括\n\n## 1. 比赛简介\n🎯 **Agentic AI Hackathon 2.0 - SF** 是一场为期8小时的黑客马拉松活动，旨在鼓励技术创新和创意无限。活动由AWS Builder Loft主办，为参与者提供一个展示和提升人工智能技术能力的平台。\n\n该比赛背景是人工智能领域的快速发展，目的在于激发开发者的创新思维，推动人工智能技术的实际应用。比赛主要内容涉及人工智能技术的应用开发，鼓励参与者利用人工智能技术解决实际问题，创作出具有创新性和实用性的项目。\n\n## 2. 时间安排\n📅 **活动时间:** 2026年12月15日 9:30 - 18:30\n📍 **活动地点:** AWS Builder Loft, 525 Market St, San Francisco, CA 94105, USA\n\n## 3. 奖金\n💳 比赛奖金信息未提供。\n\n## 4. 要求\n🤝 参赛者需具备一定的编程能力和人工智能知识，能够独立完成项目开发。\n✅ 参赛者需在规定时间内完成项目，并提交项目演示和文档。\n🚀 参赛项目需具有创新性和实用性，能够展示人工智能技术的应用价值。\n\n## 5. 重要细节\n📚 活动将提供丰富的技术资源和指导，帮助参赛者更好地完成项目。\n🤖 参赛者需遵守比赛规则，不得抄袭他人作品。\n🏥 活动期间，主办方将提供餐饮和休息设施。\n🌍 活动面向全球开发者，欢迎来自不同国家和地区的参与者参加。",
-   "id": "lumac3506229530624b6281d71fe8b438512",
-   "name": "人工智能黑客松2.0 - 旧金山",
-   "organizer": "DEVNOVATE",
-   "official_url": "https://luma.com/12545fxr",
-   "type": "AI Agent 挑战赛",
-   "tags": [],
-   "city": "AWS构建阁",
-   "prize": null,
-   "start": "2026-12-15",
-   "deadline": null,
-   "end": "2026-12-15",
-   "signup": "upcoming",
-   "description": "加入我们，在旧金山参加Agentic AI黑客马拉松，一场激动人心的8小时马拉松，汇聚科技、创意和创新领域的顶尖人才——所有这一切都在标志性的AWS Builder Loft举行！无论你是经验丰富的黑客、新晋程序员、设计大师还是创意机器，这是你与城市中最热情的问题解决者一起构建、学习和交流的机会。",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/lumac3506229530624b6281d71fe8b438512"
     }
    ]
   },
@@ -2975,32 +2859,6 @@
    ]
   },
   {
-   "detail": "# Hackers & Founders Milano 比赛内容概括\n\n## 1. 比赛简介\nHackers & Founders Milano 是一场专为创始人、开发者和设计师举办的Build session和Meetup活动。该活动旨在提供一个平台，让参与者能够交流想法、分享经验，并共同推动科技和创业的发展。活动内容包括技术分享、项目展示、团队建设以及网络拓展等。\n\n### 背景\n随着科技的发展，创业环境和创业文化的不断变化，Hackers & Founders Milano应运而生。它旨在为意大利米兰的创业者提供一个交流和学习的机会，促进创新和创业精神的传播。\n\n### 目的\n- 促进创业者之间的交流与合作。\n- 提供一个展示项目和创新想法的平台。\n- 增强创业者的网络和资源。\n- 推动科技和创业的发展。\n\n### 主要内容\n- **Build session**：参与者可以在这里分享他们的项目，获得反馈和建议。\n- **Meetup**：定期举办的活动，让参与者能够面对面交流，建立联系。\n- **技术分享**：邀请行业专家分享最新的技术和趋势。\n- **团队建设**：通过团队活动，增强参与者的团队协作能力。\n\n## 2. 时间安排\n（此部分内容未提供，故不输出）\n\n## 3. 奖金\n（此部分内容未提供，故不输出）\n\n## 4. 要求\n- 参与者需为创始人、开发者或设计师。\n- 参与者需具备一定的项目经验或创新想法。\n- 参与者需积极参与活动，分享经验和知识。\n\n## 5. 重要细节\n- **社区**：Hackers & Founders Milano 在Telegram和Meetup上设有社区，方便参与者交流和获取最新信息。\n- **地点**：活动通常在米兰举行，具体地点根据活动安排而定。\n- **参与方式**：通过官方网站或相关社区报名参加。",
-   "id": "lumaevt-3VdSzmChKLWF5Yw",
-   "name": "创业避风港 #2 | 米兰黑客与创始人",
-   "organizer": "HACKERS & FOUNDERS MILANO、LUDUVIGO",
-   "official_url": "https://luma.com/etkfll2o",
-   "type": "黑客松",
-   "tags": [
-    "新手友好",
-    "机器学习/AI",
-    "开放式"
-   ],
-   "city": "YoRoom联合办公&办公室，意大利米兰20159，帕斯特雷尼奥街14号",
-   "prize": null,
-   "start": "2026-12-15",
-   "deadline": null,
-   "end": "2026-12-15",
-   "signup": "upcoming",
-   "description": "建立创始人、开发者、设计师在米兰的会议。Telegram社区：t.me/hfmilano。Meetup小组：meetup.com/hackers-founders-milano-it",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/lumaevt-3VdSzmChKLWF5Yw"
-    }
-   ]
-  },
-  {
    "detail": "# AI Builders Miami - Feb 18 比赛内容概括\n\n## 1. 比赛简介\nAI Builders Miami - Feb 18 是由 AI Builders 主办的非正式AI爱好者聚会。该活动旨在为AI爱好者、开发者、创始人、ML工程师、产品与数据专家提供一个交流和学习的机会。活动内容包括AI技术演示、非正式氛围交流、披萨和饮料等。\n\n**背景**：AI Builders 是一个在全球范围内组织聚会和黑客马拉松的社区，拥有8000多名开发者、创始人和工程师。\n\n**目的**：促进AI爱好者之间的交流，分享AI技术，激发创新思维。\n\n**主要内容**：\n- AI技术演示（3x 15分钟）\n- 非正式氛围交流\n- 披萨和饮料\n\n## 2. 时间安排\n- 日期：2027年2月18日星期四\n- 时间：18:00 - 21:00 GMT-5\n- 地点：The HUB @ Office Logic Miami, FL\n\n## 3. 要求\n- 参与者需对LLMs、RAG、AI代理和API调用等概念有一定了解。\n- 活动以现场活动为主，需提前注册报名。\n\n## 4. 重要细节\n- 活动免费参加，需提前注册报名。\n- 活动现场提供披萨和饮料。\n- 活动结束后，参与者可以继续交流，拓展人脉。\n- 活动结束后，参与者可以继续交流，拓展人脉。",
    "id": "lumaevt-3lybkrmMwsTOuJZ",
    "name": "迈阿密AI建造者 - 2月18日",
@@ -3072,32 +2930,6 @@
     {
      "name": "AI赛事通",
      "url": "https://www.competehub.dev/zh/competitions/lumaevt-4djxH4k1OoRtqFh"
-    }
-   ]
-  },
-  {
-   "detail": "# Builder's Workshop: Build Your AI-Powered 2027 比赛内容概括\n\n## 1. 比赛简介\n🚀 **比赛概述**：Builder's Workshop: Build Your AI-Powered 2027 是一场专注于人工智能领域的创新比赛，旨在鼓励参与者探索和开发基于人工智能的未来解决方案。\n\n🎯 **背景**：随着人工智能技术的飞速发展，各行各业都在寻求将AI技术融入实际应用中。这场比赛提供了一个平台，让有志于AI领域的开发者、研究者以及爱好者能够展示他们的创新能力和技术实力。\n\n✅ **目的**：\n- 促进人工智能技术的创新和应用。\n- 发现和培养AI领域的优秀人才。\n- 推动AI技术在各个行业的应用和发展。\n\n📚 **主要内容**：\n- 参赛者需围绕“AI-Powered 2027”这一主题，提出具有创新性和实用性的AI解决方案。\n- 比赛分为初赛和决赛两个阶段，初赛作品需提交详细的设计方案和可行性分析，决赛则需进行现场演示和答辩。\n\n## 2. 时间安排\n📅 **比赛时间**：12月15日星期二，11:00 - 14:00 GMT+1\n\n## 3. 奖金\n💳 **奖金信息**：比赛设有丰厚奖金，具体金额和分配方式将在后续公布。\n\n## 4. 要求\n📝 **参赛要求**：\n- 参赛者需具备一定的AI技术基础和创新能力。\n- 参赛作品需围绕“AI-Powered 2027”主题，具有创新性和实用性。\n- 参赛者需在规定时间内提交参赛作品，并参加决赛答辩。\n\n## 5. 重要细节\n🌍 **地点**：Factory Berlin Mitte，Rheinsberger Str. 76/77, 10115 Berlin, Germany\n\n🤝 **主办单位**：Women in Tech®Germany\n\n👨‍💻 **报名方式**：需审核，请关注活动主办方发布的报名信息。\n\n🛠️ **技术支持**：比赛期间，主办方将提供必要的技术支持和资源。\n\n📈 **比赛流程**：\n1. 初赛：提交设计方案和可行性分析。\n2. 决赛：现场演示和答辩。\n3. 公布获奖名单。\n\n🤖 **人工智能领域**：比赛涉及人工智能、机器学习、深度学习等多个领域，欢迎相关领域的专业人士和爱好者参加。",
-   "id": "lumaevt-4duG2PBVSQpFC5S",
-   "name": "建造者工坊：打造你的AI 2027",
-   "organizer": "WOMEN IN TECH BERLIN、WOMEN IN TECH®GERMANY",
-   "official_url": "https://luma.com/6dwbk8o8",
-   "type": "黑客松",
-   "tags": [
-    "机器学习/AI",
-    "计算机视觉",
-    "社会公益"
-   ],
-   "city": "柏林米特工厂，莱茵斯贝格街76/77号，10115柏林，德国",
-   "prize": null,
-   "start": "2026-12-15",
-   "deadline": null,
-   "end": "2026-12-15",
-   "signup": "upcoming",
-   "description": "",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/lumaevt-4duG2PBVSQpFC5S"
     }
    ]
   },
@@ -3296,31 +3128,6 @@
     {
      "name": "AI赛事通",
      "url": "https://www.competehub.dev/zh/competitions/lumaevt-7AAZdN7nQoIAgyl"
-    }
-   ]
-  },
-  {
-   "detail": "# AI Builders Monthly - Berlin 比赛内容概括\n\n## 1. 比赛简介\nAI Builders Monthly - Berlin 是由 AI Builders 举办的非正式聚会活动。该活动旨在为 AI 爱好者提供一个分享最新见解、展示创新 AI 演示和构建工具的平台。活动主要面向开发者、产品人员、数据爱好者、ML 工程师和创始人等，特别强调对 AI 开发工具、框架、RAG、编码氛围、OpenClaw、Claude Code 等的了解。\n\n### 背景\nAI Builders 是一个由 5000 多名 AI 爱好者自发组织的非营利社区，致力于构建一个民主的 AI 平台，让社区成员共同拥有和管理。\n\n### 目的\n- 分享 AI 开发领域的最新见解和趋势\n- 展示创新 AI 演示和构建工具\n- 促进 AI 爱好者之间的交流与合作\n\n### 主要内容\n- 创新AI演示：来自欧盟和硅谷的领导者将分享他们的最新成果。\n- 构建工具演示：快速展示和解释各种构建工具。\n- 非正式交流时间：参与者可以自由交流，分享经验和见解。\n- 美味披萨和小吃：为参与者提供舒适的社交环境。\n\n## 2. 时间安排\n- 日期：12月15日星期二\n- 时间：18:00 - 21:30 GMT+1\n- 地点：Mindspace Zimmerstrasse, Berlin, Germany\n\n## 3. 奖金\n- 本活动不提供奖金。\n\n## 4. 要求\n- 参与者需要具备一些 LLM 知识，如代理、嵌入、RAG、MCPs、推理、结构化输出、微调、APIs、强化学习等。\n\n## 5. 重要细节\n- **入场时间**：17:30\n- **活动流程**：\n  - 17:30 - 入场\n  - 18:00 - 披萨时间\n  - 18:30 - 待定\n  - 18:50 - 待定\n  - 19:10 - 待定\n  - 19:30 - 饮料与交流\n  - 21:30 - 结束\n- **活动录像**：部分会议将现场直播并录像，参加即表示同意拍照和录像。\n- **非技术人员**：欢迎非技术人员参加，但为了更好地享受聚会，建议了解基本 LLM 概念。\n- **志愿者**：如果您想成为志愿者，请联系 Andrei。\n- **演示和演讲**：如果您想在舞台上展示，请联系 Andrei。社区演示为 10 分钟，构建者演示为 15-20 分钟。",
-   "id": "lumaevt-7OeMsyJ1KmqnATk",
-   "name": "人工智能建造者月报 - 柏林",
-   "organizer": "AI BUILDERS",
-   "official_url": "https://luma.com/ber-dec15",
-   "type": "黑客松",
-   "tags": [
-    "机器学习/AI",
-    "计算机视觉"
-   ],
-   "city": "Mindspace 芝默斯特街，德国柏林 10117，芝默斯特街78号",
-   "prize": null,
-   "start": "2026-12-15",
-   "deadline": null,
-   "end": "2026-12-15",
-   "signup": "upcoming",
-   "description": "自组织AI极客群。\n全球举办聚会、黑客马拉松和会议。",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/lumaevt-7OeMsyJ1KmqnATk"
     }
    ]
   },
@@ -3680,30 +3487,6 @@
     {
      "name": "AI赛事通",
      "url": "https://www.competehub.dev/zh/competitions/lumaevt-9MrSHm0wmO4ktfC"
-    }
-   ]
-  },
-  {
-   "detail": "# Sales challenge @BuildersFactory 比赛内容概括\n\n## 1. 比赛简介\n🚀 **比赛概述**：Sales challenge @BuildersFactory 是一场专注于销售技巧提升的挑战赛，旨在通过实际的销售电话练习，帮助参与者提升销售技巧和应对客户异议的能力。\n\n🎯 **背景**：该比赛由 BuildersFactory 主办，旨在为销售专业人士提供一个实践和提升销售技能的平台。\n\n✅ **目的**：\n- 帮助参与者提升电话销售技巧。\n- 分析实际销售电话，学习成功和失败的经验。\n- 增强应对客户异议的能力。\n\n📚 **主要内容**：\n- 参与者将与 Martin 进行电话销售练习。\n- 每位参与者将直接与潜在客户进行电话沟通。\n- 电话沟通后，与 Martin 和其他参与者一起分析电话内容，讨论成功和失败的因素。\n\n## 2. 时间安排\n📅 **日期**：12月15日星期二\n🕒 **时间**：14:00 - 16:00 GMT+1\n\n## 4. 要求\n👨‍💻 **参与者要求**：\n- 参与者需具备基本的销售技巧和电话沟通能力。\n- 参与者需能够使用英语进行沟通。\n\n## 5. 重要细节\n📍 **地点**：Builders Factory, 18 Rue la Condamine, 75017 Paris, France\n🤝 **报名方式**：\n- Builders Family 成员或 Builders Factory 内部居民免费参加。\n- Alumni BF 成员免费参加。\n- 需要审核的邀请嘉宾免费参加。",
-   "id": "lumaevt-A6jPYbTCfv4ep5I",
-   "name": "销售挑战 @ BuildersFactory",
-   "organizer": "BUILDERSFACTORY、CÉLINE",
-   "official_url": "https://luma.com/ymdjhnok",
-   "type": "黑客松",
-   "tags": [
-    "通信"
-   ],
-   "city": "建筑工厂，法国巴黎17区，拉康丹姆街18号",
-   "prize": null,
-   "start": "2026-12-15",
-   "deadline": null,
-   "end": "2026-12-15",
-   "signup": "upcoming",
-   "description": "",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/lumaevt-A6jPYbTCfv4ep5I"
     }
    ]
   },
@@ -4240,56 +4023,6 @@
     {
      "name": "AI赛事通",
      "url": "https://www.competehub.dev/zh/competitions/lumaevt-GEifHQR6O3xKAFZ"
-    }
-   ]
-  },
-  {
-   "detail": "# Lovable Builders Demo Day 比赛内容概括\n\n## 1. 比赛简介\nLovable Builders Demo Day 是一个专为初创企业和创新项目举办的展示活动。该活动由全球创业社区和创新中心 Imaguru Startup HUB 主办，旨在为欧洲的创始人、创新者和科技专业人士提供一个展示自己项目的平台。活动背景是推动创新和创业精神，促进科技领域的合作与发展。主要内容包括初创企业的项目展示、行业专家的点评、以及与投资者的交流机会。\n\n**比赛目的：**\n- 促进初创企业的成长和发展\n- 为创业者提供展示自己项目的平台\n- 促进投资者与初创企业的对接\n- 推动科技领域的创新与合作\n\n**主要内容：**\n- 初创企业项目展示\n- 行业专家点评\n- 投资者交流\n- 创业经验分享\n\n## 4. 要求\n参赛企业需满足以下要求：\n- 必须是初创企业，成立时间不超过5年\n- 项目需具有创新性和可行性\n- 项目需符合科技领域，如人工智能、大数据、物联网等\n\n## 5. 重要细节\n- 活动地点：华沙\n- 活动时间：GMT-8 19:54\n- 参与人数：37人\n- 主办方：Imaguru Startup HUB\n- 联系方式：[Anastasiya Khamiankova](https://luma.com/user/usr-QMzTXL7oGFp9nmo)、[Imaguru Startup HUB 华沙](https://luma.com/user/usr-zBoFcUEiEmuljAX)\n\n🌍 全球创业社区和创新中心，支持欧洲的创始人、创新者和科技专业人士，在华沙和马德里设有分部。\n👨‍💻 主办方 Imaguru Startup HUB 提供了丰富的资源和平台，助力初创企业成长。\n💡 活动旨在推动科技领域的创新与合作，为创业者提供展示自己项目的平台。\n🤝 活动为初创企业提供了与投资者交流的机会，助力项目融资。\n🎯 参赛企业需满足一定的要求，确保项目具有创新性和可行性。",
-   "id": "lumaevt-GI3QyyXciEF51jv",
-   "name": "可爱建造者演示日",
-   "organizer": "IMAGURU EVENTS、ANASTASIYA KHAMIANKOVA、IMAGURU STARTUP HUB WARSAW",
-   "official_url": "https://luma.com/imaguru-feog",
-   "type": "黑客松",
-   "tags": [
-    "机器学习/AI",
-    "生产力/效率"
-   ],
-   "city": "Imaguru创业中心 - 活动空间|活动场地，录音室|录音棚，共享办公，出租办公室，波兰华沙Twarda 14/16，00-824",
-   "prize": null,
-   "start": "2026-12-15",
-   "deadline": null,
-   "end": "2026-12-15",
-   "signup": "upcoming",
-   "description": "我们是一个全球初创社区和创新中心，支持欧洲的创始人、创新者和科技专业人士，在华沙和马德里设有分部。",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/lumaevt-GI3QyyXciEF51jv"
-    }
-   ]
-  },
-  {
-   "detail": "$14",
-   "id": "lumaevt-GKHsE0GqnKDSaWt",
-   "name": "Grok Bot销售与GTM：亚特兰大演示之夜",
-   "organizer": "SPACEXSI FOR ATLANTA、US、RAJ POLOJU、SREE PRADHIP",
-   "official_url": "https://luma.com/jjj1oey3",
-   "type": "黑客松",
-   "tags": [
-    "机器学习/AI",
-    "生产力/效率"
-   ],
-   "city": "科技北亚特兰大，美国GA 30005，北点大道925号130室",
-   "prize": null,
-   "start": "2026-12-14",
-   "deadline": null,
-   "end": "2026-12-15",
-   "signup": "upcoming",
-   "description": "美国亚特兰大SpaceX活动",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/lumaevt-GKHsE0GqnKDSaWt"
     }
    ]
   },
@@ -5086,31 +4819,6 @@
    ]
   },
   {
-   "detail": "# DEMO NIGHT #3 - ETH AI Club × Founderful\n\n## 1. 比赛简介\n🚀 ETH AI Club与Founderful联合举办的Demo Night活动，旨在提供一个平台，让ETH AI Club的成员展示他们开发的项目。这些项目可能源于好奇心或解决实际问题，包括开源工具、早期初创或非营利组织。活动鼓励创新和合作，为参与者提供一个展示成果、获取反馈和建立联系的机会。\n\n活动背景：ETH AI Club是一个专注于人工智能领域的学生组织，致力于推动人工智能技术的发展和应用。Founderful则是一个与瑞士顶尖创始人合作的平台，助力他们创立、扩展和出售市场领先公司。\n\n活动目的：\n- 展示ETH AI Club成员的项目成果。\n- 促进成员之间的交流与合作。\n- 为项目提供反馈和改进的机会。\n- 建立与行业专家和投资者的联系。\n\n主要内容：\n- ETH AI Club成员展示他们的项目，每个团队有5分钟展示时间。\n- 参与者可以提问和提供反馈。\n- 活动结束后，举办鸡尾酒会，方便参与者交流。\n\n## 2. 时间安排\n📅 2026年12月15日星期二，18:00至21:00\n🍽️ 包含鸡尾酒会\n\n## 4. 要求\n✅ 参与者需为ETH AI Club成员或使用ETH邮箱注册的非成员。\n✅ 需要提前注册，名额有限，注册需审核。\n✅ 项目不必完成，但需能运行。\n\n## 5. 重要细节\n- 活动地点将在注册后提供。\n- 非ETH AI Club成员需使用ETH邮箱注册。\n- 名额有限，请尽早申请。\n- 有关活动的问题，请联系hello@ethaiclub.org。",
-   "id": "lumaevt-N2X3sFMgh29vBer",
-   "name": "演示之夜#3 - 以太坊AI俱乐部 × 创始人汇",
-   "organizer": "FOUNDERFUL EVENTS、SILA AWAD、ETH AI CLUB",
-   "official_url": "https://luma.com/aiclub-ff-demoday",
-   "type": "黑客松",
-   "tags": [
-    "机器学习/AI",
-    "社会公益"
-   ],
-   "city": "苏黎世，苏黎世",
-   "prize": null,
-   "start": "2026-12-15",
-   "deadline": null,
-   "end": "2026-12-15",
-   "signup": "upcoming",
-   "description": "首先，快速，且创始人友好。我们与瑞士最杰出的创始人携手，助力他们创立、扩大并出售市场领先企业。",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/lumaevt-N2X3sFMgh29vBer"
-    }
-   ]
-  },
-  {
    "detail": "# AI for Indonesia Hackathon 比赛内容概括\n\n## 1. 比赛简介\n🚀 **AI for Indonesia Hackathon** 是一场旨在通过人工智能技术解决印尼实际问题的黑客马拉松活动。该活动由AI社区和whimsi主办，旨在召集100位构建者，在一天内将AI技术转化为实际产品，以解决印尼在气候、灾害预防、公共信息获取和金融科技等领域面临的挑战。\n\n**背景**：印尼是一个多自然灾害的国家，同时面临着信息获取和金融服务的挑战。AI for Indonesia Hackathon旨在通过创新和团队合作，推动AI技术在印尼的应用，为当地社区带来实际效益。\n\n**目的**：\n- 鼓励开发者、设计师、数据人员等利用AI技术解决印尼实际问题。\n- 促进AI技术在印尼的普及和应用。\n- 培养创新思维和团队合作精神。\n\n**主要内容**：\n- **赛道**：比赛分为三个赛道，包括气候、灾害预防和救援；公共信息获取；金融科技。\n- **团队协作**：参与者需在一天内组建团队，共同完成项目。\n- **问题陈述**：每个赛道将提供具体问题陈述，参与者需根据问题陈述进行项目构建。\n- **展示与评审**：项目完成后，团队需向评委展示他们的成果。\n\n## 2. 时间安排\n📅 **日期**：2027年1月30日（星期六）\n🕒 **时间**：9:00 - 20:30 GMT+7\n📍 **地点**：雅加达，印度尼西亚\n\n## 3. 奖金\n💳 **奖项**：奖品为信用额度。具体金额将在活动前公布。\n\n## 4. 要求\n🤝 **参与者**：开发者、设计师、数据人员、产品人员、学生以及任何想用AI构建的人。\n👨‍💻 **团队**：每个团队最多5人，个人申请，主办方将协助组建团队。\n📚 **准备**：参与者需准备好解决实际问题，而非提出随机想法。\n\n## 5. 重要细节\n⚙️ **申请截止日期**：1月17日\n🌍 **场地有限**：仅接受100位构建者\n🤝 **支持**：Anthropic、ElevenLabs和Garuda Spark\n📝 **疑问**：请联系team@theaicommunity.xyz cc: anousheh@whimsi.fun",
    "id": "lumaevt-NG2oIE1bWGjBWCc",
    "name": "印尼AI黑客松",
@@ -5189,7 +4897,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "lumaevt-OGlzMbuAFgbbcXR",
    "name": "[导师/评委] 巴黎-萨克雷/雷恩/梅斯黑客马拉松",
    "organizer": "PERSONAL、CS NETWORK",
@@ -5312,32 +5020,6 @@
     {
      "name": "AI赛事通",
      "url": "https://www.competehub.dev/zh/competitions/lumaevt-Qg2JVi1kxweFcQl"
-    }
-   ]
-  },
-  {
-   "detail": "# Buildathon London by MongoDB & HYPE\n\n## 比赛简介\n🚀 **Buildathon London by MongoDB & HYPE** 是一场在欧洲多个城市举办的构建者大会，旨在汇聚欧洲最优秀的构建者和创始人。此次在伦敦的Buildathon活动，与MongoDB合作，旨在支持新一代创始人，为他们提供构建和扩展初创公司的机会。\n\n活动背景：🌍 Buildathon London 是一个平台，让参与者能够与其他构建者交流，学习MongoDB产品，并在集中时间内构建自己的项目。活动目的在于激发创新思维，促进初创公司的发展。\n\n主要内容：\n- **网络交流**：与其他构建者交流，团队欢迎。\n- **产品展示**：MongoDB团队介绍产品，展示如何用你的初创公司构建。\n- **构建时间**：集中时间构建，准备演示。\n- **演示**：申请演示，挑选最佳6个演示。\n\n## 时间安排\n📅 12月15日星期二，18:00 - 22:00 GMT\n\n## 要求\n✅ 参与者需要注册并经过审核。\n\n## 重要细节\n- **MongoDB for Startups合作伙伴**：每个伟大的初创公司都需要合适的基础设施来构建和扩展。MongoDB for Startups 是一个技术计划，旨在帮助高增长创始人从想法到IPO，在世界上领先的现代、AI就绪的数据平台上。\n- **免费初创公司信用额度**：与StartupList合作，为所有构建者提供免费初创公司信用额度。获取MongoDB、Posthog、Tavily、Framer等最佳AI工具的300,000+英镑以上节省。\n- **地点**：请注册以查看此活动的具体地点。",
-   "id": "lumaevt-RSFHjz9AXrxJKps",
-   "name": "MongoDB & HYPE伦敦Buildathon",
-   "organizer": "HYPE: IRL TECH EVENTS、JOHN ROCHE",
-   "official_url": "https://luma.com/buildathonlondon",
-   "type": "黑客松",
-   "tags": [
-    "机器学习/AI",
-    "数据库",
-    "区块链"
-   ],
-   "city": "伦敦，英国",
-   "prize": null,
-   "start": "2026-12-15",
-   "deadline": null,
-   "end": "2026-12-15",
-   "signup": "upcoming",
-   "description": "",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/lumaevt-RSFHjz9AXrxJKps"
     }
    ]
   },
@@ -5945,7 +5627,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "lumaevt-YJ67macieIllYMo",
    "name": "第一层：3D打印黑客松",
    "organizer": "LOCALHOST:NYC、SOMYA GUPTA、OLIVIA IARMAK、CELIA DAVIS",
@@ -6932,31 +6614,6 @@
    ]
   },
   {
-   "detail": "# AI Builders Brussels 比赛内容概括\n\n## 1. 比赛简介\n🚀 **AI Builders Brussels** 是一场面向人工智能爱好者、开发者、创始人和产品与数据专家的非正式聚会。活动旨在为全球14,000多名AI工程师和创始人提供一个交流的平台。\n\n该活动由AI Builders组织，每年在欧洲和美国举办100多场聚会和黑客马拉松。活动内容包括AI技术演示、非正式交流、披萨和饮料等。\n\n## 2. 时间安排\n📅 **日期**：12月15日星期二\n🕒 **时间**：18:00 - 21:00 GMT+1\n📍 **地点**：Commons Hub Brussels, Belgium\n\n## 4. 要求\n✅ 参与者需对LLMs、RAG、AI agents和API calls有所了解。\n\n## 5. 重要细节\n- **活动格式**：AI技术演示（3个15分钟）、非正式交流、披萨和饮料\n- **活动议程**：\n  - 18:00：入场\n  - 18:00：披萨\n  - 18:30：待定\n  - 18:50：待定\n  - 19:10：待定\n  - 19:30：饮料和Networking\n  - 21:00：结束\n- **FAQ**：\n  - **AI Builders是什么**？AI Builders是一个拥有14,000多名AI构建者、每年在欧洲和美国举办100多场活动的非营利社区。\n  - **我可以共同举办吗**？可以联系Luc获取共同举办的机会或免费门票。提前1.5小时到达，帮助设置和欢迎。\n  - **我可以发言吗**？在aibuilders.club/speaking申请。阵容将从那里选择。代码演示胜过提案幻灯片。\n  - **我不是技术人员，我可以来吗**？当然可以，但为了获得最佳体验，您需要熟悉LLMs、RAG、AI agents和API calls。需要帮助？请询问聊天机器人。\n  - **为什么在2026年举办聚会**？有80多名构建者，社区有14,000多人。真正的代码讨论，不仅仅是幻灯片。好的披萨，糟糕的笑话。对话可以导致侧项目、客户和初创公司。",
-   "id": "lumaevt-mJWcBxjdkdWV9pG",
-   "name": "人工智能建造者布鲁塞尔",
-   "organizer": "AI BUILDERS",
-   "official_url": "https://luma.com/bru-dec15",
-   "type": "黑客松",
-   "tags": [
-    "机器学习/AI",
-    "计算机视觉"
-   ],
-   "city": "布鲁塞尔共通中心，马德莱娜街51号，1000布鲁塞尔，比利时",
-   "prize": null,
-   "start": "2026-12-15",
-   "deadline": null,
-   "end": "2026-12-15",
-   "signup": "upcoming",
-   "description": "自组织AI爱好者群体。\n全球举办聚会、黑客马拉松和会议。",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/lumaevt-mJWcBxjdkdWV9pG"
-    }
-   ]
-  },
-  {
    "detail": "# COD AI Hackathon 比赛内容概括\n\n## 1. 比赛简介\n🚀 **比赛概述**：COD AI Hackathon 是一场以人工智能为核心的开发者竞赛，旨在激发创新思维，推动人工智能技术在各个领域的应用。比赛由Mohammed Ayman 主办，于2027年2月11日举行。\n\n🎯 **比赛背景**：随着人工智能技术的飞速发展，越来越多的行业开始探索如何将AI技术融入实际应用中。COD AI Hackathon 正是为了响应这一趋势，提供一个展示AI技术潜力的平台。\n\n✅ **比赛目的**：\n- 激励开发者探索人工智能技术的创新应用。\n- 促进AI技术与其他领域的融合。\n- 培养跨学科人才，推动人工智能技术的发展。\n\n📚 **主要内容**：\n- 参赛者需在规定时间内，利用人工智能技术解决实际问题。\n- 比赛主题涵盖但不限于：图像识别、自然语言处理、机器学习等。\n- 参赛者需提交项目方案和演示视频，展示其创新成果。\n\n## 2. 时间安排\n📅 **比赛时间**：2027年2月11日，12:00 - 14:00 GMT-6。\n\n## 3. 奖金\n💳 **奖金设置**：比赛设有丰厚的奖金，具体金额和分配方式将在后续公布。\n\n## 4. 要求\n📝 **参赛要求**：\n- 参赛者需具备一定的编程能力和人工智能知识。\n- 参赛者需独立完成项目，不得抄袭他人作品。\n- 参赛者需在规定时间内提交项目方案和演示视频。\n\n## 5. 重要细节\n🤝 **合作机构**：比赛得到了多家知名企业和研究机构的支持，为参赛者提供技术支持和资源保障。\n\n⚙️ **技术支持**：比赛期间，参赛者可向主办方寻求技术支持，包括编程、算法、数据等方面。\n\n👨‍💻 **报名方式**：参赛者可通过比赛官网报名，报名截止日期将在后续公布。\n\n🛠️ **比赛地点**：比赛将在College of DuPage 举行，具体地址将在报名成功后通知。\n\n🌍 **全球参与**：COD AI Hackathon 面向全球开发者开放，欢迎来自不同国家和地区的开发者参与。",
    "id": "lumaevt-mJcCqE4XuBPa3G1",
    "name": "COD AI黑客松",
@@ -7542,32 +7199,6 @@
    ]
   },
   {
-   "detail": "# IT Developer Community Workshop: Alibaba Cloud Tech Talk & Mini Hackathon 比赛内容概括\n\n## 1. 比赛简介\n🚀 **比赛概述**：这是一场由阿云印尼主办的IT开发者社区工作坊，包括技术讲座和迷你黑客马拉松活动。活动旨在提升开发者对阿里云技术的理解和应用能力。\n\n🎯 **背景**：随着云计算技术的快速发展，对开发者来说，掌握最新的云计算技术变得尤为重要。此次工作坊正是为了满足这一需求，提供一个学习和交流的平台。\n\n✅ **目的**：\n- 提升开发者对阿里云技术的了解和应用能力。\n- 促进开发者之间的交流与合作。\n- 推动云计算技术在印尼的发展。\n\n📚 **主要内容**：\n- **技术讲座**：由Sunny Jovita主讲，涵盖阿里云的最新技术和应用案例。\n- **迷你黑客马拉松**：在午餐后进行，参与者将根据讲座内容进行实践和展示。\n\n## 2. 时间安排\n📅 **日期**：2026年12月15日\n🕒 **时间**：10:30 AM – 3:00 PM\n\n## 4. 要求\n👨‍💻 **参与者要求**：\n- 对云计算技术感兴趣的开发者。\n- 拥有基本的编程技能。\n\n## 5. 重要细节\n📍 **地点**：Treasury Tower, 61st Floor. SCBD, Jakarta (Kalimantan Room)\n📞 **主办人**：[Davin Aprilianto](https://luma.com/user/usr-c3S1UjCkKKNsO53), [Fajar.s](https://luma.com/user/usr-a61XESxAxp3r2Hg), [SAPTARINA](https://luma.com/user/usr-jvNZBlJBcpIHKqi), [Agil Fahmi](https://luma.com/user/usr-aP08uDQPIiOSkAM), [Sunny](https://luma.com/user/usr-fZCUeWAUZsvR2wk)\n📝 **报名**：活动已满，可加入候补名单。",
-   "id": "lumaevt-vhYK7bnqcwHfRId",
-   "name": "IT开发者社区研讨会：阿里云技术分享&迷你黑客松",
-   "organizer": "ALIBABA CLOUD INDONESIA、DAVIN APRILIANTO、FAJAR.S、SAPTARINA、AGIL FAHMI、SUNNY",
-   "official_url": "https://luma.com/oj894t5q",
-   "type": "黑客松",
-   "tags": [
-    "机器学习/AI",
-    "DevOps",
-    "区块链"
-   ],
-   "city": "财政办公楼，财政部大厦，8区28地块，SCBD，Tulodong Atas 2号28，RT.5/RW.3，Senayan，新北雅加达区，雅加达南区，首都特区雅加达，12190印度尼西亚",
-   "prize": null,
-   "start": "2026-12-15",
-   "deadline": null,
-   "end": "2026-12-15",
-   "signup": "upcoming",
-   "description": "阿里云印尼活动日历。您可在此找到阿里云印尼的任何即将举行的活动！",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/lumaevt-vhYK7bnqcwHfRId"
-    }
-   ]
-  },
-  {
    "detail": "# 比赛内容概括\n\n## 1. 比赛简介\n🚀 **比赛名称**：你被黑了。现在怎么办？\n🎯 **比赛背景**：随着科技的快速发展，网络安全问题日益突出，个人和企业都面临着信息泄露和黑客攻击的风险。\n✅ **比赛目的**：提高公众对网络安全问题的认识，增强网络安全防护意识，培养网络安全人才。\n📚 **主要内容**：本次比赛将围绕网络安全主题，通过案例分析、技术挑战、知识竞赛等形式，考察参赛者在网络安全领域的知识储备和实际操作能力。\n\n## 2. 时间安排\n(此部分内容未提供，故不输出)\n\n## 3. 奖金\n(此部分内容未提供，故不输出)\n\n## 4. 要求\n- 参赛者需具备一定的网络安全知识基础。\n- 参赛者需独立完成比赛任务，不得抄袭他人作品。\n- 参赛者需遵守比赛规则，不得进行作弊行为。\n\n## 5. 重要细节\n- 比赛地点：Refraction Innovation Hub McLean, United States\n- 活动时间：2027年3月16日星期二，12:30 - 13:30 GMT-4\n- 报名方式：请关注主办方发布的报名信息，按要求进行报名。",
    "id": "lumaevt-wKlGn6AkvHHO7sI",
    "name": "你被黑客攻击了，怎么办？",
@@ -7772,7 +7403,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "lumaevt-ynnluSstXlnxhvt",
    "name": "{div0-AISQ} 工作坊 — 建筑师圣诞特辑",
    "organizer": "DIV0、ANNA、ETHAN SEOW、ESTHER、EMIL TAN",
@@ -8208,32 +7839,6 @@
     {
      "name": "AI赛事通",
      "url": "https://www.competehub.dev/zh/competitions/modelscope444"
-    }
-   ]
-  },
-  {
-   "detail": "# AI大模型赛 2026 Qoder 高校创造力大赛\n\n## 1. 比赛简介\n**主办单位**：Qoder\n**赞助方**：NVIDIA\n**参赛对象**：全国在校大学生，含本/专科生与硕博研究生（含港澳台），不限专业。\n\n**比赛内容**：\n- 使用 Qoder 开发一个完整的项目，部署到 Qoder Sites 并开放公开访问。\n- 在 11 月 30 日 18:00 前在天池平台赛题页论坛发布帖子详细介绍作品。\n\n**比赛目的**：\n- 鼓励大学生创新，提升编程能力。\n- 推广 Qoder 平台的使用。\n- 促进 AI 技术在教育领域的应用。\n\n**主要内容**：\n- 大赛设三个赛道：StudyHack 学习科研、LifeHack 生活娱乐、Hack4Good 技术向善。\n- 选手可任选其一，三个赛道共用同一套赛程与报名表单。\n- 参赛作品须满足以下要求：\n  - 必须为使用 Qoder 完成的作品。\n  - 必须为原创。\n  - 内容需完整呈现过程与结果。\n  - 符合活动主题、社区内容规范与相关法律法规。\n  - 作品应在活动规定时间内创作并发布。\n\n## 2. 时间安排\n- 报名与组队：10 月 29 日 — 11 月 30 日 18:00 截止\n- 发布作品：10 月 29 日 — 11 月 30 日 18:00 截止\n- 初筛：12 月 1 日 – 12 月 7 日\n- 决赛及奖项公布：12 月 1 日 – 12 月 15 日\n\n## 3. 奖金\n- 丰厚奖金池：一等奖 ¥5,000，二等奖 ¥3,000，三等奖 ¥2,000，优秀奖 ¥500。\n- 参与奖：Qoder 纪念帆布袋 + 群内抽奖。\n- 社交传播奖：Qoder 零钱包。\n\n## 4. 要求\n- 参赛作品须使用 Qoder 开发。\n- 参赛作品须为原创。\n- 参赛作品须在规定时间内完成并发布。\n- 参赛作品须符合活动主题和规定要求。\n\n## 5. 重要细节\n- 参赛形式：1–3 人组队。\n- 奖项设置：三个赛道分别评分、分别设奖。\n- 奖金说明：现金奖励依法需代扣代缴相应税款。\n- 社群互动：扫码加入官方微信群，获取大赛通知、答疑与组队信息。",
-   "id": "tianchi532536",
-   "name": "2026 Qoder 高校创造力大赛",
-   "organizer": "TIANCHI",
-   "official_url": "https://tianchi.aliyun.com/competition/entrance/532536",
-   "type": "AI大模型赛",
-   "tags": [
-    "机器学习/AI",
-    "教育",
-    "社会公益"
-   ],
-   "city": "线上",
-   "prize": "¥88,500",
-   "start": "2026-10-29",
-   "deadline": null,
-   "end": "2026-12-15",
-   "signup": "closed",
-   "description": "2026 Qoder 高校创造力大赛面向全国在校大学生（含港澳台本科生与硕博研究生），不限专业。参赛者用 Qoder 完成一个完整项目，部署到 Qoder Sites 并开放公开访问，于 11 月 30 日 18:00 前在天池赛题页论坛发布作品帖。\n\n大赛设 StudyHack 学习科研、LifeHack 生活娱乐、Hack4Good 技术向善三个赛道，分别评分、分别设奖，选手任选其一：StudyHack 征集科研与学习场景的各类应用；LifeHack 征集生活、社团和娱乐场景的应用；Hack4Good 征集体现社会责任、面向特定群体的应用。\n\n1—3 人组队，提交份数不限，每个团队限获一项",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/tianchi532536"
     }
    ]
   },
@@ -9011,28 +8616,6 @@
    ]
   },
   {
-   "detail": "# 2026年智能移动创新挑战赛\n\n## 1. 比赛简介\n🚀 **背景**：随着全球对可持续交通解决方案的需求日益增长，陆军理工学院浦那举办2026年智能移动创新挑战赛，旨在鼓励学生通过创新思维解决移动性相关的问题。\n\n🎯 **目的**：挑战旨在鼓励学生通过跨学科合作，开发创新和实用的移动解决方案，以应对电动移动性、电动汽车充电基础设施、电池监控、交通管理和智能交通等领域的挑战。\n\n**主要内容**：\n- 组建3-5人的团队。\n- 结合软件、电子、机械、数据和设计方面的技能。\n- 提出一个可工作的演示，解决移动性问题。\n\n## 2. 时间安排\n📅 **提交截止日期**：2026年12月1日，上午7:55\n📅 **原型展示**：2026年12月15日，上午7:55（线下，校园内）\n\n## 3. 奖金\n💳 **奖金**：\n- 获胜者：₹10,000 现金 + 证书\n- 亚军：₹7,000 现金 + 证书\n- 季军：₹5,000 现金 + 证书\n- 参与证书\n\n## 4. 要求\n🤝 **资格要求**：\n- 本科生\n- 研究生\n- 工程学生\n\n## 5. 重要细节\n- **地点**：陆军理工学院 (AIT)，浦那\n- **组织者**：EV俱乐部，信息技术学生协会 (ITSS) 和 IEEE AIT 学生分会\n- **团队规模**：3-5名成员\n- **挑战领域**：电动移动性、电动汽车充电基础设施、电池监控、交通管理和智能交通",
-   "id": "unstop1836830",
-   "name": "2026智能移动创新挑战赛",
-   "organizer": null,
-   "official_url": "https://unstop.com/hackathons/smart-mobility-innovation-challenge-2026-army-institute-of-technology-pune-1836830",
-   "type": "黑客松",
-   "tags": [],
-   "city": "AIT，浦那，马哈拉施特拉邦，印度",
-   "prize": "¥800",
-   "start": "2026-11-30",
-   "deadline": null,
-   "end": "2026-12-15",
-   "signup": "open",
-   "description": "2026年智能移动创新挑战赛是由EV俱乐部、信息技术学生协会（ITSS）和IEEE AIT学生分会于印度浦那的陆军理工学院（AIT）举办的黑客马拉松。该挑战赛邀请学生开发针对实际移动问题的创新解决方案，重点关注电动移动性、电动汽车充电基础设施、电池监控、交通管理和智能交通。来自本科和研究生工程背景的3-5人团队有资格参加。活动包括通过Unstop平台进行的提交环节和在浦那AIT的线下原型展示。该挑战赛旨在鼓励跨学科合作和在移动解决方案中的实际创新。奖品包括现金奖励和获奖者及参与者的证书。",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/unstop1836830"
-    }
-   ]
-  },
-  {
    "detail": "# Build Setu 2026：全国原型与AI黑客马拉松\n\n## 1. 比赛简介\n🚀 由Gyan Setu举办的Build Setu 2026是全国范围内的原型与AI黑客马拉松，旨在为大学生提供一个将创意转化为实际软件的平台。比赛引导团队从初步想法到最终原型，鼓励创新和技术应用。\n\n**背景**：Gyan Setu是一个由500多名开发者组成的活跃学生主导的开发社区，致力于促进技术学习和创新。\n\n**目的**：激发学生的创新思维，提升技术技能，并将AI和原型设计应用于实际项目中。\n\n**主要内容**：\n- **赛道**：人工智能与应用机器学习\n- **团队规模**：1-4人\n- **比赛阶段**：\n  - **第一轮**：提交想法与PPT，概述问题陈述、解决方案、技术架构和实施计划。\n  - **第二轮**：构建并提交可工作的原型，包括源代码、演示链接和演示视频。\n\n## 2. 时间安排\n📅\n- **注册截止日期**：2026年12月24日，上午10:30\n- **第一轮截止日期**：2026年12月29日，晚上9:00\n- **第二轮截止日期**：2027年1月7日，晚上9:00\n\n## 3. 奖金\n💳\n- **冠军**：优秀证书 + Gyan Setu LinkedIn & 社区上的冠军亮点 + 独家合作伙伴优惠\n- **亚军**：荣誉证书 + 亚军亮点在Gyan Setu LinkedIn & 社区 + 独家合作伙伴优惠\n- **季军**：荣誉证书 + 顶尖决赛选手亮点在Gyan Setu LinkedIn & 社区 + 独家合作伙伴优惠\n- **参与证书**：所有参与者都将获得参与证书\n\n## 4. 要求\n✅\n- 团队成员需为大学生\n- 需具备基本的软件开发和AI知识\n- 需在规定时间内完成所有比赛阶段\n\n## 5. 重要细节\n- **官方社区**：加入Gyan Setu WhatsApp社区和关注其LinkedIn页面以获取最新更新和资源。\n- **提交格式**：PDF/PPTX，最大30MB\n- **提交内容**：问题陈述、解决方案、技术架构和实施计划（第一轮）\n- **原型要求**：可工作的原型，包括源代码、演示链接和演示视频（第二轮）",
    "id": "unstop1837448",
    "name": "建设赛图2026：国家原型与AI黑客松",
@@ -9085,7 +8668,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "unstop1840666",
    "name": "2026 DCC黑客马拉松 - 网络攻击 | 根探针",
    "organizer": null,
@@ -9408,7 +8991,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "urls1bb7b401178996e63ecbbca30ed57b04",
    "name": "盐城黑客松",
    "organizer": "OPENCSG（开放传神）×盐东方产业投资集团有限公司",
@@ -9510,7 +9093,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "urls3dcd9913f2e26396cf818004f0896736",
    "name": "【璀璨中国】全国首届 AI 音乐原创词曲作品大赛",
    "organizer": "出彩中国词曲选拔组委会",
@@ -9531,107 +9114,6 @@
     {
      "name": "AI赛事通",
      "url": "https://www.competehub.dev/zh/competitions/urls3dcd9913f2e26396cf818004f0896736"
-    }
-   ]
-  },
-  {
-   "detail": "$19",
-   "id": "urls3df7d355e7e2a5cf8c90ecded24809ff",
-   "name": "暗壳AI×M+设计大赛｜「AIGC创新设计奖」专项赛道开启！火热征稿中",
-   "organizer": "暗壳AI",
-   "official_url": "https://mp.weixin.qq.com/s/Doi2IylEcI23strikfXraw",
-   "type": "AI大模型赛",
-   "tags": [
-    "机器学习/AI",
-    "艺术/设计"
-   ],
-   "city": "广东",
-   "prize": null,
-   "start": "2026-08-01",
-   "deadline": null,
-   "end": "2026-12-15",
-   "signup": "open",
-   "description": "科技向善 设计普惠\nTech for Good, Design for All",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/urls3df7d355e7e2a5cf8c90ecded24809ff"
-    }
-   ]
-  },
-  {
-   "detail": "$19",
-   "id": "urls4130a2986dae07f5a506a3c0deb9e9af",
-   "name": "第十五屆中國創新創業大賽前海港澳台大賽",
-   "organizer": "工业和信息化部火炬高技術產業開發中心、广东省科学技术厅、广东省人民政府港澳事务办公室、广东省人民政府台湾事务办公室、工业和信息化部火炬中心中部中心、前海深港青年梦工场、深圳市前海深港现代服务业合作区管理局、各地市科学技术局、各地市港澳办（局）、市台办（局）、台港澳事务局、广东国科慧龙科技服务有限公司",
-   "official_url": "http://www.ciec2026.com",
-   "type": "工程开发赛",
-   "tags": [
-    "计算机视觉",
-    "机器学习/AI"
-   ],
-   "city": "前海",
-   "prize": null,
-   "start": "2026-08-01",
-   "deadline": null,
-   "end": "2026-12-15",
-   "signup": "open",
-   "description": "面向港澳台及海內外科技企業，以賽事連接資本、產業、媒體與合作夥伴，讓技術走向真實場景。",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/urls4130a2986dae07f5a506a3c0deb9e9af"
-    }
-   ]
-  },
-  {
-   "detail": "# 江门市“侨见美好·乐业五邑”创业创新大赛\n\n## 1. 比赛简介\n江门市“侨见美好·乐业五邑”创业创新大赛旨在深入推进实施“百千万工程”，引聚各类人才返乡入乡创业创新，推动侨乡镇村资源活化和乡村运营发展。大赛共设六个单项赛事，涵盖设计、镇村运营、文化创意、咖啡技艺、青年创业和短视频创作等领域。\n\n## 2. 赛事内容\n### 01 江门市“侨都新韵·共绘美好” “人民设计师”作品大赛\n- **类别**：专业组、大众组\n- **内容**：城市街角、老旧小区、历史文化街区等美化方案\n- **奖励**：专业组设金奖、银奖、铜奖，大众组设“金点子”奖\n\n### 02 江门市“侨筑和韵·美美与共”镇村片区组团运营创新大赛\n- **类别**：实战操盘组、创意策划组\n- **内容**：镇村片区运营方案\n- **奖励**：两组均设金奖、银奖、铜奖\n\n### 03 江门市“侨纹新叙”文化创意征集大赛\n- **类别**：文化发现组、创意设计组\n- **内容**：侨乡文化纹样作品\n- **奖励**：文化发现组设优秀作品奖，创意设计组设一、二、三等奖\n\n### 04 江门市“万国芬芳·咖聚流光”咖啡师职业技能大赛\n- **类别**：职工组、学生组\n- **内容**：咖啡技艺比拼\n- **奖励**：两组均设一、二、三等奖及优胜奖\n\n### 05 江门市“青村邑创”兴乡青年创业大赛\n- **类别**：乡村运营、智慧农业、侨房活化、高校创意\n- **内容**：乡村创业项目\n- **奖励**：各赛道设一、二、三等奖及优秀奖\n\n### 06 江门市“看见百千万·寻美新侨都”全民短视频创作大赛\n- **类别**：全民短视频创作大赛、“Go Guang Dong·寻美江门”摄影视频创作大赛\n- **内容**：短视频、摄影作品\n- **奖励**：各设一、二、三等奖及优秀奖\n\n## 3. 政策支持\n除奖金资助外，符合条件的参赛项目和获奖项目还可享受以下扶持措施：\n- 孵化场地保障\n- 创业融资支持\n- 创业担保贷款\n- 创业能力培训\n- 政策补贴直享\n- 优秀人才推荐\n- 对接交流平台\n- 人力资源服务\n- 后续跟踪服务",
-   "id": "urls5327c929e4a1f91717513c01a994db98",
-   "name": "江门市“侨见美好·乐业五邑”创业创新大赛",
-   "organizer": "江门市",
-   "official_url": "https://mp.weixin.qq.com/s/h-RxnEjXPPjt4dmSg8HtIA",
-   "type": "工程开发赛",
-   "tags": [
-    "艺术/设计",
-    "社会公益"
-   ],
-   "city": "江门",
-   "prize": null,
-   "start": "2026-08-01",
-   "deadline": null,
-   "end": "2026-12-15",
-   "signup": "open",
-   "description": "为深入推进实施“百千万工程”，引聚“人民设计师”、乡村运营人才、艺术从业者、技能人才、青年人才等返乡入乡创业创新，推动侨乡镇村资源活化和乡村运营发展，聚力打造侨韵浓郁、业态兴旺、人才集聚、运营高效的城乡区域协调发展样板，推动“百千万工程”从颜值提升向价值变现跨越，走出具有江门特色的侨乡振兴之路，江门市“侨见美好·乐业五邑”创业创新大赛正式启动，六个单项赛事陆续推出，等你来参与！",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/urls5327c929e4a1f91717513c01a994db98"
-    }
-   ]
-  },
-  {
-   "detail": "# 杭州市“AI+制造”创新应用大赛\n\n## 1. 比赛简介\n🚀 杭州市“AI+制造”创新应用大赛于2026年11月14日正式启动，以“AI领航·智造杭城”为主题，聚焦制造业实际运行的AI应用项目。大赛由杭州市经济和信息化局（杭州市数字经济局）指导，杭州市实业投资集团有限公司与杭州市上城区人民政府共同主办，旨在推动企业实际需求与技术解决方案精准匹配，促进杭州制造业智能化升级。\n\n🎯 大赛面向全国AI技术服务商及制造业企业开放征集，要求参赛项目已完成实验室测试阶段，并在实际生产或业务场景中实现落地应用。赛事评审以实际运行成效和真实生产数据为核心评判依据，强化项目真实性核验。\n\n## 2. 时间安排\n📅 2026年12月中旬进入集中评审阶段，12月下旬举办总决赛。\n\n## 3. 奖金\n💳 各赛道设一等奖奖励10000元人民币，二等奖奖励5000元人民币，三等奖奖励3000元人民币，所有获奖项目均配套对应荣誉奖杯。\n\n## 4. 要求\n✅ 参赛主体需对所提交的项目拥有完整自主知识产权，鼓励“技术方+应用方”联合报名，每个参赛项目团队核心代表不超过3人。\n\n## 5. 重要细节\n🤝 大赛创新设置“3+1”赛事模式，三大场景赛与一个专题赛形成完整覆盖，全面匹配制造业不同维度的智能化升级需求：\n- 模数共振场景赛：聚焦制造业数字化转型底层底座建设与基础能力升级。\n- 生产作业场景赛：以智能硬件的技术创新与落地应用为核心，解决生产一线的实际痛点。\n- 工业智能体场景赛：覆盖企业研发、管理、营销、运营全业务链条。\n- 具身智能应用专题赛：面向工业特殊场景，聚焦智能制造无人化升级、具身智能自主感知与决策、黑灯工厂建设等前沿领域。\n\n🌍 赛事全流程依托全国首个城市级工业智能体平台完成统一管理，覆盖报名资料提交、项目真实性核验、专家评审、结果公示、成果上架与行业案例共享等全环节。\n\n🛠️ 所有获奖及优秀参赛成果将优先上架平台，纳入全市工业智能能力超市，面向杭州全域制造业企业开放应用对接与商业转化渠道。",
-   "id": "urls5eebdc9771e364efe5ec0ab03bde5f8d",
-   "name": "杭州市“AI+制造”创新应用大赛",
-   "organizer": "杭州市经济和信息化局（杭州市数字经济局）、杭州市实业投资集团有限公司与杭州市上城区人民政府",
-   "official_url": "https://mp.weixin.qq.com/s/UubFnVuFugssUrTMGfBDOw",
-   "type": "AI大模型赛",
-   "tags": [
-    "机器学习/AI",
-    "计算机视觉",
-    "企业"
-   ],
-   "city": "杭州",
-   "prize": null,
-   "start": "2026-12-01",
-   "deadline": null,
-   "end": "2026-12-15",
-   "signup": "open",
-   "description": "本届大赛以“AI领航·智造杭城”为主题，核心聚焦已在制造业实际运行的AI应用项目，面向全国AI技术服务商及制造业企业开放征集。",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/urls5eebdc9771e364efe5ec0ab03bde5f8d"
     }
    ]
   },
@@ -9762,7 +9244,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "urlscb7e1ddf89ff51f8d301090c1aa0a626",
    "name": "AI4S黑客松",
    "organizer": "新物种SINOVUM联合主办",
@@ -9786,7 +9268,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "urlse0d4b087ddff11e7a8c76e66adf6c78b",
    "name": "最高5000元！邹城这场大赛即将开始报名！",
    "organizer": "中共邹城市委宣传部、邹城市文化和旅游局、邹城市融媒体中心",
