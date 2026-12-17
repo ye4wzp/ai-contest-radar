@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-17",
  "competitions": [
   {
    "id": "mlh-2027-uottahack-ca",
@@ -48,25 +48,25 @@
    ]
   },
   {
-   "id": "mlh-code-4-change-com",
-   "name": "Code for Change",
+   "id": "mlh-cruzhacks-com",
+   "name": "Cruzhacks",
    "organizer": "MLH 认证",
-   "official_url": "https://code-4-change.com/",
+   "official_url": "https://cruzhacks.com",
    "type": "黑客松",
    "tags": [
     "MLH",
     "国际"
    ],
-   "city": "Gainesville, US",
+   "city": "Santa Cruz, US",
    "prize": null,
-   "start": "2027-01-30",
+   "start": "2027-01-15",
    "deadline": null,
-   "end": "2027-01-31",
+   "end": "2027-01-17",
    "description": "MLH（Major League Hacking）官方认证黑客松，报名时间以官网为准。",
    "sources": [
     {
      "name": "MLH",
-     "url": "https://code-4-change.com/"
+     "url": "https://cruzhacks.com"
     }
    ]
   },
@@ -232,29 +232,6 @@
    ]
   },
   {
-   "id": "mlh-leedshack-com",
-   "name": "LeedsHack 2027",
-   "organizer": "MLH 认证",
-   "official_url": "https://leedshack.com/",
-   "type": "黑客松",
-   "tags": [
-    "MLH",
-    "国际"
-   ],
-   "city": "Leeds, GB",
-   "prize": null,
-   "start": "2027-01-30",
-   "deadline": null,
-   "end": "2027-01-31",
-   "description": "MLH（Major League Hacking）官方认证黑客松，报名时间以官网为准。",
-   "sources": [
-    {
-     "name": "MLH",
-     "url": "https://leedshack.com/"
-    }
-   ]
-  },
-  {
    "id": "mlh-makeathon9-mlsctiet-com",
    "name": "Makeathon 9.0",
    "organizer": "MLH 认证",
@@ -343,6 +320,29 @@
     {
      "name": "MLH",
      "url": "https://qhacks.io"
+    }
+   ]
+  },
+  {
+   "id": "mlh-rosehackucr-com",
+   "name": "RoseHack",
+   "organizer": "MLH 认证",
+   "official_url": "https://rosehackucr.com/",
+   "type": "黑客松",
+   "tags": [
+    "MLH",
+    "国际"
+   ],
+   "city": "Riverside, US",
+   "prize": null,
+   "start": "2027-01-30",
+   "deadline": null,
+   "end": "2027-01-31",
+   "description": "MLH（Major League Hacking）官方认证黑客松，报名时间以官网为准。",
+   "sources": [
+    {
+     "name": "MLH",
+     "url": "https://rosehackucr.com/"
     }
    ]
   },

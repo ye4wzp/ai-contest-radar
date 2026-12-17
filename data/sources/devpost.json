@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "competitions": [
   {
    "id": "devpost-29135",
@@ -276,7 +276,7 @@
     "国际"
    ],
    "city": "线上",
-   "prize": "$15,560",
+   "prize": "$16,393",
    "start": "2027-01-08",
    "deadline": "2027-01-10",
    "end": "2027-01-10",
@@ -564,7 +564,7 @@
     "国际"
    ],
    "city": "线上",
-   "prize": "$51,000",
+   "prize": "$65,000",
    "start": "2026-11-18",
    "deadline": "2027-02-01",
    "end": "2027-02-01",
@@ -1529,7 +1529,7 @@
    "deadline": "2026-12-22",
    "end": "2026-12-22",
    "signup": "upcoming",
-   "description": "Devpost 黑客松，主题：Machine Learning/AI、Open Ended、Voice skills",
+   "description": "Devpost 黑客松，主题：Machine Learning/AI、Open Ended、Beginner Friendly",
    "sources": [
     {
      "name": "Devpost",
@@ -1554,6 +1554,30 @@
    "end": "2026-12-27",
    "signup": "upcoming",
    "description": "Devpost 黑客松，主题：Beginner Friendly、Machine Learning/AI、Open Ended",
+   "sources": [
+    {
+     "name": "Devpost",
+     "url": "https://devpost.com/hackathons"
+    }
+   ]
+  },
+  {
+   "id": "devpost-32407",
+   "name": "AI-Agentathon",
+   "organizer": "Artificial Intelligence Society",
+   "official_url": "https://ai-agentathon-32407.devpost.com/",
+   "type": "黑客松",
+   "tags": [
+    "Devpost",
+    "国际"
+   ],
+   "city": "线上",
+   "prize": "$375",
+   "start": "2026-12-16",
+   "deadline": "2027-01-18",
+   "end": "2027-01-18",
+   "signup": "open",
+   "description": "Devpost 黑客松，主题：Machine Learning/AI",
    "sources": [
     {
      "name": "Devpost",
