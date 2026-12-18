@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-18",
  "competitions": [
   {
    "id": "mlc-hub-crunchdao-com-competitions-datacrunch-2",
@@ -131,6 +131,29 @@
    "start": "2026-10-06",
    "deadline": "2027-01-06",
    "end": "2027-01-06",
+   "description": "Kaggle 平台赛事",
+   "sources": [
+    {
+     "name": "ML Contests",
+     "url": "https://mlcontests.com/"
+    }
+   ]
+  },
+  {
+   "id": "mlc-www-kaggle-com-competitions-petfinder-ai-fur-good",
+   "name": "Build a Fundraising System for Pet Shelters",
+   "organizer": "PetFinder.my",
+   "official_url": "https://www.kaggle.com/competitions/petfinder-ai-fur-good",
+   "type": "数据算法赛",
+   "tags": [
+    "Kaggle",
+    "国际"
+   ],
+   "city": "线上",
+   "prize": "$50,000",
+   "start": "2026-12-15",
+   "deadline": null,
+   "end": "2027-02-28",
    "description": "Kaggle 平台赛事",
    "sources": [
     {
