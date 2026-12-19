@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "competitions": [
   {
    "id": "devpost-29135",
@@ -276,36 +276,12 @@
     "国际"
    ],
    "city": "线上",
-   "prize": "$16,393",
+   "prize": "$18,221",
    "start": "2027-01-08",
    "deadline": "2027-01-10",
    "end": "2027-01-10",
    "signup": "upcoming",
    "description": "Devpost 黑客松，主题：Gaming、Machine Learning/AI、Social Good",
-   "sources": [
-    {
-     "name": "Devpost",
-     "url": "https://devpost.com/hackathons"
-    }
-   ]
-  },
-  {
-   "id": "devpost-31480",
-   "name": "AI Agents for Founders Challenge — HETIC 2026",
-   "organizer": "HETIC",
-   "official_url": "https://ai-agents-founders-hetic-26.devpost.com/",
-   "type": "黑客松",
-   "tags": [
-    "Devpost",
-    "国际"
-   ],
-   "city": "线上",
-   "prize": "€1,000",
-   "start": "2026-11-04",
-   "deadline": "2026-12-18",
-   "end": "2026-12-18",
-   "signup": "open",
-   "description": "Devpost 黑客松，主题：Low/No Code、Machine Learning/AI、Productivity",
    "sources": [
     {
      "name": "Devpost",
@@ -880,32 +856,8 @@
    "start": "2026-12-18",
    "deadline": "2026-12-20",
    "end": "2026-12-20",
-   "signup": "upcoming",
-   "description": "Devpost 黑客松，主题：Beginner Friendly、Machine Learning/AI、Productivity",
-   "sources": [
-    {
-     "name": "Devpost",
-     "url": "https://devpost.com/hackathons"
-    }
-   ]
-  },
-  {
-   "id": "devpost-32133",
-   "name": "Creators AI Winter Challenge",
-   "organizer": "Creators AI ",
-   "official_url": "https://creators-ai-winter-challenge.devpost.com/",
-   "type": "黑客松",
-   "tags": [
-    "Devpost",
-    "国际"
-   ],
-   "city": "线上",
-   "prize": null,
-   "start": "2026-11-19",
-   "deadline": "2026-12-18",
-   "end": "2026-12-18",
    "signup": "open",
-   "description": "Devpost 黑客松，主题：Enterprise、Fintech、Productivity",
+   "description": "Devpost 黑客松，主题：Beginner Friendly、Machine Learning/AI、Productivity",
    "sources": [
     {
      "name": "Devpost",
@@ -1002,6 +954,30 @@
    "end": "2027-04-30",
    "signup": "upcoming",
    "description": "Devpost 黑客松，主题：Cybersecurity、Machine Learning/AI、Web",
+   "sources": [
+    {
+     "name": "Devpost",
+     "url": "https://devpost.com/hackathons"
+    }
+   ]
+  },
+  {
+   "id": "devpost-32197",
+   "name": "Nebius AI Builder Hackathon",
+   "organizer": "nebius",
+   "official_url": "https://nebiusaibuilderhackathon.devpost.com/",
+   "type": "黑客松",
+   "tags": [
+    "Devpost",
+    "国际"
+   ],
+   "city": "线上",
+   "prize": "$50,000",
+   "start": "2026-12-18",
+   "deadline": "2027-03-11",
+   "end": "2027-03-11",
+   "signup": "open",
+   "description": "Devpost 黑客松，主题：Machine Learning/AI、Beginner Friendly、Robotic Process Automation",
    "sources": [
     {
      "name": "Devpost",
@@ -1524,7 +1500,7 @@
     "国际"
    ],
    "city": "线上",
-   "prize": null,
+   "prize": "$500",
    "start": "2026-12-22",
    "deadline": "2026-12-22",
    "end": "2026-12-22",
@@ -1548,7 +1524,7 @@
     "国际"
    ],
    "city": "线上",
-   "prize": "$20,540",
+   "prize": "$25,563",
    "start": "2026-12-21",
    "deadline": "2026-12-27",
    "end": "2026-12-27",

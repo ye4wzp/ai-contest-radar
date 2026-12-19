@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-19",
  "competitions": [
   {
    "id": "mlh-2027-uottahack-ca",
@@ -163,29 +163,6 @@
    ]
   },
   {
-   "id": "mlh-hackbu-org",
-   "name": "HackBU",
-   "organizer": "MLH 认证",
-   "official_url": "https://hackbu.org/",
-   "type": "黑客松",
-   "tags": [
-    "MLH",
-    "国际"
-   ],
-   "city": "Vestal, US",
-   "prize": null,
-   "start": "2027-01-30",
-   "deadline": null,
-   "end": "2027-01-31",
-   "description": "MLH（Major League Hacking）官方认证黑客松，报名时间以官网为准。",
-   "sources": [
-    {
-     "name": "MLH",
-     "url": "https://hackbu.org/"
-    }
-   ]
-  },
-  {
    "id": "mlh-hackcanada-org",
    "name": "Hack Canada 2027",
    "organizer": "MLH 认证",
@@ -297,6 +274,29 @@
     {
      "name": "MLH",
      "url": "https://nwhacks.io/"
+    }
+   ]
+  },
+  {
+   "id": "mlh-polyhacks-io",
+   "name": "PolyHacks 2027",
+   "organizer": "MLH 认证",
+   "official_url": "https://polyhacks.io",
+   "type": "黑客松",
+   "tags": [
+    "MLH",
+    "国际"
+   ],
+   "city": "Montreal, CA",
+   "prize": null,
+   "start": "2027-01-30",
+   "deadline": null,
+   "end": "2027-01-31",
+   "description": "MLH（Major League Hacking）官方认证黑客松，报名时间以官网为准。",
+   "sources": [
+    {
+     "name": "MLH",
+     "url": "https://polyhacks.io"
     }
    ]
   },

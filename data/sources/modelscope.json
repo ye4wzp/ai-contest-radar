@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-19",
  "competitions": [
   {
    "id": "modelscope-342",
@@ -147,7 +147,51 @@
    "start": "2026-12-11",
    "deadline": "2027-01-10",
    "end": null,
-   "description": "魔搭 AI 公开赛 2027 联合 DCAI@PKU、Google LiteRT、HKUDS、LlamaFactory、OpenBMB、SGLang、Simplex AI、vLLM、他山科学智能社区等一线开源社区与实验室，把他们正在推进的真实课题直接带到赛场。三个月时间，你将与核心 Maintainer 和课题负责人并肩，在真实负载与严格复现标准下，交出一份能真正跑在开源世界里的独立作品。\n参赛要求：1–3 人组队。如需组队，请先报名后-点击【查看活动详情】-点击【我的队伍/成绩】进行组队。\n不止于使用。来魔搭 AI 公开赛，去贡献，去引领。",
+   "description": "魔搭 AI 公开赛 2027 联合 DCAI@PKU、Google LiteRT、HKUDS、LlamaFactory、OpenBMB、SGLang、Simplex AI、vLLM、他山科学智能社区等一线开源社区与实验室，把他们正在推进的真实课题直接带到赛场。三个月时间，你将与核心 Maintainer 和课题负责人并肩，在真实负载与严格复现标准下，交出一份能真正跑在开源世界里的独立作品。\n参赛要求：1–3 人组队。如需组队，请点击【组队】。\n不止于使用。来魔搭 AI 公开赛，去贡献，去引领。",
+   "sources": [
+    {
+     "name": "魔搭社区",
+     "url": "https://modelscope.cn/active"
+    }
+   ]
+  },
+  {
+   "id": "modelscope-463",
+   "name": "QwenPaw 开发大赛｜快速报名不组队，一人最多投 6 件",
+   "organizer": "魔搭社区、QwenPaw、AgentScope Platform",
+   "official_url": "https://modelscope.cn/events/463",
+   "type": "创意应用赛",
+   "tags": [
+    "魔搭"
+   ],
+   "city": null,
+   "prize": "¥20,000 Token奖池",
+   "start": "2026-12-12",
+   "deadline": "2027-01-12",
+   "end": null,
+   "description": "今天，由 ModelScope × QwenPaw × AgentScope Platform 联合发起的 QwenPaw 开发大赛，正式启动。",
+   "sources": [
+    {
+     "name": "魔搭社区",
+     "url": "https://modelscope.cn/active"
+    }
+   ]
+  },
+  {
+   "id": "modelscope-464",
+   "name": "1218测试",
+   "organizer": "魔搭社区",
+   "official_url": "https://modelscope.cn/events/464",
+   "type": "创意应用赛",
+   "tags": [
+    "魔搭"
+   ],
+   "city": null,
+   "prize": null,
+   "start": "2026-12-10",
+   "deadline": "2026-12-31",
+   "end": null,
+   "description": "1218测试",
    "sources": [
     {
      "name": "魔搭社区",

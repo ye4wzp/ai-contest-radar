@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "competitions": [
   {
    "id": "mlc-hub-crunchdao-com-competitions-datacrunch-2",
@@ -131,6 +131,29 @@
    "start": "2026-10-06",
    "deadline": "2027-01-06",
    "end": "2027-01-06",
+   "description": "Kaggle 平台赛事",
+   "sources": [
+    {
+     "name": "ML Contests",
+     "url": "https://mlcontests.com/"
+    }
+   ]
+  },
+  {
+   "id": "mlc-www-kaggle-com-competitions-novartis-breastcancer",
+   "name": "Predict Cancer Risk from Clinical and Biomarker Factors",
+   "organizer": "Novartis ",
+   "official_url": "https://www.kaggle.com/competitions/novartis-breastcancer",
+   "type": "数据算法赛",
+   "tags": [
+    "Kaggle",
+    "国际"
+   ],
+   "city": "线上",
+   "prize": "$50,000",
+   "start": "2026-12-17",
+   "deadline": "2027-03-11",
+   "end": "2027-03-18",
    "description": "Kaggle 平台赛事",
    "sources": [
     {
