@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "competitions": [
   {
    "id": "modelscope-342",
@@ -112,28 +112,6 @@
    ]
   },
   {
-   "id": "modelscope-454",
-   "name": "魔搭社区 AI 开源上机能力测试",
-   "organizer": "魔搭社区、云谷中心",
-   "official_url": "https://modelscope.cn/events/454",
-   "type": "AI大模型赛",
-   "tags": [
-    "魔搭"
-   ],
-   "city": null,
-   "prize": "魔搭冲锋衣+华硕周边+Notebook GPU时长",
-   "start": "2026-12-07",
-   "deadline": "2026-12-19",
-   "end": null,
-   "description": "✏️12.19 杭州站测试开启！在线测试提供华硕高性能 PC 和 Notebook GPU 实例，动手部署 Qwen 模型完成文本分类任务。\n🎁 赢取魔搭魔搭冲锋衣、ROG 周边、记忆颈枕、万能支架等精美周边和 Notebook GPU 时长！",
-   "sources": [
-    {
-     "name": "魔搭社区",
-     "url": "https://modelscope.cn/active"
-    }
-   ]
-  },
-  {
    "id": "modelscope-455",
    "name": "魔搭 AI 公开赛2027",
    "organizer": "魔搭社区",
@@ -170,28 +148,6 @@
    "deadline": "2027-01-12",
    "end": null,
    "description": "今天，由 ModelScope × QwenPaw × AgentScope Platform 联合发起的 QwenPaw 开发大赛，正式启动。",
-   "sources": [
-    {
-     "name": "魔搭社区",
-     "url": "https://modelscope.cn/active"
-    }
-   ]
-  },
-  {
-   "id": "modelscope-464",
-   "name": "1218测试",
-   "organizer": "魔搭社区",
-   "official_url": "https://modelscope.cn/events/464",
-   "type": "创意应用赛",
-   "tags": [
-    "魔搭"
-   ],
-   "city": null,
-   "prize": null,
-   "start": "2026-12-10",
-   "deadline": "2026-12-31",
-   "end": null,
-   "description": "1218测试",
    "sources": [
     {
      "name": "魔搭社区",

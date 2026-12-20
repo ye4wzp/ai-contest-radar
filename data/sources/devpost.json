@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "competitions": [
   {
    "id": "devpost-29135",
@@ -482,6 +482,30 @@
    ]
   },
   {
+   "id": "devpost-31789",
+   "name": "STEM2Connect AI Hackathon",
+   "organizer": "STEM2Connect",
+   "official_url": "https://stem2connect-online-hackathon.devpost.com/",
+   "type": "黑客松",
+   "tags": [
+    "Devpost",
+    "国际"
+   ],
+   "city": "线上",
+   "prize": null,
+   "start": "2026-10-17",
+   "deadline": "2026-12-20",
+   "end": "2026-12-20",
+   "signup": "open",
+   "description": "Devpost 黑客松，主题：Beginner Friendly、Education、Web",
+   "sources": [
+    {
+     "name": "Devpost",
+     "url": "https://devpost.com/hackathons"
+    }
+   ]
+  },
+  {
    "id": "devpost-31827",
    "name": "AI for Human Impact",
    "organizer": "AI for Human Impact",
@@ -866,6 +890,30 @@
    ]
   },
   {
+   "id": "devpost-32133",
+   "name": "Creators AI Winter Challenge",
+   "organizer": "Creators AI ",
+   "official_url": "https://creators-ai-winter-challenge.devpost.com/",
+   "type": "黑客松",
+   "tags": [
+    "Devpost",
+    "国际"
+   ],
+   "city": "线上",
+   "prize": null,
+   "start": "2026-11-19",
+   "deadline": "2026-12-20",
+   "end": "2026-12-20",
+   "signup": "open",
+   "description": "Devpost 黑客松，主题：Enterprise、Fintech、Productivity",
+   "sources": [
+    {
+     "name": "Devpost",
+     "url": "https://devpost.com/hackathons"
+    }
+   ]
+  },
+  {
    "id": "devpost-32149",
    "name": "Knightlytics",
    "organizer": "UCF",
@@ -1236,7 +1284,7 @@
     "国际"
    ],
    "city": "线上",
-   "prize": null,
+   "prize": "$86,680",
    "start": "2026-12-25",
    "deadline": "2027-01-14",
    "end": "2027-01-14",
@@ -1308,7 +1356,7 @@
     "国际"
    ],
    "city": "线上",
-   "prize": "$29,961",
+   "prize": "$30,901",
    "start": "2026-12-20",
    "deadline": "2026-12-27",
    "end": "2026-12-27",
@@ -1453,9 +1501,9 @@
    ],
    "city": "DigiPen Redmond + Online (hybrid)",
    "prize": null,
-   "start": "2027-01-09",
-   "deadline": "2027-01-10",
-   "end": "2027-01-10",
+   "start": "2027-01-30",
+   "deadline": "2027-01-31",
+   "end": "2027-01-31",
    "signup": "upcoming",
    "description": "Devpost 黑客松，主题：Machine Learning/AI、Mobile、Web",
    "sources": [

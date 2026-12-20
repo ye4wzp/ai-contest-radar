@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-20",
  "competitions": [
   {
    "id": "aibetas-103",
@@ -481,6 +481,29 @@
     {
      "name": "AIBetas",
      "url": "https://www.aibetas.com/aigc_events/aigcasia-world-university-aigc-2027"
+    }
+   ]
+  },
+  {
+   "id": "aibetas-715",
+   "name": "可灵AI Kling 4.5 Preview 动作大片创作赛",
+   "organizer": "可灵AI",
+   "official_url": "https://klingai.com/app/activity-zone/brand-activity?id=961114415074906138",
+   "type": "AI创作赛",
+   "tags": [
+    "AI视频",
+    "AIGC"
+   ],
+   "city": null,
+   "prize": "金奖1万美元及20万灵感值，银奖每位5000美元及10万灵感值，铜奖每位2万灵感值",
+   "start": null,
+   "deadline": "2026-12-28",
+   "end": null,
+   "description": "可灵AI面向全球AI视频创作者征集以动作场面为核心的原创短片，个人或团队均可参赛。作品须主要使用 Kling 4.5 Preview 生成，时长至少45秒。金奖奖励1万美元及20万灵感值，征集截至2026年12月28日。",
+   "sources": [
+    {
+     "name": "AIBetas",
+     "url": "https://www.aibetas.com/aigc_events/kling-45-action-2026"
     }
    ]
   }
