@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "competitions": [
   {
    "id": "aibetas-103",
@@ -90,29 +90,6 @@
     {
      "name": "AIBetas",
      "url": "https://www.aibetas.com/aigc_events/weifang-aigc-video-competition-2026"
-    }
-   ]
-  },
-  {
-   "id": "aibetas-669",
-   "name": "腾讯设计Ardot「救救我的AI味儿」改造大赛",
-   "organizer": "腾讯云计算（北京）有限责任公司",
-   "official_url": "https://activity.ardot.tencent.com/ai-flavor/",
-   "type": "AI创作赛",
-   "tags": [
-    "综合创作",
-    "AIGC"
-   ],
-   "city": null,
-   "prize": "总计42,000元奖金+100,000 AI积分，最高单项奖金10,000元",
-   "start": null,
-   "deadline": "2026-12-20",
-   "end": null,
-   "description": "活动简介与参赛对象 活动围绕“AI×审美×设计”开展创意改造，欢迎设计师、产品经理、开发者、学生、AI和设计爱 […]",
-   "sources": [
-    {
-     "name": "AIBetas",
-     "url": "https://www.aibetas.com/aigc_events/ardot-ai-flavor-redesign-2026"
     }
    ]
   },
