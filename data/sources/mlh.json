@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-22",
  "competitions": [
   {
    "id": "mlh-2027-uottahack-ca",
@@ -44,6 +44,29 @@
     {
      "name": "MLH",
      "url": "https://boilermake.org/"
+    }
+   ]
+  },
+  {
+   "id": "mlh-brebeufhackathon-com",
+   "name": "BrébeufHx 10.0",
+   "organizer": "MLH 认证",
+   "official_url": "https://brebeufhackathon.com/",
+   "type": "黑客松",
+   "tags": [
+    "MLH",
+    "国际"
+   ],
+   "city": "Montreal, CA",
+   "prize": null,
+   "start": "2027-01-08",
+   "deadline": null,
+   "end": "2027-01-09",
+   "description": "MLH（Major League Hacking）官方认证黑客松，报名时间以官网为准。",
+   "sources": [
+    {
+     "name": "MLH",
+     "url": "https://brebeufhackathon.com/"
     }
    ]
   },
@@ -113,6 +136,29 @@
     {
      "name": "MLH",
      "url": "https://defy.daocommunity.in"
+    }
+   ]
+  },
+  {
+   "id": "mlh-dragonhacks-xyz",
+   "name": "DragonHacks",
+   "organizer": "MLH 认证",
+   "official_url": "https://dragonhacks.xyz",
+   "type": "黑客松",
+   "tags": [
+    "MLH",
+    "国际"
+   ],
+   "city": "Philadelphia, US",
+   "prize": null,
+   "start": "2027-01-16",
+   "deadline": null,
+   "end": "2027-01-17",
+   "description": "MLH（Major League Hacking）官方认证黑客松，报名时间以官网为准。",
+   "sources": [
+    {
+     "name": "MLH",
+     "url": "https://dragonhacks.xyz"
     }
    ]
   },
@@ -209,25 +255,25 @@
    ]
   },
   {
-   "id": "mlh-makeathon9-mlsctiet-com",
-   "name": "Makeathon 9.0",
+   "id": "mlh-lnmhacks-live",
+   "name": "LNMHacks 9.0",
    "organizer": "MLH 认证",
-   "official_url": "https://makeathon9.mlsctiet.com/",
+   "official_url": "https://lnmhacks.live",
    "type": "黑客松",
    "tags": [
     "MLH",
     "国际"
    ],
-   "city": "Patiala, IN",
+   "city": "Jaipur, IN",
    "prize": null,
-   "start": "2027-01-30",
+   "start": "2027-01-22",
    "deadline": null,
-   "end": "2027-01-31",
+   "end": "2027-01-24",
    "description": "MLH（Major League Hacking）官方认证黑客松，报名时间以官网为准。",
    "sources": [
     {
      "name": "MLH",
-     "url": "https://makeathon9.mlsctiet.com/"
+     "url": "https://lnmhacks.live"
     }
    ]
   },
@@ -278,29 +324,6 @@
    ]
   },
   {
-   "id": "mlh-polyhacks-io",
-   "name": "PolyHacks 2027",
-   "organizer": "MLH 认证",
-   "official_url": "https://polyhacks.io",
-   "type": "黑客松",
-   "tags": [
-    "MLH",
-    "国际"
-   ],
-   "city": "Montreal, CA",
-   "prize": null,
-   "start": "2027-01-30",
-   "deadline": null,
-   "end": "2027-01-31",
-   "description": "MLH（Major League Hacking）官方认证黑客松，报名时间以官网为准。",
-   "sources": [
-    {
-     "name": "MLH",
-     "url": "https://polyhacks.io"
-    }
-   ]
-  },
-  {
    "id": "mlh-qhacks-io",
    "name": "QHacks",
    "organizer": "MLH 认证",
@@ -320,29 +343,6 @@
     {
      "name": "MLH",
      "url": "https://qhacks.io"
-    }
-   ]
-  },
-  {
-   "id": "mlh-rosehackucr-com",
-   "name": "RoseHack",
-   "organizer": "MLH 认证",
-   "official_url": "https://rosehackucr.com/",
-   "type": "黑客松",
-   "tags": [
-    "MLH",
-    "国际"
-   ],
-   "city": "Riverside, US",
-   "prize": null,
-   "start": "2027-01-30",
-   "deadline": null,
-   "end": "2027-01-31",
-   "description": "MLH（Major League Hacking）官方认证黑客松，报名时间以官网为准。",
-   "sources": [
-    {
-     "name": "MLH",
-     "url": "https://rosehackucr.com/"
     }
    ]
   },
@@ -389,29 +389,6 @@
     {
      "name": "MLH",
      "url": "https://techacks.tech"
-    }
-   ]
-  },
-  {
-   "id": "mlh-th27-tamuhack-org",
-   "name": "TAMUhack 2027",
-   "organizer": "MLH 认证",
-   "official_url": "https://th27.tamuhack.org/",
-   "type": "黑客松",
-   "tags": [
-    "MLH",
-    "国际"
-   ],
-   "city": "College Station, US",
-   "prize": null,
-   "start": "2027-01-30",
-   "deadline": null,
-   "end": "2027-01-31",
-   "description": "MLH（Major League Hacking）官方认证黑客松，报名时间以官网为准。",
-   "sources": [
-    {
-     "name": "MLH",
-     "url": "https://th27.tamuhack.org/"
     }
    ]
   },
@@ -504,6 +481,29 @@
     {
      "name": "MLH",
      "url": "https://www.hoyahacks.com/"
+    }
+   ]
+  },
+  {
+   "id": "mlh-www-innerve-tech",
+   "name": "Innerve 11.0",
+   "organizer": "MLH 认证",
+   "official_url": "https://www.innerve.tech/",
+   "type": "黑客松",
+   "tags": [
+    "MLH",
+    "国际"
+   ],
+   "city": "Pune, IN",
+   "prize": null,
+   "start": "2027-01-29",
+   "deadline": null,
+   "end": "2027-01-30",
+   "description": "MLH（Major League Hacking）官方认证黑客松，报名时间以官网为准。",
+   "sources": [
+    {
+     "name": "MLH",
+     "url": "https://www.innerve.tech/"
     }
    ]
   },
