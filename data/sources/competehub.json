@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "competitions": [
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "angelhackdatabricks-appquest",
    "name": "数据湖应用挑战赛",
    "organizer": "DATABRICKS",
@@ -481,7 +481,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "baidu805",
    "name": "飞桨学习赛：视杯视盘分割（GAMMA挑战赛任务三）",
    "organizer": "百度AI STUDIO",
@@ -507,7 +507,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "baidu806",
    "name": "飞桨学习赛：黄斑中央凹定位（GAMMA挑战赛任务二）",
    "organizer": "百度AI STUDIO",
@@ -1213,7 +1213,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "dorahackslnmhacks9",
    "name": "LNMHacks 9.0\nLNMHacks 9.0",
    "organizer": "LNMHACKS",
@@ -1317,7 +1317,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "heroxcommunitymaternalhealth2.0",
    "name": "社区母婴健康2.0连接",
    "organizer": "EUNICE KENNEDY SHRIVER NATIONAL INSTITUTE OF CHILD HEALTH AND HUMAN DEVELOPMENT",
@@ -1470,7 +1470,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "huawei1300000328",
    "name": "openJiuwen智能体创新大赛",
    "organizer": "华为技术有限公司",
@@ -3096,7 +3096,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "lumaevt-78F1RloQsCBdnlb",
    "name": "清疏科技聚会 - TIQC黑客马拉松",
    "organizer": "TECH INCUBATOR AT QUEENS COLLEGE EVENTS、TECH INCUBATOR AT QUEENS COLLEGE",
@@ -3452,32 +3452,6 @@
     {
      "name": "AI赛事通",
      "url": "https://www.competehub.dev/zh/competitions/lumaevt-8o4hGXhwptHz4Lu"
-    }
-   ]
-  },
-  {
-   "detail": "# Open Hackerspace Day 比赛内容概括\n\n## 1. 比赛简介\n🚀 Open Hackerspace Day 是一个致力于支持比特币建造者和初创企业的黑客空间和社区加速器——PlebLab 主办的活动。该活动旨在提供一个平台，让参与者能够展示他们的创新项目，交流想法，并从社区中获得反馈和支持。\n\n**背景：**\nPlebLab 是奥斯汀、圣安东尼奥和瓜达拉哈拉的黑客空间和社区加速器，致力于推动比特币和区块链技术的发展。\n\n**目的：**\n- 促进创新和创业精神。\n- 为比特币建造者和初创企业提供展示平台。\n- 加强社区成员之间的交流和合作。\n\n**主要内容：**\n- 参与者可以展示他们的比特币相关项目，包括但不限于区块链应用、加密货币解决方案、去中心化金融（DeFi）产品等。\n- 活动将包括项目展示、专家讲座、工作坊和互动环节。\n- 参与者有机会获得社区成员的反馈和资源支持。\n\n## 4. 要求\n✅ 参与者需提交他们的比特币相关项目，并准备在活动中进行展示。\n✅ 项目需与比特币或区块链技术相关。\n✅ 参与者需遵守活动规则和社区准则。\n\n## 5. 重要细节\n- 活动将提供一个展示平台，让参与者能够向社区展示他们的项目。\n- 专家讲座和工作坊将帮助参与者提升技能和知识。\n- 社区成员的反馈和资源支持将有助于项目的发展和完善。",
-   "id": "lumaevt-9EfXi1FLgGfpbqt",
-   "name": "开放黑客空间日",
-   "organizer": "PLEBLAB、CAR",
-   "official_url": "https://luma.com/38hovuse",
-   "type": "黑客松",
-   "tags": [
-    "区块链",
-    "金融科技",
-    "机器学习/AI"
-   ],
-   "city": "800 Brazos St，奥斯汀，德克萨斯州，美国 78701",
-   "prize": null,
-   "start": "2026-12-22",
-   "deadline": null,
-   "end": "2026-12-23",
-   "signup": "upcoming",
-   "description": "在PlebLab，我们致力于支持比特币建设者和初创企业，作为奥斯汀、圣安东尼奥和瓜达拉哈拉的创客空间和社区加速器。\n\nPlebLab的使命是",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/lumaevt-9EfXi1FLgGfpbqt"
     }
    ]
   },
@@ -6600,32 +6574,6 @@
    ]
   },
   {
-   "detail": "# Subako Hackathon Vol. 2 – Power your agents with Functions\n\n## 1. 比赛简介\nSubako Hackathon Vol. 2 是一场专注于AI代理扩展功能的黑客松活动。该活动旨在利用Subako AI代理平台的功能，通过REST API调用、PDF和CSV处理以及Wasm程序，扩展代理的数据获取、处理和输出能力。活动由株式会社Kikuvi主办，面向AI代理开发者、MCP或工具集成爱好者、对Wasm和沙盒代码执行感兴趣的开发者，以及能够使用Rust、TypeScript、Go、Python编写代码的开发者。\n\n### 背景\n2026年，AI代理迅速普及，从最初的开发者工具发展到Claude和ChatGPT等平台的功能之一。Subako Function作为Subako AI代理平台的一部分，允许代理在云端执行程序，从而扩展其数据获取、处理和输出能力。\n\n### 目的\n本次黑客松的目的是鼓励开发者利用Subako Function扩展AI代理的功能，提高代理的实用性和效率。\n\n### 主要内容\n- **活动时间**：2026年12月23日（水）15:00–19:00\n- **活动地点**：AWS（麻布台ヒルズ）\n- **参与形式**：个人或团队均可参加\n- **活动流程**：\n  - 15:00 开场及签到\n  - 15:30 开幕式、Subako和Function介绍及演示\n  - 16:00 开始开发\n  - 18:00 成果展示\n  - 18:30 审查及颁奖\n  - 19:00 交流及轻食\n  - 20:00 活动结束\n\n## 2. 时间安排\n- **日期**：2026年12月23日（水）\n- **时间**：15:00 – 19:00\n- **地点**：AWS（麻布台ヒルズ）\n\n## 4. 要求\n- **必备物品**：笔记本电脑和电源适配器\n- **推荐物品**：希望连接到代理的服务API密钥\n\n## 5. 重要细节\n- **报名截止**：2026年12月20日（日）23:59（日本时间）\n- **参与人数**：约50人\n- **费用**：免费（现场提供轻食）\n- **奖项**：优秀作品将获得表彰\n- **审查标准**：代理的利用价值、Function的活用、实际运行情况",
-   "id": "lumaevt-e5Mnss0TcKw5Gga",
-   "name": "第二期Subako黑客马拉松——用函数赋能你的代理",
-   "organizer": "KIKUVIカレンダー、SHUN KASHIWA、KENTO SATO、MASA ISHIHARA",
-   "official_url": "https://luma.com/fnxfhs1d",
-   "type": "黑客松",
-   "tags": [
-    "机器学习/AI",
-    "计算机视觉",
-    "DevOps"
-   ],
-   "city": "愛宕台ヒルズタワー・プラザ，日本，106-0041 東京 港区 愛宕1-3-1 ヒルズ森JPタワー B1~4F",
-   "prize": null,
-   "start": "2026-12-23",
-   "deadline": "2026-12-20",
-   "end": "2026-12-23",
-   "signup": "upcoming",
-   "description": "",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/lumaevt-e5Mnss0TcKw5Gga"
-    }
-   ]
-  },
-  {
    "detail": "# WTC BUILDATHON - Nov 26 比赛内容概括\n\n## 1. 比赛简介\n🚀 **WTC BUILDATHON - Nov 26** 是由 AI Builders 主办的一场技术黑客马拉松活动。该活动旨在为全球的 AI 爱好者、开发者、创始人、机器学习工程师、产品与数据专家提供一个交流和展示自己技能的平台。\n\n活动背景：AI Builders 是一个自组织的 AI 爱好者群体，在全球范围内组织了超过 100 场聚会、黑客马拉松和会议。社区拥有超过 11000 名开发者、创始人和工程师。\n\n活动目的：促进 AI 技术的交流与合作，激发创新思维，推动 AI 技术的发展和应用。\n\n主要内容：\n- **活动时间**：11月26日，10:45 - 17:00 GMT+1\n- **活动地点**：世界贸易中心（阿姆斯特丹），荷兰阿姆斯特丹\n- **活动日程**：\n  - 10:45 - 开门\n  - 11:00 - 欢迎与挑战\n  - 11:20 - 提案与团队匹配\n  - 12:00 - 午餐（赞助）\n  - 13:00 - 黑客马拉松（第一天）\n  - 14:00 - 开放工作坊\n  - 16:00 - 开放工作坊\n  - 19:00 - 晚餐（赞助）\n  - 20:00 - 夜间黑客马拉松\n  - 00:00 - 安静时间（继续黑客马拉松或休息）\n  - 09:00 - 早餐\n  - 10:00 - 黑客马拉松（第二天）\n  - 10:30 - 开放工作坊\n  - 11:30 - 开放工作坊\n  - 14:00 - 午餐\n  - 15:00 - 最终完善\n  - 15:45 - 提交截止\n  - 16:00 - 演示与评审\n  - 17:00 - 结束与颁奖\n\n## 2. 时间安排\n- 11月26日，10:45 - 17:00 GMT+1\n\n## 4. 要求\n- 参与者需对 LLMs、RAG 和 AI 代理等概念有一定了解。\n- 参与者需具备一定的技术背景，如开发者、创始人、机器学习工程师、产品与数据专家等。\n\n## 5. 重要细节\n- 活动地点：世界贸易中心（阿姆斯特丹），荷兰阿姆斯特丹\n- 活动主办方：AI Builders\n- 活动报名：购买门票\n- 活动费用：标准票、学生票\n- 赞助商：披萨、晚餐、早餐等由赞助商提供",
    "id": "lumaevt-eBsYA9ANC83LtWr",
    "name": "世贸中心建设马拉松 - 2月11日",
@@ -6724,32 +6672,6 @@
     {
      "name": "AI赛事通",
      "url": "https://www.competehub.dev/zh/competitions/lumaevt-f10BE8kSozJcdAE"
-    }
-   ]
-  },
-  {
-   "detail": "# AI Hack BAR 忘年会 ｜ 2026年のAIを肴に、一杯やる夜\n\n## 1. 比赛简介\nAI Hack BAR 忘年会是一个专注于人工智能领域的社交活动，旨在为工程师、研究者、产品经理、设计师、创始人以及学生等AI相关人士提供一个交流的平台。活动背景是AI技术的快速发展，以及社会对AI人才的需求日益增长。活动目的在于促进AI人才的交流与合作，加速AI技术的社会应用，并共同探讨AI的未来发展方向。\n\n活动主要内容为参与者自由交流，分享他们在AI领域的经验、见解和成果。活动不设主题限制，参与者可以自由讨论Agentic Workflow、模型使用、社会应用等方面的话题。此外，活动还设有“我的2026年”短讲环节，让参与者有机会分享自己的年度总结和AI相关新闻。\n\n## 2. 时间安排\n- 日期：2026年12月23日（星期三）\n- 时间：19:00 - 21:00 GMT+9\n\n## 3. 要求\n- 参与者需为AI相关人士，包括工程师、研究者、产品经理、设计师、创始人以及学生等。\n- 参与者需遵守活动规则，尊重他人，保持良好的交流氛围。\n\n## 4. 重要细节\n- **地点**：参謀BAR 新宿（日本东京新宿区）\n- **参加费**：1,000日元（含1杯饮料）\n- **支付方式**：现金支付（信用卡/QR码支付）\n- **注意事项**：\n  - 20岁以下未成年人不得饮酒（提供软饮料）\n  - 活动现场可能进行摄影，用于社交媒体宣传和未来活动告知\n  - 活动座位有限，满座后停止报名\n\n## 5. 组织信息\n- 运营：GustoDevelopment株式会社\n- 运营协办：Protocore、AI駆動開発勉強会、Next AI Leaders\n- 联系方式：GustoDevelopment株式会社 info@gustodevelopment.com",
-   "id": "lumaevt-fHQqKx5D49QNDe2",
-   "name": "AI黑客酒吧·年终聚会 | 以2026年AI为酒，畅饮一夜",
-   "organizer": "NEXT AI LEADERS、AK",
-   "official_url": "https://luma.com/29s3v0wf",
-   "type": "黑客松",
-   "tags": [
-    "机器学习/AI",
-    "计算机视觉",
-    "社会公益"
-   ],
-   "city": "参谋BAR 新宿",
-   "prize": null,
-   "start": "2026-12-23",
-   "deadline": null,
-   "end": "2026-12-23",
-   "signup": "upcoming",
-   "description": "下一代AI开发者与商务发展人士汇聚的「Next AI Leaders」官方账号，加速AI社会应用，共创未来标准。",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/lumaevt-fHQqKx5D49QNDe2"
     }
    ]
   },
@@ -6977,31 +6899,6 @@
     {
      "name": "AI赛事通",
      "url": "https://www.competehub.dev/zh/competitions/lumaevt-izxGyS0gAlITPhj"
-    }
-   ]
-  },
-  {
-   "detail": "# Agent Arena Hackathon: Build the Defender 比赛内容概括\n\n## 1. 比赛简介\n🚀 **比赛概述**：Agent Arena Hackathon: Build the Defender 是一场由以色列网络安全防御校友协会和国家级工业控制系统、基础设施和能源网络安全实验室联合举办的黑客松活动。该活动旨在召集顶尖的开发者、AI工程师和安全研究人员，共同应对网络安全挑战。\n\n🎯 **比赛背景**：随着AI代理在网络安全领域的应用日益广泛，网络安全规则正在发生改变。此次黑客松活动旨在培养能够防御网络攻击的AI代理。\n\n✅ **比赛目的**：通过一天的比赛，激发参赛者解决网络安全难题的创新能力，提升网络安全防御能力。\n\n📚 **主要内容**：\n- 参赛者需在比赛当天接受挑战，解决网络安全问题。\n- 提供导师指导、行业领袖组成的评审团、奖品以及与领域内顶尖人士的交流机会。\n- 比赛地点位于以色列特拉维夫的We TLV大楼。\n\n## 2. 时间安排\n📅 **日期**：2026年12月23日\n🕒 **时间**：9:30 - 21:00 GMT+2\n\n## 4. 要求\n🤝 **参赛资格**：面向ICDA社区的开发者、研究人员和校友，喜欢挑战。\n\n## 5. 重要细节\n📍 **地点**：We TLV，Menakhem Begin Rd 150, Tel Aviv-Yafo, 6492105, Israel\n📝 **报名**：需要审核，请提前注册以预留名额。",
-   "id": "lumaevt-jOktoXDqs1Di5eN",
-   "name": "特工竞技场黑客松：打造守护者",
-   "organizer": "PERSONAL、RUTH HELLERMAN",
-   "official_url": "https://luma.com/yc0p3db4",
-   "type": "黑客松",
-   "tags": [
-    "网络安全",
-    "机器学习/AI"
-   ],
-   "city": "WE TLV大厦，梅纳赫姆·贝京路150号，特拉维夫-雅法，6492105，以色列",
-   "prize": null,
-   "start": "2026-12-23",
-   "deadline": null,
-   "end": "2026-12-23",
-   "signup": "upcoming",
-   "description": "",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/lumaevt-jOktoXDqs1Di5eN"
     }
    ]
   },
@@ -8076,7 +7973,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "lumaevt-wy08C6VTxygdTK7",
    "name": "清河科技聚会 - TIQC黑客马拉松",
    "organizer": "TECH INCUBATOR AT QUEENS COLLEGE EVENTS、TECH INCUBATOR AT QUEENS COLLEGE",
@@ -8771,7 +8668,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "unstop1782514",
    "name": "CMR黑客松4.0",
    "organizer": null,
@@ -9605,7 +9502,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "unstop1847928",
    "name": "英格尼乌姆PRAGYAN'27 - 硬件黑客松",
    "organizer": null,
@@ -9824,31 +9721,6 @@
     {
      "name": "AI赛事通",
      "url": "https://www.competehub.dev/zh/competitions/urls32a1116f2ac967074e60a54e8ea024a6"
-    }
-   ]
-  },
-  {
-   "detail": "$14",
-   "id": "urls3dcd9913f2e26396cf818004f0896736",
-   "name": "【璀璨中国】全国首届 AI 音乐原创词曲作品大赛",
-   "organizer": "出彩中国词曲选拔组委会",
-   "official_url": "https://mp.weixin.qq.com/s/acxI2Hd0Tai4KKKxaqSk-A",
-   "type": "AI大模型赛",
-   "tags": [
-    "音乐/艺术",
-    "机器学习/AI"
-   ],
-   "city": "北京",
-   "prize": "¥200,000",
-   "start": "2026-12-01",
-   "deadline": null,
-   "end": "2026-12-23",
-   "signup": "open",
-   "description": "为推进数字技术与原创音乐创作融合发展，繁荣新时代音乐创作，发掘和扶持优秀词曲创作人才，以音乐形式展现当代中国的时代风貌与人文气象，由出彩中国词曲选拔组委会，联合众多电视媒体推广合作，决定举办「璀璨中国」全国首届 AI 音乐原创作品大赛。",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/urls3dcd9913f2e26396cf818004f0896736"
     }
    ]
   },
