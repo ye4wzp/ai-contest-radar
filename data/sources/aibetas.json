@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-25",
  "competitions": [
   {
    "id": "aibetas-103",
@@ -274,29 +274,6 @@
     {
      "name": "AIBetas",
      "url": "https://www.aibetas.com/aigc_events/zoucheng-hi-cultural-ai-competition-2026"
-    }
-   ]
-  },
-  {
-   "id": "aibetas-696",
-   "name": "创意无界·AI影视创作大赛",
-   "organizer": "奇想AI、火山引擎",
-   "official_url": "https://www.qixiangai.com.cn/film",
-   "type": "AI创作赛",
-   "tags": [
-    "AI视频",
-    "AIGC"
-   ],
-   "city": null,
-   "prize": "剧情叙事一等奖5万元现金＋500万奇想AI积分；创意影像一等奖2万元现金＋200万积分",
-   "start": null,
-   "deadline": "2026-12-24",
-   "end": null,
-   "description": "奇想AI与火山引擎联合举办“创意无界”AI影视创作大赛，面向全球创作者征集剧情叙事和创意影像作品，最高奖5万元现金＋500万奇想AI积分。作品须双端发布并提交投稿表，征集于2026年12月24日23:59截止。",
-   "sources": [
-    {
-     "name": "AIBetas",
-     "url": "https://www.aibetas.com/aigc_events/qixiang-creative-ai-film-competition-2026"
     }
    ]
   },

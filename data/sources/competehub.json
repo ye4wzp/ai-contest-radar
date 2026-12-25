@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "competitions": [
   {
    "detail": "$14",
@@ -49,7 +49,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "baidu778",
    "name": "基于文心CV大模型的智慧城市视觉多任务识别",
    "organizer": "百度AI STUDIO",
@@ -75,7 +75,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "baidu780",
    "name": "基于文心NLP大模型的阅读理解可解释评测",
    "organizer": "百度AI STUDIO",
@@ -151,7 +151,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "baidu784",
    "name": "飞桨学习赛：文档检测优化赛",
    "organizer": "百度AI STUDIO",
@@ -176,7 +176,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "baidu785",
    "name": "飞桨学习赛：水印智能消除赛",
    "organizer": "百度AI STUDIO",
@@ -507,7 +507,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "baidu806",
    "name": "飞桨学习赛：黄斑中央凹定位（GAMMA挑战赛任务二）",
    "organizer": "百度AI STUDIO",
@@ -1213,7 +1213,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "dorahackslnmhacks9",
    "name": "LNMHacks 9.0\nLNMHacks 9.0",
    "organizer": "LNMHACKS",
@@ -1261,32 +1261,6 @@
     {
      "name": "AI赛事通",
      "url": "https://www.competehub.dev/zh/competitions/dorahacksstellar-hacks-full-orbit"
-    }
-   ]
-  },
-  {
-   "detail": "# Terminal 3 Build+Scale Agent Micro Grant 比赛内容概括\n\n## 1. 比赛简介\n🚀 Terminal 3 Build+Scale Agent Micro Grant 是一场面向开发者的虚拟黑客松，旨在鼓励构建和扩展可信代理解决方案。该比赛由 Terminal 3 主办，旨在利用其开发者平台，让开发者能够处理最敏感和私密的信息，同时无需暴露。\n\n比赛背景：随着人工智能技术的快速发展，对数据安全和隐私保护的需求日益增长。Terminal 3 提供了一个平台，允许开发者创建和部署可信代理，以保护用户数据。\n\n比赛目的：鼓励开发者利用 Terminal 3 平台构建创新的可信代理解决方案，并推动其在真实世界中的应用。\n\n主要内容：\n- 使用 Terminal 3 开发者平台 SDK 构建 AI 代理。\n- 解决方案需处理敏感和私密信息，同时确保用户数据安全。\n- 提交包含 GitHub/Gitlab/Bitbucket 链接和演示视频的构建。\n\n## 2. 时间安排\n📅 提交截止：2026年12月24日 07:59\n\n## 3. 奖金\n💳 奖金池：1,800 美元\n- 两个最佳建设者将获得 1,800 美元的现金微grant。\n- 顶尖团队将被推荐给 Google Cloud，以获得超过 10 万美元的 GCP 积分。\n\n## 4. 要求\n📚 要求：\n- 使用 Terminal 3 开发者平台 SDK 构建 AI 代理。\n- 解决方案需处理敏感和私密信息，同时确保用户数据安全。\n- 提交包含 GitHub/Gitlab/Bitbucket 链接和演示视频的构建。\n\n## 5. 重要细节\n⚙️ 重要细节：\n- 可以使用 AI 构建，但需避免仅提交 AI 生成的代码。\n- 可以是现有构建，但需展示如何将 Terminal 3 SDK 集成到现有用户基础中。\n- 面向寻求构建真实产品并希望将其扩展为公司的人。\n- 不适合赏金猎人或仅使用 AI 构建项目以获得奖品的人。",
-   "id": "dorahackst3-build-scale-grant",
-   "name": "航站楼3建设+规模代理微型资助",
-   "organizer": "TERMINAL 3",
-   "official_url": "https://dorahacks.io/hackathon/t3-build-scale-grant",
-   "type": "黑客松",
-   "tags": [
-    "机器学习/AI",
-    "网络安全",
-    "社会公益"
-   ],
-   "city": "线上",
-   "prize": "¥12,900",
-   "start": "2026-11-09",
-   "deadline": null,
-   "end": "2026-12-24",
-   "signup": "open",
-   "description": "DoraHacks诚邀创新者参加Terminal 3 Build+Scale Agent Micro Grant黑客松，开发基于Terminal 3平台的AI代理，关注信任与隐私。顶尖构建者将获得1800美元微grant、GCP积分和Terminal 3代理目录位置，并获得T3团队和谷歌云支持。12月24日前提交，有机会扩大你的AI解决方案。",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/dorahackst3-build-scale-grant"
     }
    ]
   },
@@ -1470,7 +1444,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "huawei1300000328",
    "name": "openJiuwen智能体创新大赛",
    "organizer": "华为技术有限公司",
@@ -1790,7 +1764,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "luma37cbc98229b4d3bf7a86b1b78223a020",
    "name": "智能代理黑客松",
    "organizer": "TATIANASF",
@@ -1883,7 +1857,7 @@
    "start": "2026-12-24",
    "deadline": null,
    "end": "2027-01-23",
-   "signup": "upcoming",
+   "signup": "open",
    "description": "快速检索 + 200ms内推理：在印多尔、浦那和班加罗尔构建即时AI代理\n您的代理已有上下文，为何还在等待缓慢的基础设施？[Moss推理](https://www.moss.dev/?utm_source=luma)将低延迟LLM推理、同地检索、持久内存、小型语言模型（SLMs）和动作层集成于单一主机。代理可在200ms内思考、记忆和行动，无需拼接碎片化基础设施。\n加入印多尔、浦那和班加罗尔的构建者，创建响应式、实时和长期代理，争夺2027年1月的离线城市决赛。",
    "sources": [
     {
@@ -2046,7 +2020,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "luma7020d4346eaa2bc985b1ca915d1acab3",
    "name": "演示或死亡现场 #2：赢取Hackyard House座位",
    "organizer": "HACKYARD",
@@ -2441,7 +2415,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "lumaecfaff6e3b05381d96e4a6c2820a52bb",
    "name": "黑客园速跑启动：公开成长，赢得一席之地",
    "organizer": "HACKYARD",
@@ -2455,7 +2429,7 @@
    "start": "2026-12-21",
    "deadline": null,
    "end": "2026-12-31",
-   "signup": "upcoming",
+   "signup": "open",
    "description": "11天。真实数字。公开排行榜。",
    "sources": [
     {
@@ -7259,31 +7233,6 @@
    ]
   },
   {
-   "detail": "# Merry Hacks🎄 比赛内容概括\n\n## 1. 比赛简介\n🎯 **Merry Hacks🎄** 是由Shubhi Mathur和Aditya主办的一场以AI、创新、网络和实际问题解决为主题的比赛。该比赛旨在提供一个平台，让学生、开发者、AI爱好者、创作者和创始人等能够共同参与，通过建设、协作和竞赛，解决现实中的挑战。\n\n比赛背景：随着人工智能技术的快速发展，越来越多的实际问题需要通过创新的方式解决。Merry Hacks🎄旨在激发参赛者的创新思维，促进AI技术的应用和发展。\n\n比赛目的：\n- **激发创新思维**：通过比赛，鼓励参赛者发挥创意，解决实际问题。\n- **促进技术交流**：为开发者、爱好者等提供一个交流平台，共同探讨AI技术。\n- **提升技能**：通过比赛，参赛者可以提升自己的编程、设计等技能。\n\n比赛主要内容：\n- **AI建设工作坊**：提供AI技术的基础知识和实践操作。\n- **现实挑战解决**：参赛者需针对现实中的问题提出解决方案。\n- **经验导师指导**：邀请行业专家为参赛者提供指导和建议。\n- **交流与合作**：鼓励参赛者之间的交流与合作，共同完成任务。\n\n## 2. 时间安排\n📅 2026年12月24日\n🕚 11:00 AM – 3:00 PM\n📍 Delhi\n\n## 3. 奖金\n💳 比赛设有奖品和独家好礼，具体奖金信息未提及。\n\n## 4. 要求\n✅ 参赛者需具备一定的编程、设计等技能。\n✅ 参赛者需关注AI技术，对实际问题有解决思路。\n\n## 5. 重要细节\n- **参与者**：学生、开发者、AI爱好者、创作者、创始人等。\n- **名额**：有限名额。\n- **官方社区**：[https://t.me/nerdsroom](https://t.me/nerdsroom?utm_source=luma) 获取注册、场地、更新等信息。\n- **地点**：注册后查看，Delhi Division, India。",
-   "id": "lumaevt-ni0hELHc8rQozRr",
-   "name": "欢乐黑客🎄",
-   "organizer": "PERSONAL、SHUBHI MATHUR、ADITYA",
-   "official_url": "https://luma.com/kjf2pk35",
-   "type": "黑客松",
-   "tags": [
-    "机器学习/AI",
-    "计算机视觉"
-   ],
-   "city": "印度德里分区",
-   "prize": null,
-   "start": "2026-12-24",
-   "deadline": null,
-   "end": "2026-12-24",
-   "signup": "upcoming",
-   "description": "",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/lumaevt-ni0hELHc8rQozRr"
-    }
-   ]
-  },
-  {
    "detail": "# Open Hackerspace Day at PlebLab\n\n## 1. 比赛简介\n**Open Hackerspace Day at PlebLab** 是一个每周二在 PlebLab 举办的黑客空间活动。PlebLab 是一个位于奥斯汀、圣安东尼奥和瓜达拉哈拉的比特币黑客空间和社区加速器，致力于支持下一代比特币构建者和初创公司。\n\n**活动目的**：\n- 为构建者提供一个公共空间，以便在公共场合构建。\n- 促进构建者之间的连接，并获取实时反馈。\n- 帮助创始人启动公司，并为他们提供指导、资源和社区支持。\n\n**主要内容**：\n- 参与者可以在 PlebLab 工作一整天，与其他构建者一起喝咖啡，并继续工作。\n- 活动期间，参与者可以与奥斯汀的比特币构建者、创新者和开发者见面。\n- 提供办公时间，参与者可以预约 30 分钟的时间讨论他们的创业项目或项目。\n\n## 2. 时间安排\n- **日期**：2027年4月20日星期二\n- **时间**：10:00 - 18:00 GMT-5\n- **地点**：800 Brazos St, Suite 250, Austin, TX 78701, USA\n\n## 4. 要求\n- **RSVP**：请提前注册，以便 PlebLab 为您预留工作桌并了解您的出席情况。\n- **联系方式**：如有疑问，请通过 PlebLab Telegram ([链接](https://t.me/+7aSjyq9_hMkxN2Ix?utm_source=luma)) 联系主办方。\n\n## 5. 重要细节\n- **办公时间**：12:00 - 6:00 PM，参与者可以预约 30 分钟的时间讨论他们的创业项目或项目。\n- **Builder Pass**：如果您是从外地来的，并打算在 PlebLab 停留超过一天，可以购买 **Builder Pass** 以获得黑客空间的使用权。\n- **其他活动**：如果您无法在周二参加，可以参加每月一次的 **Bitcoin Builders Club** 活动，奥斯汀的构建者会在此活动中分享他们的工作。",
    "id": "lumaevt-o6QTlMVnlNN6e8e",
    "name": "开放黑客空间日",
@@ -7335,7 +7284,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "lumaevt-p5Dof5G5v6DgT0M",
    "name": "开发者对话：预算内服务泰国AI | HackMamba 遇见 曼谷 | 嘉宾：OnlyDevs & SEAWEB3",
    "organizer": "PERSONAL、DARPAN KESWANI、KRISTIN STEWART、DYLAN JAY",
@@ -7895,7 +7844,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "lumaevt-wXmkfIpbv84pNoo",
    "name": "构建2027：新年，新我 — 人类绽放集体建造挑战 × 游戏实验室 × 社区社交",
    "organizer": "HUMAN BLOOM COLLECTIVE、ADEDUNLA AKERELE-ALE",
@@ -8326,28 +8275,6 @@
     {
      "name": "AI赛事通",
      "url": "https://www.competehub.dev/zh/competitions/lumaff3d3eacad22bda578b387f86c50e72c"
-    }
-   ]
-  },
-  {
-   "detail": "暂无内容",
-   "id": "modelscope391",
-   "name": "SEE Conf 2026：创造力复兴，探索 AI 时代的用户体验与工程实践",
-   "organizer": "SEE CONF、终端技术委员会",
-   "official_url": "https://modelscope.cn/events/391",
-   "type": "AI大模型赛",
-   "tags": [],
-   "city": "线上",
-   "prize": null,
-   "start": "2026-10-26",
-   "deadline": null,
-   "end": "2026-12-24",
-   "signup": "closed",
-   "description": "SEE Conf（蚂蚁终端体验科技大会）由蚂蚁终端技术委员会主办，是一场融合前沿分享、技术展台与沉浸式互动的科技盛会。",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/modelscope391"
     }
    ]
   },
@@ -9172,7 +9099,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "unstop1832178",
    "name": "2026 BuildWithBold 印度全国黑客马拉松",
    "organizer": null,
@@ -9502,7 +9429,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "unstop1847928",
    "name": "英格尼乌姆PRAGYAN'27 - 硬件黑客松",
    "organizer": null,
@@ -9623,7 +9550,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "urls1bb7b401178996e63ecbbca30ed57b04",
    "name": "盐城黑客松",
    "organizer": "OPENCSG（开放传神）×盐东方产业投资集团有限公司",

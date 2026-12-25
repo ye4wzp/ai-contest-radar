@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "competitions": [
   {
    "id": "devpost-29135",
@@ -830,8 +830,8 @@
    "city": "线上",
    "prize": null,
    "start": "2026-11-19",
-   "deadline": "2026-12-24",
-   "end": "2026-12-24",
+   "deadline": "2026-12-25",
+   "end": "2026-12-25",
    "signup": "open",
    "description": "Devpost 黑客松，主题：Enterprise、Fintech、Productivity",
    "sources": [
@@ -998,8 +998,8 @@
    "city": "线上",
    "prize": "$5,000",
    "start": "2026-12-08",
-   "deadline": "2026-12-31",
-   "end": "2026-12-31",
+   "deadline": "2027-01-21",
+   "end": "2027-01-21",
    "signup": "open",
    "description": "Devpost 黑客松，主题：AR/VR、Beginner Friendly、Machine Learning/AI",
    "sources": [
@@ -1212,7 +1212,7 @@
     "国际"
    ],
    "city": "线上",
-   "prize": "$86,680",
+   "prize": null,
    "start": "2026-12-25",
    "deadline": "2027-01-14",
    "end": "2027-01-14",
@@ -1260,7 +1260,7 @@
     "国际"
    ],
    "city": "线上",
-   "prize": "$98,082",
+   "prize": "$98,382",
    "start": "2027-01-02",
    "deadline": "2027-01-17",
    "end": "2027-01-17",
@@ -1586,30 +1586,6 @@
    ]
   },
   {
-   "id": "devpost-32425",
-   "name": "Health Hacks",
-   "organizer": "Independent Student Organizer",
-   "official_url": "https://medx-hacks.devpost.com/",
-   "type": "黑客松",
-   "tags": [
-    "Devpost",
-    "国际"
-   ],
-   "city": "线上",
-   "prize": null,
-   "start": "2027-06-02",
-   "deadline": "2027-06-17",
-   "end": "2027-06-17",
-   "signup": "upcoming",
-   "description": "Devpost 黑客松，主题：Health、Machine Learning/AI、Web",
-   "sources": [
-    {
-     "name": "Devpost",
-     "url": "https://devpost.com/hackathons"
-    }
-   ]
-  },
-  {
    "id": "devpost-32454",
    "name": "AiXelerate Build Sprint 2027",
    "organizer": "AiXelerate",
@@ -1644,12 +1620,36 @@
     "国际"
    ],
    "city": "线上",
-   "prize": "$2,560",
+   "prize": "$10,940",
    "start": "2027-01-15",
    "deadline": "2027-01-19",
    "end": "2027-01-19",
    "signup": "upcoming",
    "description": "Devpost 黑客松，主题：Beginner Friendly、Machine Learning/AI、Social Good",
+   "sources": [
+    {
+     "name": "Devpost",
+     "url": "https://devpost.com/hackathons"
+    }
+   ]
+  },
+  {
+   "id": "devpost-32464",
+   "name": "CODE RED 5.0",
+   "organizer": "ACIC-VGU Foundation",
+   "official_url": "https://code-red-5-0-32464.devpost.com/",
+   "type": "黑客松",
+   "tags": [
+    "Devpost",
+    "国际"
+   ],
+   "city": "Jaipur, India",
+   "prize": "₹ 1,800,000",
+   "start": "2027-01-13",
+   "deadline": "2027-01-17",
+   "end": "2027-01-17",
+   "signup": "upcoming",
+   "description": "Devpost 黑客松，主题：IoT、Machine Learning/AI、Web",
    "sources": [
     {
      "name": "Devpost",
