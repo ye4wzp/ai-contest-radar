@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "competitions": [
   {
    "id": "aibetas-103",
@@ -90,29 +90,6 @@
     {
      "name": "AIBetas",
      "url": "https://www.aibetas.com/aigc_events/weifang-aigc-video-competition-2026"
-    }
-   ]
-  },
-  {
-   "id": "aibetas-671",
-   "name": "TRAE AI全国大学生创造力大赛",
-   "organizer": "TRAE",
-   "official_url": "https://bytedance.larkoffice.com/share/base/form/shrcn539jr8IZzvnPwMQbMTXYlb",
-   "type": "创意应用赛",
-   "tags": [
-    "AI应用",
-    "AIGC"
-   ],
-   "city": null,
-   "prize": "近20万元奖池（含现金与京东卡），个人最高3万元税前比赛奖金",
-   "start": null,
-   "deadline": "2026-12-25",
-   "end": null,
-   "description": "TRAE AI全国大学生创造力大赛面向全日制高校在校生，仅限个人参赛，须使用TRAE从零完成作品。设学习科研、校园生活、社会公益、AI硬件四赛道，近20万元奖池（含现金和京东卡），个人最高3万元税前奖金，2026年12月25日截止。",
-   "sources": [
-    {
-     "name": "AIBetas",
-     "url": "https://www.aibetas.com/aigc_events/trae-university-creativity-2026"
     }
    ]
   },
@@ -228,29 +205,6 @@
     {
      "name": "AIBetas",
      "url": "https://www.aibetas.com/aigc_events/zijin-aigc-creative-competition-2026-2027"
-    }
-   ]
-  },
-  {
-   "id": "aibetas-690",
-   "name": "周深《生如歌》AIMV创作大赛",
-   "organizer": "可灵AI（官方主办）；WaytoAGI（深度AI合作伙伴、社区联合发起）",
-   "official_url": "https://hackathon.waytoagi.com/c/kling-aimv",
-   "type": "AI创作赛",
-   "tags": [
-    "AI视频",
-    "AIGC"
-   ],
-   "city": null,
-   "prize": "官方最高现金奖18,888元＋12,000灵感值；WaytoAGI另设2万元社区专项奖池，可叠加",
-   "start": null,
-   "deadline": "2026-12-25",
-   "end": null,
-   "description": "周深《生如歌》AIMV创作大赛征集不少于60秒、1080P及以上的AI音乐影像，至少70%内容须由可灵AI生成。官方最高现金奖18,888元，WaytoAGI另设2万元社区专项奖池，作品征集于2026年12月25日截止。",
-   "sources": [
-    {
-     "name": "AIBetas",
-     "url": "https://www.aibetas.com/aigc_events/kling-shengruge-aimv-2026"
     }
    ]
   },
