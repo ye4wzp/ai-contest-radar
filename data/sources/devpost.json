@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "competitions": [
   {
    "id": "devpost-29135",
@@ -402,30 +402,6 @@
    "end": "2027-06-17",
    "signup": "upcoming",
    "description": "Devpost 黑客松，主题：DevOps、Enterprise、Machine Learning/AI",
-   "sources": [
-    {
-     "name": "Devpost",
-     "url": "https://devpost.com/hackathons"
-    }
-   ]
-  },
-  {
-   "id": "devpost-31787",
-   "name": "GenHacks",
-   "organizer": "Shail & Sharaf",
-   "official_url": "https://genhacks-open.devpost.com/",
-   "type": "黑客松",
-   "tags": [
-    "Devpost",
-    "国际"
-   ],
-   "city": "线上",
-   "prize": "$CAD 1,050",
-   "start": "2026-11-01",
-   "deadline": "2026-12-26",
-   "end": "2026-12-26",
-   "signup": "open",
-   "description": "Devpost 黑客松，主题：Beginner Friendly、IoT、Machine Learning/AI",
    "sources": [
     {
      "name": "Devpost",
@@ -1262,8 +1238,8 @@
    "city": "线上",
    "prize": null,
    "start": "2026-12-05",
-   "deadline": "2026-12-26",
-   "end": "2026-12-26",
+   "deadline": "2026-12-30",
+   "end": "2026-12-30",
    "signup": "open",
    "description": "Devpost 黑客松，主题：Beginner Friendly、Health、Machine Learning/AI",
    "sources": [
@@ -1386,30 +1362,6 @@
    "end": "2027-01-31",
    "signup": "upcoming",
    "description": "Devpost 黑客松，主题：Machine Learning/AI、Mobile、Web",
-   "sources": [
-    {
-     "name": "Devpost",
-     "url": "https://devpost.com/hackathons"
-    }
-   ]
-  },
-  {
-   "id": "devpost-32369",
-   "name": "Computational Science Challenge",
-   "organizer": "GlobalInnovationLeague",
-   "official_url": "https://computational-science.devpost.com/",
-   "type": "黑客松",
-   "tags": [
-    "Devpost",
-    "国际"
-   ],
-   "city": "线上",
-   "prize": null,
-   "start": "2026-12-10",
-   "deadline": "2026-12-26",
-   "end": "2026-12-26",
-   "signup": "open",
-   "description": "Devpost 黑客松，主题：Beginner Friendly、Education、Machine Learning/AI",
    "sources": [
     {
      "name": "Devpost",

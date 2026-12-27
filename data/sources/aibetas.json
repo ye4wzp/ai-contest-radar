@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "competitions": [
   {
    "id": "aibetas-103",
@@ -412,6 +412,29 @@
     {
      "name": "AIBetas",
      "url": "https://www.aibetas.com/aigc_events/kling-45-action-2026"
+    }
+   ]
+  },
+  {
+   "id": "aibetas-721",
+   "name": "LibTV × AI Action 阿里云AI影像创作大赛",
+   "organizer": "阿里云、HappyWan、LibTV",
+   "official_url": "https://resonate.feishu.cn/share/base/form/shrcn3xIBBiIFyFfpP0PVLaM36f",
+   "type": "AI创作赛",
+   "tags": [
+    "AI视频",
+    "AIGC"
+   ],
+   "city": null,
+   "prize": "现金奖励总额120万元；中长片65万元、短片35万元、赛题4K之选20万元，另有实物与积分奖励",
+   "start": null,
+   "deadline": "2027-01-14",
+   "end": null,
+   "description": "阿里云、HappyWan、LibTV联合主办，面向全球创作者征集AIGC影像作品，设中长片、短片两大赛道及五大赛题，现金奖励120万元。作品征集于2027年1月14日截止。",
+   "sources": [
+    {
+     "name": "AIBetas",
+     "url": "https://www.aibetas.com/aigc_events/libtv-ai-action-aliyun-2027"
     }
    ]
   }
