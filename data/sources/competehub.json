@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "competitions": [
   {
    "detail": "$19",
@@ -49,7 +49,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "baidu778",
    "name": "基于文心CV大模型的智慧城市视觉多任务识别",
    "organizer": "百度AI STUDIO",
@@ -151,7 +151,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "baidu784",
    "name": "飞桨学习赛：文档检测优化赛",
    "organizer": "百度AI STUDIO",
@@ -277,7 +277,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "baidu797",
    "name": "飞桨学习赛：英雄联盟大师预测",
    "organizer": "百度AI STUDIO",
@@ -481,7 +481,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "baidu805",
    "name": "飞桨学习赛：视杯视盘分割（GAMMA挑战赛任务三）",
    "organizer": "百度AI STUDIO",
@@ -862,33 +862,6 @@
    ]
   },
   {
-   "detail": "# ETHChiangmai & Longevity Hackathon 2026 比赛内容概括\n\n## 1. 比赛简介\n🚀 ETHChiangmai & Longevity Hackathon 2026 是一场聚焦于 Web3、AI 和长寿领域的黑客松活动。该活动将于 2026 年 12 月 26 日至 27 日在泰国清迈举行，旨在汇聚全球 Web3、AI 和长寿领域的建设者，共同为真实用户构建创新产品。\n\n🎯 比赛背景：随着 Web3 和 AI 技术的快速发展，长寿领域也迎来了新的机遇。此次黑客松旨在推动这些领域的创新，并为参与者提供一个展示才华和交流学习的平台。\n\n🌍 比赛目的：鼓励参与者利用 Web3、AI 和长寿领域的知识，为真实用户构建具有实际应用价值的产品。\n\n## 2. 时间安排\n📅 举办时间：2026 年 12 月 26 日至 27 日\n📍 地点：泰国清迈\n\n## 3. 奖金\n💳 总奖金池：10,000 USDT\n- PayFi & RWA（3,000 USDT）：将稳定币和链上资产带入日常生活\n- 长寿（3,000 USDT）：围绕运动、睡眠、生物黑客技术和肽类\n- 隐私与数据主权（3,000 USDT）：通过 ZK、FHE、私人身份等技术保护数据\n- 宇宙地方主义（奖金，1,000 USDT）：为东南亚的真实用户构建产品\n\n## 4. 要求\n✅ 团队规模：1-4 人\n✅ 注册费用：无\n✅ 技术栈：任何技术栈都欢迎，每个赛道都欢迎 AI\n\n## 5. 重要细节\n- 无论你是开发者、设计师、研究人员还是健康爱好者，都欢迎参加。\n- 活动将提供丰富的资源和指导，帮助参与者完成项目。\n- 在以下平台找到我们：\n  - [Twitter](https://x.com/ETHChiangmai)\n  - [Telegram](http://t.me/ethchiangmai)\n- 更多信息请访问 [ETHChiangmai & Longevity Hackathon 2026 官网](https://ethchiangmai.com/)。",
-   "id": "devfoliocf5fb5645ec44de88ee455be936825da",
-   "name": "以太坊清迈 & 长寿黑客松2026",
-   "organizer": "DEVFOLIO",
-   "official_url": "https://chiangmai.devfolio.co/",
-   "type": "黑客松",
-   "tags": [
-    "区块链",
-    "机器学习/AI",
-    "健康",
-    "金融科技"
-   ],
-   "city": "四海尼曼合住共工作空间，尼曼哈明达路15巷，尼曼哈艾敏，素贴区，清迈府，清迈，泰国",
-   "prize": null,
-   "start": "2026-12-26",
-   "deadline": null,
-   "end": "2026-12-27",
-   "signup": "upcoming",
-   "description": "ETH清迈&长寿黑客马拉松2026是一场于2026年12月26日至27日在泰国清迈举行的为期两天的活动。它汇集了来自Web3、AI和长寿领域的建设者，为真实的人们创造真实的产品。1-4人的团队将在四个赛道上竞争，总奖金池为10,000 USDT。赛道包括PayFi & RWA、长寿、隐私与数据主权以及宇宙-地方主义。该黑客马拉松面向开发者、设计师、研究人员和健康爱好者开放，并鼓励在任何技术栈中使用AI。",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/devfoliocf5fb5645ec44de88ee455be936825da"
-    }
-   ]
-  },
-  {
    "detail": "# 健康黑客松3.0\n\n## 1. 比赛简介\n🚀 **健康黑客松3.0：全球健康接入创新挑战赛——下一代** 是由VIT博帕尔大学与约翰霍普金斯大学惠廷工程学院合作举办的创新活动。该活动旨在寻求创新的想法，以提高更多人的医疗保健可及性，降低成本，并提高整体效率。活动将聚焦于以下关键领域：\n- 提供医疗保健的低成本工具和技术。\n- 支持心理健康的新方法和平台。\n- 医疗保健解决方案中人工智能（AI）的应用。\n- 利用健康数据分析工具识别和预测健康风险。\n\n🎯 活动将邀请创新者、学生和研究人员展示他们的概念，并进一步细化。重点是实际、高影响力的解决方案，旨在触及未得到充分服务的社区和面临医疗保健获取障碍的个人。\n\n## 2. 时间安排\n- 预活动研讨会：2027年1月27日\n- 主要黑客松：2027年1月28日和29日\n- 地点：VIT博帕尔大学，博帕尔，中央邦\n\n## 3. 奖金\n💳 总奖金池：₹2 Lakh\n\n## 4. 要求\n- 团队规模：1 - 6人\n- 注册费用：无\n\n## 5. 重要细节\n- 注册现已开放，感兴趣的团队和个人必须提交他们的项目提案。\n- 欲了解更多信息，请查看参与指南并完成注册，请访问官方健康黑客松3.0活动网站：[https://vitbhopal.ac.in/health-hackathon-2026-d/](https://health-hackathon.devfolio.co/url)\n- 遵循[行为准则](https://devfolio.co/code-of-conduct)。",
    "id": "devfolioe800e7f7535945b59b3516a08424db39",
    "name": "健康黑客松3.0",
@@ -1232,28 +1205,6 @@
   },
   {
    "detail": "暂无内容",
-   "id": "devpost32319",
-   "name": "ForgeHacks 2026年12月",
-   "organizer": "FORGEHACKS",
-   "official_url": "https://forgehacks-december-2026.devpost.com/",
-   "type": "黑客松",
-   "tags": [],
-   "city": "线上",
-   "prize": "¥237,600",
-   "start": "2026-12-20",
-   "deadline": null,
-   "end": "2026-12-27",
-   "signup": "open",
-   "description": "",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/devpost32319"
-    }
-   ]
-  },
-  {
-   "detail": "暂无内容",
    "id": "devpost32387",
    "name": "Agora Edtech Sprint (HCM)  \n阿加拉教育科技冲刺（HCM）",
    "organizer": "VISIONTECH",
@@ -1271,28 +1222,6 @@
     {
      "name": "AI赛事通",
      "url": "https://www.competehub.dev/zh/competitions/devpost32387"
-    }
-   ]
-  },
-  {
-   "detail": "暂无内容",
-   "id": "devpost32395",
-   "name": "检查点 X 线系 — 未了之事",
-   "organizer": "CHECKPOINT",
-   "official_url": "https://checkpoint-x-lineage.devpost.com/",
-   "type": "黑客松",
-   "tags": [],
-   "city": "线上",
-   "prize": "¥184,000",
-   "start": "2026-12-21",
-   "deadline": null,
-   "end": "2026-12-27",
-   "signup": "open",
-   "description": "",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/devpost32395"
     }
    ]
   },
@@ -1447,33 +1376,7 @@
    ]
   },
   {
-   "detail": "# GAVS Hackathon 比赛内容概括\n\n## 1. 比赛简介\n🚀 **Tech4Bharat GAVS Hackathon** 是一个由卡纳塔克邦阿约维萨马哈萨巴哈倡议举办的技术黑客马拉松，旨在为印度农村社区、企业家和小企业面临的现实挑战构建解决方案。该活动是2026年全球加速器愿景峰会（GAVS）的一部分，汇集了学生团队，利用代理人工智能和适用人工智能系统开发实用、可扩展的解决方案。\n\n**背景**： \n- 活动由卡纳塔克邦阿约维萨马哈萨巴哈倡议，旨在解决印度农村社区和小企业面临的挑战。\n- 全球加速器愿景峰会（GAVS）旨在促进创业、领导力和包容性增长。\n\n**目的**：\n- 鼓励学生创新者开发实用和可扩展的技术解决方案。\n- 解决印度农村社区和小企业面临的现实挑战。\n\n**主要内容**：\n- 围绕农村商业、农业、金融、就业、住房和物流等领域的问题构建解决方案。\n- 解决方案需适用于低学历、有限连接和低成本手机的人群。\n- 活动将在班加罗尔宫殿举行，决赛将在2026年12月27日进行。\n\n## 2. 时间安排\n📅 **注册和团队组建**： 2026年10月12日 - 2026年11月10日\n📅 **灵感提交**： 2026年10月12日 - 2026年11月15日\n📅 **原型开发**： 2026年11月23日 - 2026年12月15日\n📅 **决赛和展示**： 2026年12月27日\n\n## 3. 奖金\n💳 **奖金池**： 总计150万卢比\n- 冠军：30万卢比\n- 一等奖：10万卢比\n- 二等奖：5万卢比\n\n## 4. 要求\n✅ **团队要求**： 1-4名成员\n✅ **参与者要求**： 来自印度的STEM学生\n✅ **技术要求**： 使用代理人工智能或适用人工智能系统开发解决方案\n\n## 5. 重要细节\n- **地点**： 班加罗尔宫殿\n- **合作伙伴**： GAVS、Karnataka Arya Vysya Mahasabha、RV College of Engineering、JanAI、Lyzr、HackCulture\n- **联系方式**： tech4bharath@rvce.edu.in、support@hackculture.in",
-   "id": "hackculture_hackathons_tech4bharat_gavs_hackathon",
-   "name": "GAVS黑客马拉松",
-   "organizer": "AN INITIATIVE OF KARNATAKA ARYA VYSYA MAHASABHA、HACKCULTURE",
-   "official_url": "https://hackculture.io/hackathons/tech4bharat-gavs-hackathon",
-   "type": "黑客松",
-   "tags": [
-    "机器学习/AI",
-    "社会公益",
-    "区块链"
-   ],
-   "city": "班加罗尔宫殿，2026年12月27日",
-   "prize": "¥130,100",
-   "start": "2026-10-12",
-   "deadline": null,
-   "end": "2026-12-27",
-   "signup": "open",
-   "description": "GAVS黑客马拉松是由卡纳塔克邦阿利耶维萨马哈萨巴哈发起的，是2026年全球加速器愿景峰会（GAVS）的黑客马拉松。它邀请学生团队利用Agentic AI和实用AI系统开发实际、可扩展的解决方案，以应对印度农村社区、企业家和小企业面临的现实挑战。活动将于2026年10月12日至12月27日举行，决赛将在班加罗尔宫殿举行。参与者将争夺150万卢比奖金池，并有机会在2026年全球加速器愿景峰会上展示他们的解决方案。",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/hackculture_hackathons_tech4bharat_gavs_hackathon"
-    }
-   ]
-  },
-  {
-   "detail": "$19",
+   "detail": "$14",
    "id": "heroxcommunitymaternalhealth2.0",
    "name": "社区母婴健康2.0连接",
    "organizer": "EUNICE KENNEDY SHRIVER NATIONAL INSTITUTE OF CHILD HEALTH AND HUMAN DEVELOPMENT",
@@ -2008,7 +1911,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "luma37cbc98229b4d3bf7a86b1b78223a020",
    "name": "智能代理黑客松",
    "organizer": "TATIANASF",
@@ -2173,7 +2076,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "luma480eabccc4227f9fb82dbe475cba0fb9",
    "name": "苔藓推断黑客松（普纳版）",
    "organizer": "AI HOUSE",
@@ -2291,30 +2194,6 @@
     {
      "name": "AI赛事通",
      "url": "https://www.competehub.dev/zh/competitions/luma53f01cd696603ac5dec06cf1067f6aaf"
-    }
-   ]
-  },
-  {
-   "detail": "# 比赛简介\n\n🚀 **Hackyard Hackathon** 是一个专为印度创始人举办的黑客马拉松活动，旨在为那些致力于构建全球人工智能和深度技术公司的创始人提供一个展示自己才华的平台。该活动由Hackyard主办，旨在鼓励创新思维，推动技术发展。\n\n**背景**：随着全球科技行业的快速发展，人工智能和深度技术成为了热门领域。Hackyard Hackathon希望通过这个活动，激发印度创始人的创新潜力，推动他们在全球科技舞台上崭露头角。\n\n**目的**：\n- 鼓励印度创始人探索人工智能和深度技术领域。\n- 为参与者提供一个展示自己才华和项目的平台。\n- 促进全球科技交流与合作。\n\n**主要内容**：\n- 参与者将有机会开发基于人工智能和深度技术的创新项目。\n- 活动将提供丰富的资源和支持，包括技术指导、导师辅导和资金支持。\n- 最终，优秀项目将有机会在Hackyard Demo Day上进行展示，并赢得Hackyard House座位和福利。\n\n# 要求\n\n✅ 参赛者需为印度创始人，致力于构建全球人工智能和深度技术公司。\n✅ 参赛者需在申请截止日期前提交项目提案。\n✅ 参赛者需参加Hackathon活动，并完成项目开发。\n\n# 重要细节\n\n- **申请截止**：12月27日\n- **报名费**：₹30K\n- **奖金**：获奖者将获得Hackyard House座位、Demo Day展示机会和福利。\n- **更多详情**：请访问 [hackyard.org/events](https://hackyard.org/events) 了解更多信息。",
-   "id": "luma5bc01b356f7279d9752fe82be8f8ba8f",
-   "name": "被YC拒绝？好。赢得Hackyard House座位",
-   "organizer": "HACKYARD",
-   "official_url": "https://luma.com/m991q792",
-   "type": "AI大模型赛",
-   "tags": [
-    "机器学习/AI"
-   ],
-   "city": "线上",
-   "prize": null,
-   "start": "2026-12-16",
-   "deadline": null,
-   "end": "2026-12-27",
-   "signup": "open",
-   "description": "被 YC 或 a16z 等加速器拒绝，但仍继续前行？很好。我们想邀请你。\n\n被 YC 拒绝？很好。这是对被加速器拒绝的创始人的开放邀请。拒绝是你的入场券。你的进展才是胜利的关键。\n\n如何申请\n  * 在 12 月 27 日周日晚上 11:59 IST 之前在此注册。\n  * 在表格中介绍你的初创公司和进展，并附上证明链接：Stripe 或 Razorpay 截图、活跃用户分析截图或你的产品链接。\n  * 提供你的拒绝证明：相关截图或帖子链接。\n  * 筛选出的创始人将在 12 月 28 日或 29 日进行 15 分钟面试。\n\n获奖者将获得\n  * 在 Bengaluru 的 Hackyard ",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/luma5bc01b356f7279d9752fe82be8f8ba8f"
     }
    ]
   },
@@ -2560,28 +2439,6 @@
    ]
   },
   {
-   "detail": "$14",
-   "id": "luma7bd500b3e9a7659bce13f68419e3de7b",
-   "name": "欢乐黑客：因达",
-   "organizer": "NERDS ROOM",
-   "official_url": "https://luma.com/u6e364t7",
-   "type": "黑客松",
-   "tags": [],
-   "city": "印多尔，中央邦",
-   "prize": null,
-   "start": "2026-12-27",
-   "deadline": null,
-   "end": "2026-12-27",
-   "signup": "upcoming",
-   "description": "构建。创新。合作。12月，在Merry Hacks：Indore将你的想法变为现实——与Stripe一起构建，这是一个由社区驱动的黑客马拉松，汇聚开发者、学生、AI爱好者、创始人及创作者，共度技术、创意与动手创新的一天。由Nerds Room生态系统提供支持，Merry Hacks是结识同行、探索新兴技术、实验AI并转化想法为有意义解决方案的机会。无论你是经验丰富的开发者还是刚开始构建之旅，准备好学习、合作、实验并创造有影响力的事物吧。",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/luma7bd500b3e9a7659bce13f68419e3de7b"
-    }
-   ]
-  },
-  {
    "detail": "# HUMAN TOUCH黑客松\n\n## 1. 比赛简介\n🚀 由Google DeepMind赞助的MIT Media Lab黑客松，旨在打造以人为本的软件未来。参赛者将用一天时间构建使用AI作为思维伙伴的软件，提升用户技能，超越个人能力。\n\n### 背景\n麻省理工学院媒体实验室与Google DeepMind合作，共同推动AI技术的发展和应用，致力于创造一个更加人性化的软件未来。\n\n### 目的\n1. **人机协作新想法**：开发软件原型，提升用户技能，而不仅仅是更好的结果。\n2. **与谷歌AI工具合作**：利用AI Studio和Gemini等工具，扩展人们自身的能力。\n3. **积极的人本AI形象**：通过学生项目，使AI让人们更有能力和控制。\n\n### 主要内容\n参赛者需在一天内构建一个软件项目，该软件应利用AI技术，帮助用户提升技能，实现人机协作。\n\n## 2. 时间安排\n📅 日期：2027年1月14日\n📍 地点：麻省理工学院媒体实验室，剑桥，MA\n\n## 3. 奖金\n💳 奖金：15,000美元\n- 一等奖：6,000美元\n- 二等奖：4,000美元\n- 三等奖：2,000美元\n- 专项奖项：个人成长、能力与精通、集体影响各1,000美元\n\n## 4. 要求\n✅ 参赛者需具备一定的编程和AI技术基础，能够独立完成软件项目。\n\n## 5. 重要细节\n- 申请截止日期：周日，12月27日\n- 申请方式：[立即申请](https://rliu34.github.io/deepmind-hackathon/apply/)\n- 常见问题解答：[阅读常见问题解答](https://rliu34.github.io/deepmind-hackathon/faq/)\n- 地点：麻省理工学院媒体实验室，剑桥，MA",
    "id": "luma81e8aee4d9ce77f1f7e1023c54285972",
    "name": "人文关怀",
@@ -2712,28 +2569,6 @@
     {
      "name": "AI赛事通",
      "url": "https://www.competehub.dev/zh/competitions/luma8d4d7ffceb39d44d030d79ecf4eb03b0"
-    }
-   ]
-  },
-  {
-   "detail": "# ETHChiangmai & Longevity Hackathon 2026 比赛内容概括\n\n## 1. 比赛简介\n🚀 **比赛概述**：ETHChiangmai & Longevity Hackathon 2026是一个聚焦于隐私、长寿、PayFi & RWA以及宇宙-地方主义等领域的黑客松活动。该活动旨在通过实际产品探索如何利用健康数据改善人们的生活，同时保护个人隐私。\n\n🎯 **背景**：ETHChiangmai是一个聚集建设者、研究人员、数字游民和当地社区的地方，致力于推动区块链和长寿技术的发展。\n\n✅ **目的**：鼓励参与者通过创新项目解决健康数据隐私和长寿领域的问题，同时促进社区合作和知识交流。\n\n📚 **主要内容**：\n- **长寿赛道**：探索如何通过技术手段延长人类寿命。\n- **隐私与数据主权赛道**：研究如何保护个人健康数据隐私和数据主权。\n- **PayFi & RWA赛道**：探讨区块链技术在支付和现实资产（RWA）领域的应用。\n- **宇宙-地方主义赛道**：结合宇宙探索和地方社区发展，寻找创新解决方案。\n\n## 2. 时间安排\n📅 **日期**：2026年12月26-27日\n📍 **地点**：4Seas Nimman, 清迈，泰国\n\n## 3. 奖金\n💳 **奖金池**：10,000 USDT\n- 长寿：3,000 USDT\n- 隐私与数据主权：3,000 USDT\n- PayFi & RWA：3,000 USDT\n- 宇宙-地方主义：1,000 USDT\n\n## 4. 要求\n👨‍💻 **参与者**：开发者、设计师、创始人、研究人员、AI爱好者等\n🛠️ **团队规模**：1-4人\n📈 **鼓励AI应用**：鼓励在项目中应用人工智能技术\n\n## 5. 重要细节\n- **报名**：免费参加，可通过Devfolio申请。\n- **主办方**：ETHChiangmai\n- **联系方式**：Telegram、X、网站\n- **合作伙伴**：活动拥有主要赞助商、官方支付赞助商、支持赞助商和社区合作伙伴。\n- **后续活动**：12月28日长寿峰会，12月30日密码朋克会议。",
-   "id": "luma8e615f2b087865e274c07a903f74e4d2",
-   "name": "ETH清迈2026长寿黑客松",
-   "organizer": "ETHCHIANGMAI",
-   "official_url": "https://luma.com/oidh4wlb",
-   "type": "黑客松",
-   "tags": [],
-   "city": "四海尼曼合住办公空间，泰国清迈",
-   "prize": null,
-   "start": "2026-12-26",
-   "deadline": null,
-   "end": "2026-12-27",
-   "signup": "upcoming",
-   "description": "为更健康、更私密、更开放的未来而建设。",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/luma8e615f2b087865e274c07a903f74e4d2"
     }
    ]
   },
@@ -3121,29 +2956,7 @@
    ]
   },
   {
-   "detail": "# Hacksmith Got Builders ! VOL 1 比赛内容概括\n\n## 1. 比赛简介\n🚀 **Hacksmith Got Builders ! VOL 1** 是由 Hacksmith India 主办的一场面向学生、开发者、设计师和初创者的单日建造马拉松和研讨会。活动旨在提供一个平台，让参与者将他们的想法转化为可工作的成果，并解决现实世界中的问题。\n\n**背景**：随着科技的发展，创新和实际应用变得越来越重要。Hacksmith India 致力于培养和促进这种创新精神。\n\n**目的**：\n- 鼓励创新思维和实际应用。\n- 为参与者提供一个展示自己技能和创造力的机会。\n- 解决现实世界中的问题。\n\n**主要内容**：\n- 参与者需在一天内完成一个项目，可以是网站/网络应用、人工智能聊天机器人/助手、学生、创作者或小型企业工具、节省人们时间的自动化、使用ElevenLabs的语音或音频项目等。\n- 项目需使用 ChatGPT Plus 进行开发。\n- 每人将获得 ChatGPT Plus、ElevenLabs Creator 和 Copy Paste Anything 订阅。\n- 获胜者将获得 ElevenLabs Scale/Pro。\n- IIT 帕特纳孵化中心提供项目转化初创研讨会。\n\n## 2. 时间安排\n📅 日期：2026年12月27日\n📍 地点：IIT帕特纳\n🕒 时间：10:00 - 17:00 GMT+5:30\n\n## 3. 奖金\n💳 奖金总额为 ₹9万+，获胜者将获得 ElevenLabs Scale/Pro。\n\n## 4. 要求\n🛠️ 参与者需具备以下要求：\n- 个人参与，无团队\n- 当天建造，12月27日现场完成\n- 使用 ChatGPT Plus 进行开发\n\n## 5. 重要细节\n📌 参与方式：\n- 需要审核报名\n- 欢迎注册\n\n🤝 合作伙伴：\n- Incubation Center, IIT Patna 等\n\n**关于 Hacksmith India**：\nHacksmith India 是一个为建造者举办黑客马拉松、研讨会和聚会的科技社区。如有问题，请联系 community@hacksmiths.in。\n\n立即注册，一起建造！",
-   "id": "lumaeb24bbdf831d677c42bf22bd71ed7d70",
-   "name": "黑客工匠招募建筑师！第1卷",
-   "organizer": "HACKSMITH INDIA",
-   "official_url": "https://luma.com/17aaxsva",
-   "type": "AI大模型赛",
-   "tags": [],
-   "city": "印度 Patna，IIT Patna",
-   "prize": "¥78,000",
-   "start": "2026-12-27",
-   "deadline": null,
-   "end": "2026-12-27",
-   "signup": "upcoming",
-   "description": "学习它。构建它。展示它。IIT Patna一天完成。Hacksmith Got Builders Vol 1 是面向学生、开发者、设计师和首次创业者的单日构建马拉松和研讨会。带一个想法或现场寻找，用ChatGPT Plus自己构建，带着能工作的事物离开。",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/lumaeb24bbdf831d677c42bf22bd71ed7d70"
-    }
-   ]
-  },
-  {
-   "detail": "$19",
+   "detail": "$14",
    "id": "lumaecfaff6e3b05381d96e4a6c2820a52bb",
    "name": "黑客园速跑启动：公开成长，赢得一席之地",
    "organizer": "HACKYARD",
@@ -3421,7 +3234,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "lumaevt-1DRQzwnor86qDP9",
    "name": "建筑与酿造：黑客版 新加坡",
    "organizer": "BUILDERS & BREWS、TAVILY EVENTS、AI BUILDERS",
@@ -3653,7 +3466,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "lumaevt-2tIsRYJnypM7YQN",
    "name": "人工智能黑客松——用AI变革银行业务",
    "organizer": "PERSONAL、ANDREW LEE、EMILY CHEN",
@@ -4058,7 +3871,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "lumaevt-6JqxxX7a4KjRUAf",
    "name": "每月黑客松：AI代理黑客松系列",
    "organizer": "TECHEQUITY AI - SILICON VALLEY、TECHEQUITY AI、SHEENA TU、MAHAN SOLTANZADEH、DAVE NIELSEN、SILICON VALLEY AI HUB",
@@ -5768,7 +5581,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "lumaevt-G6iGQyb0OvOoJBI",
    "name": "电装×液态AI黑客松",
    "organizer": "PERSONAL、YAN、KATSUSKI、SAKO",
@@ -7122,7 +6935,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "lumaevt-R2b238tUVM9VrFv",
    "name": "建筑与酿造：黑客版 墨西哥城",
    "organizer": "BUILDERS & BREWS、TAVILY EVENTS、CHRISTOPHER MARTINEZ",
@@ -7576,7 +7389,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "lumaevt-Sx37ELArSy03kWC",
    "name": "海拔实验室黑客马拉松 | 2027犹他科技周",
    "organizer": "PERSONAL、ALTITUDE LAB、KAPIL SHARMA、CARMEN KIVISILD、DANIEL RODRIGUEZ-GRANROSE",
@@ -8002,7 +7815,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "lumaevt-YJ67macieIllYMo",
    "name": "第一层：3D打印黑客松",
    "organizer": "LOCALHOST:NYC、SOMYA GUPTA、OLIVIA IARMAK、CELIA DAVIS",
@@ -8602,30 +8415,6 @@
     {
      "name": "AI赛事通",
      "url": "https://www.competehub.dev/zh/competitions/lumaevt-bEeCsy5gqica4qn"
-    }
-   ]
-  },
-  {
-   "detail": "# Deploy Holiday Party 🎁 Builders’ 2026 比赛内容概括\n\n## 1. 比赛简介\nDeploy Holiday Party 🎁 Builders’ 2026 是一场由以色列AI建造者第一英语社区举办的年度大型活动。该活动旨在聚集全球的AI开发者、构建者和爱好者，共同庆祝和分享在人工智能领域的创新成果。比赛背景源于社区成员对AI技术的热情和对未来发展的共同关注，目的是促进AI技术的交流与合作，激发更多创新思维和解决方案。\n\n比赛主要内容涵盖以下几个方面：\n- **AI项目展示**：参赛者需提交他们在AI领域的项目，包括但不限于机器学习、深度学习、自然语言处理等。\n- **技术交流**：通过演讲、研讨会和圆桌讨论等形式，分享最新的AI技术和应用案例。\n- **团队协作**：鼓励参赛者组成团队，共同完成项目，提升团队协作能力。\n- **创意竞赛**：设置创意挑战，激发参赛者的创新思维，推动AI技术在各个领域的应用。\n\n## 2. 时间安排\n（此部分内容未提供，故不输出）\n\n## 3. 奖金\n（此部分内容未提供，故不输出）\n\n## 4. 要求\n- **参赛资格**：全球AI开发者、构建者和爱好者均可报名参加。\n- **项目要求**：参赛项目需为原创，且在比赛截止日期前未公开发布。\n- **团队要求**：鼓励团队参赛，但每个团队最多只能有5名成员。\n- **提交材料**：参赛者需提交项目介绍、技术文档、演示视频等材料。\n\n## 5. 重要细节\n- **报名截止日期**：请关注官方通知，确保在截止日期前完成报名。\n- **评审标准**：评审团将根据项目的创新性、技术难度、实际应用价值等方面进行评分。\n- **活动地点**：特拉维夫-雅法，具体地点将在后续通知中公布。\n- **联系方式**：如有疑问，请联系活动组织方。\n\n🚀 Deploy Holiday Party 🎁 Builders’ 2026 比赛是一个展示AI技术成果、交流创新思维的绝佳平台。我们诚挚邀请全球AI爱好者积极参与，共同推动AI技术的发展！",
-   "id": "lumaevt-bGXJxH44rHVgcmq",
-   "name": "部署2026节日派对🎁包装建造者",
-   "organizer": "DEPLOYTLV、MYRON SHNEIDER、GALIA SAMSON",
-   "official_url": "https://luma.com/bq8a2zt3",
-   "type": "黑客松",
-   "tags": [
-    "机器学习/AI"
-   ],
-   "city": "周一.com，以色列特拉维夫-雅法，伊扎克·萨德赫街6号",
-   "prize": null,
-   "start": "2026-12-27",
-   "deadline": null,
-   "end": "2026-12-27",
-   "signup": "upcoming",
-   "description": "以色列首个AI建造英语社区。举办大型活动，每周共事，拥有活跃的WhatsApp群。",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/lumaevt-bGXJxH44rHVgcmq"
     }
    ]
   },
@@ -10183,7 +9972,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "lumaevt-qX1YpPDDjOlleeM",
    "name": "柏林AI建造者聚会 - 1月19日",
    "organizer": "AI BUILDERS、ANDREI MĂRCUŢ、ÆTHOS FOUNDATION",
@@ -10769,7 +10558,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "lumaevt-wXmkfIpbv84pNoo",
    "name": "构建2027：新年，新我 — 人类绽放集体建造挑战 × 游戏实验室 × 社区社交",
    "organizer": "HUMAN BLOOM COLLECTIVE、ADEDUNLA AKERELE-ALE",
@@ -10847,7 +10636,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "lumaevt-wy08C6VTxygdTK7",
    "name": "清河科技聚会 - TIQC黑客马拉松",
    "organizer": "TECH INCUBATOR AT QUEENS COLLEGE EVENTS、TECH INCUBATOR AT QUEENS COLLEGE",
@@ -11380,50 +11169,6 @@
     {
      "name": "AI赛事通",
      "url": "https://www.competehub.dev/zh/competitions/modelscope440"
-    }
-   ]
-  },
-  {
-   "detail": "暂无内容",
-   "id": "modelscope441",
-   "name": "KCD Hangzhou 2026 参会指南",
-   "organizer": "KCD",
-   "official_url": "https://modelscope.cn/events/441",
-   "type": "AI Agent 挑战赛",
-   "tags": [],
-   "city": "线上",
-   "prize": null,
-   "start": "2026-11-24",
-   "deadline": null,
-   "end": "2026-12-27",
-   "signup": "closed",
-   "description": "KCD（Kubernetes Community Days）是 CNCF 旗下的云原生社区技术活动，由全球开发者社区自发组织，聚焦 Kubernetes 及云原生生态的实践与交流。 KCD Hangzhou 2026 将于 11 月 28 日 在杭州云谷之芯举办，上午主论坛邀请一线技术专家做主题分享，下午开设三个平行分论坛，覆盖 Agent 基础设施、大模型推理服务、AI 可观测性等方向，议题来自阿里巴巴、蚂蚁集团、字节跳动、华为、DaoCloud、快手、小红书等企业。 杭州本地面向云原生开发者的年度社区聚会，欢迎到场交流。",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/modelscope441"
-    }
-   ]
-  },
-  {
-   "detail": "暂无内容",
-   "id": "modelscope442",
-   "name": "天禧AI生态局×AGI Bar 知识蒸馏 线下局开启！",
-   "organizer": "LENOVO联想、天禧AI",
-   "official_url": "https://modelscope.cn/events/442",
-   "type": "AI大模型赛",
-   "tags": [],
-   "city": "线上",
-   "prize": null,
-   "start": "2026-11-26",
-   "deadline": null,
-   "end": "2026-12-27",
-   "signup": "closed",
-   "description": "1 月 27 日晚，来 AGI Bar 跟天禧喝一杯。\n不是发布会，不用听课，也不用上台分享。\n现场有：一杯天禧特调、一场没有标准答案的讨论。可以只来喝酒，也可以来吐槽，可以来分享分享你的想法。",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/modelscope442"
     }
    ]
   },
@@ -12042,7 +11787,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "unstop1832178",
    "name": "2026 BuildWithBold 印度全国黑客马拉松",
    "organizer": null,
@@ -12372,7 +12117,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "unstop1847928",
    "name": "英格尼乌姆PRAGYAN'27 - 硬件黑客松",
    "organizer": null,
@@ -12616,7 +12361,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "unstop1887398",
    "name": "VibeX 2.0 – 感应编码黑客松 | 校园谷歌开发者小组",
    "organizer": null,
@@ -12693,7 +12438,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "urls1bb7b401178996e63ecbbca30ed57b04",
    "name": "盐城黑客松",
    "organizer": "OPENCSG（开放传神）×盐东方产业投资集团有限公司",
@@ -12847,7 +12592,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "urlscb7e1ddf89ff51f8d301090c1aa0a626",
    "name": "AI4S黑客松",
    "organizer": "新物种SINOVUM联合主办",
