@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-29",
  "competitions": [
   {
    "id": "aibetas-103",
@@ -159,29 +159,6 @@
     {
      "name": "AIBetas",
      "url": "https://www.aibetas.com/aigc_events/ai-beijing-city-ip-competition-2026"
-    }
-   ]
-  },
-  {
-   "id": "aibetas-686",
-   "name": "2026 AIGC和氏璧奖短视频创作大赛",
-   "organizer": "邯郸市文化广电和旅游局、邯郸市文化投资集团有限公司",
-   "official_url": "https://docs.qq.com/form/page/DQkxLcWVNb21Fa2FI",
-   "type": "AI创作赛",
-   "tags": [
-    "AI视频",
-    "AIGC"
-   ],
-   "city": null,
-   "prize": "作品类奖金合计45万元；一等奖10万元（税费与发放安排待公告）",
-   "start": null,
-   "deadline": "2026-12-28",
-   "end": null,
-   "description": "2026 AIGC和氏璧奖短视频创作大赛面向全国机构、团队和个人征集邯郸主题AI短视频，作品时长1—10分钟，公开通道不收报名费、评审费。作品类奖金合计45万元，一等奖10万元，2026年12月28日23:59截止；当前投稿表要求微信视频号作品链接，每人最多3部。",
-   "sources": [
-    {
-     "name": "AIBetas",
-     "url": "https://www.aibetas.com/aigc_events/handan-heshibi-aigc-video-2026"
     }
    ]
   },
@@ -389,29 +366,6 @@
     {
      "name": "AIBetas",
      "url": "https://www.aibetas.com/aigc_events/aigcasia-world-university-aigc-2027"
-    }
-   ]
-  },
-  {
-   "id": "aibetas-715",
-   "name": "可灵AI Kling 4.5 Preview 动作大片创作赛",
-   "organizer": "可灵AI",
-   "official_url": "https://klingai.com/app/activity-zone/brand-activity?id=961114415074906138",
-   "type": "AI创作赛",
-   "tags": [
-    "AI视频",
-    "AIGC"
-   ],
-   "city": null,
-   "prize": "金奖1万美元及20万灵感值，银奖每位5000美元及10万灵感值，铜奖每位2万灵感值",
-   "start": null,
-   "deadline": "2026-12-28",
-   "end": null,
-   "description": "可灵AI面向全球AI视频创作者征集以动作场面为核心的原创短片，个人或团队均可参赛。作品须主要使用 Kling 4.5 Preview 生成，时长至少45秒。金奖奖励1万美元及20万灵感值，征集截至2026年12月28日。",
-   "sources": [
-    {
-     "name": "AIBetas",
-     "url": "https://www.aibetas.com/aigc_events/kling-45-action-2026"
     }
    ]
   },
