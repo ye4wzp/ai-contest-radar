@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "competitions": [
   {
    "id": "devpost-29135",
@@ -684,7 +684,7 @@
     "国际"
    ],
    "city": "线上",
-   "prize": null,
+   "prize": "$680",
    "start": "2027-01-01",
    "deadline": "2027-01-15",
    "end": "2027-01-15",
@@ -924,7 +924,7 @@
     "国际"
    ],
    "city": "线上",
-   "prize": "$15,000",
+   "prize": "$14,375",
    "start": "2026-12-01",
    "deadline": "2026-12-31",
    "end": "2026-12-31",
@@ -1106,30 +1106,6 @@
    ]
   },
   {
-   "id": "devpost-32335",
-   "name": "NeuroQuest - Exploring the Science of the Mind",
-   "organizer": "GlobalInnovationLeague",
-   "official_url": "https://neuro-quest.devpost.com/",
-   "type": "黑客松",
-   "tags": [
-    "Devpost",
-    "国际"
-   ],
-   "city": "线上",
-   "prize": null,
-   "start": "2026-12-05",
-   "deadline": "2026-12-30",
-   "end": "2026-12-30",
-   "signup": "open",
-   "description": "Devpost 黑客松，主题：Beginner Friendly、Health、Machine Learning/AI",
-   "sources": [
-    {
-     "name": "Devpost",
-     "url": "https://devpost.com/hackathons"
-    }
-   ]
-  },
-  {
    "id": "devpost-32343",
    "name": "AI in Finance: Investing & Financial Decisions",
    "organizer": "Open Health AI Collective",
@@ -1212,7 +1188,7 @@
     "国际"
    ],
    "city": "线上",
-   "prize": null,
+   "prize": "$73,026",
    "start": "2027-01-09",
    "deadline": "2027-02-01",
    "end": "2027-02-01",
@@ -1380,7 +1356,7 @@
     "国际"
    ],
    "city": "线上",
-   "prize": "$67,391",
+   "prize": "$68,651",
    "start": "2027-01-15",
    "deadline": "2027-01-19",
    "end": "2027-01-19",
@@ -1453,7 +1429,7 @@
    ],
    "city": "Hybrid: Las Vegas + Online (TBC)",
    "prize": null,
-   "start": "2027-01-03",
+   "start": "2027-01-06",
    "deadline": "2027-01-10",
    "end": "2027-01-10",
    "signup": "upcoming",

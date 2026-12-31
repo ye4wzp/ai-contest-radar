@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-31",
  "competitions": [
   {
    "id": "aibetas-103",
@@ -205,29 +205,6 @@
     {
      "name": "AIBetas",
      "url": "https://www.aibetas.com/aigc_events/zoucheng-hi-cultural-ai-competition-2026"
-    }
-   ]
-  },
-  {
-   "id": "aibetas-697",
-   "name": "大众创享·诗意读城",
-   "organizer": "镇江文广集团",
-   "official_url": "https://mp.weixin.qq.com/s/7CUArJK3V4ptvMKe_SCqLQ",
-   "type": "AI创作赛",
-   "tags": [
-    "AI视频",
-    "AIGC"
-   ],
-   "city": null,
-   "prize": "一等奖2名：各3000元",
-   "start": null,
-   "deadline": "2026-12-30",
-   "end": null,
-   "description": "大赛简介 镇江，地处长江和京杭大运河交汇处，是一座因江而名、随“运”而兴的国家历史文化名城，是长江、大运河两大 […]",
-   "sources": [
-    {
-     "name": "AIBetas",
-     "url": "https://www.aibetas.com/aigc_events/697"
     }
    ]
   },
