@@ -1,55 +1,8 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "competitions": [
   {
-   "detail": "$19",
-   "id": "angelhackdatabricks-appquest",
-   "name": "数据湖应用挑战赛",
-   "organizer": "DATABRICKS",
-   "official_url": "https://angelhack.com/event/databricks-appquest/",
-   "type": "黑客松",
-   "tags": [],
-   "city": "线上",
-   "prize": "¥5,400",
-   "start": "2026-09-07",
-   "deadline": null,
-   "end": "2026-12-31",
-   "signup": "open",
-   "description": "",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/angelhackdatabricks-appquest"
-    }
-   ]
-  },
-  {
-   "detail": "# 赛题介绍\n🚀 **比赛简介**\n本次比赛聚焦于任务型对话系统中的指代现象，特别是槽值的共指消解。该任务旨在提升对话系统对对话文本的理解能力，要求模型具备远距离依赖建模、多槽值指称识别和上下文感知的共指消解能力。比赛使用中文多领域任务型对话数据集RiSAWOZ，旨在为自然语言处理领域的研究人员和从业者提供高质量数据，推动自然语言理解和人工智能技术的发展。\n\n📚 **数据说明**\n数据集采用jsonlines格式，包含对话ID、对话历史、说话者信息和成分句法分析结果等。对话历史以句子为单位，说话者信息以词为单位标注，成分句法分析结果提供成分的起止位置和类型。此外，还包括命名实体识别结果和共指消解结果。\n\n# 基线系统\n🔗 **基线系统**\n提供基线系统链接，供参赛选手参考和改进。\n\n# 评价指标\n📈 **评价指标**\n包括MUC F1、B3 F1、CEAFφ4 F1和Avg. F1等评价指标，用于评估参赛作品的共指消解性能。\n\n# 奖励设置\n💳 **奖励设置**\n百度飞桨 AI Studio为选手提供免费的Tesla V100 GPU算力，包括每日登录送算力、完成新手引导获算力和分享好友赢算力等。\n\n# 参赛须知补充\n📝 **参赛须知**\n- 公平竞技：禁止抄袭、交换答案、使用多个小号等行为。\n- 组织声明：组委会保留调整比赛规则、判定作弊行为和处置违规行为的权利。\n- 基线模型：参赛选手可以选择在基线模型基础上改进，但不能直接提交基线模型结果。\n- 作品产权：参赛作品知识产权归参赛选手所有，组委会有权用于宣传、出版物等活动。\n\n# 反作弊说明\n⚙️ **反作弊说明**\n- 禁止注册多账户报名。\n- 禁止利用规则漏洞或技术漏洞提高成绩。\n- 接触赛题相关数据的人员提交作品不计入排行榜及评奖。\n- AI Studio将收集选手信息及代码、模型、系统报告用于成绩评定、比赛通知等。",
-   "id": "baidu550",
-   "name": "千言数据集：对话共指消解评测",
-   "organizer": "百度AI STUDIO",
-   "official_url": "https://aistudio.baidu.com/aistudio/competition/detail/550/0/introduction",
-   "type": "数据算法赛",
-   "tags": [
-    "机器学习/AI",
-    "通信"
-   ],
-   "city": "线上",
-   "prize": null,
-   "start": "2022-10-13",
-   "deadline": null,
-   "end": "2026-12-31",
-   "signup": "open",
-   "description": "本评测重要关注任务型对话系统中的对话共指消解，即预测对话中所有提及同一槽值的指代。",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/baidu550"
-    }
-   ]
-  },
-  {
-   "detail": "$19",
+   "detail": "$14",
    "id": "baidu778",
    "name": "基于文心CV大模型的智慧城市视觉多任务识别",
    "organizer": "百度AI STUDIO",
@@ -125,7 +78,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "baidu783",
    "name": "飞桨学习赛：眼底OCT层分割（GOALS挑战赛任务一）",
    "organizer": "百度AI STUDIO",
@@ -151,7 +104,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "baidu784",
    "name": "飞桨学习赛：文档检测优化赛",
    "organizer": "百度AI STUDIO",
@@ -176,7 +129,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "baidu785",
    "name": "飞桨学习赛：水印智能消除赛",
    "organizer": "百度AI STUDIO",
@@ -201,7 +154,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "baidu786",
    "name": "飞桨学习赛：手写文字擦除",
    "organizer": "百度AI STUDIO",
@@ -226,7 +179,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "baidu787",
    "name": "飞桨学习赛：文档图像摩尔纹消除",
    "organizer": "百度AI STUDIO",
@@ -251,7 +204,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "baidu788",
    "name": "飞桨学习赛：乒乓球时序动作定位",
    "organizer": "百度AI STUDIO",
@@ -277,7 +230,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "baidu797",
    "name": "飞桨学习赛：英雄联盟大师预测",
    "organizer": "百度AI STUDIO",
@@ -303,7 +256,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "baidu798",
    "name": "飞桨学习赛：手机行为识别",
    "organizer": "百度AI STUDIO",
@@ -329,7 +282,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "baidu799",
    "name": "飞桨学习赛：吃鸡排名预测挑战赛",
    "organizer": "百度AI STUDIO",
@@ -380,7 +333,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "baidu801",
    "name": "飞桨学习赛：螺旋桨RNA结构预测竞赛",
    "organizer": "百度AI STUDIO",
@@ -405,7 +358,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "baidu802",
    "name": "飞桨学习赛：产品评论观点提取",
    "organizer": "百度AI STUDIO",
@@ -456,7 +409,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "baidu804",
    "name": "飞桨学习赛：花样滑冰选手骨骼点动作识别",
    "organizer": "百度AI STUDIO",
@@ -1183,28 +1136,6 @@
   },
   {
    "detail": "暂无内容",
-   "id": "devpost32230",
-   "name": "HackTheFashion Global'26\n黑客时尚全球'26",
-   "organizer": "AI SKILLS LAB KIET",
-   "official_url": "https://hackthefashion-global-26.devpost.com/",
-   "type": "黑客松",
-   "tags": [],
-   "city": "线上",
-   "prize": "¥36,000",
-   "start": "2026-12-08",
-   "deadline": null,
-   "end": "2026-12-31",
-   "signup": "open",
-   "description": "",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/devpost32230"
-    }
-   ]
-  },
-  {
-   "detail": "暂无内容",
    "id": "devpost32423",
    "name": "学习SPECS掌握AR",
    "organizer": "DEVPOST",
@@ -1226,7 +1157,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "dorahacksbytex-trading-engine",
    "name": "比特源交易引擎黑客松",
    "organizer": "BYTEX",
@@ -1252,7 +1183,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "dorahackslnmhacks9",
    "name": "LNMHacks 9.0\nLNMHacks 9.0",
    "organizer": "LNMHACKS",
@@ -1506,7 +1437,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "innocentive43ee6c7c98fd4802a780c0bb3b09a7a0",
    "name": "寻求水合氯化铝副产物新用途、处理方法及价值链解决方案",
    "organizer": null,
@@ -1863,7 +1794,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "luma37cbc98229b4d3bf7a86b1b78223a020",
    "name": "智能代理黑客松",
    "organizer": "TATIANASF",
@@ -1889,7 +1820,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "luma3ea3ad8ce97b4d060148d61b57873d99",
    "name": "Ctrl+Space黑客松：工作培训、模拟与辅助",
    "organizer": "REACTVISION",
@@ -2054,7 +1985,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "luma49e50ac2efcf00691cc009080e44d1da",
    "name": "欧洲国防科技黑客马拉松——慕尼黑",
    "organizer": "EDTH",
@@ -2249,7 +2180,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "luma72dc829ad62c80f670fcf50f17286ea1",
    "name": "速度恶魔II：金门大奖赛",
    "organizer": "HACKATHON RAPTORS",
@@ -2429,28 +2360,6 @@
     {
      "name": "AI赛事通",
      "url": "https://www.competehub.dev/zh/competitions/luma85d08d08ee10401d0546b263a14f7d17"
-    }
-   ]
-  },
-  {
-   "detail": "# Holiday Hacks 比赛内容概括\n\n## 1. 比赛简介\n🎯 **比赛概述**：Holiday Hacks 是一场为期一个月的线上初创企业打造比赛，旨在鼓励开发者理解、使用并贡献于AI发展。\n\n🚀 **背景**：该比赛由Luma主办，旨在为开发者提供一个平台，让他们能够将AI技术应用于实际项目中，并推动开源社区的发展。\n\n✅ **目的**：通过这个比赛，Luma希望激发开发者的创新思维，促进开源AI技术的发展，并帮助有潜力的初创企业成长。\n\n📚 **主要内容**：\n- 参赛者需组建团队，团队人数少于3人。\n- 项目必须是开源的。\n- 优秀项目将有机会进入加速器计划。\n\n## 2. 时间安排\n📅 **活动时间**：12月1日至12月31日，每天8:30至20:30 GMT-8。\n\n## 3. 奖金\n💳 **奖金信息**：未提供具体奖金信息。\n\n## 4. 要求\n🔍 **参赛要求**：\n- 团队人数少于3人。\n- 项目必须是开源的。\n\n## 5. 重要细节\n📝 **重要细节**：\n- 参赛者需在线报名。\n- 比赛路线待定。\n- 优秀项目将进入加速器计划。",
-   "id": "luma894f96d35143ec8352a6bb4b30fac20f",
-   "name": "假日技巧",
-   "organizer": "OPEN SOURCE FOR AI",
-   "official_url": "https://luma.com/holiday-hacks",
-   "type": "黑客松",
-   "tags": [],
-   "city": "线上",
-   "prize": null,
-   "start": "2026-12-01",
-   "deadline": null,
-   "end": "2026-12-31",
-   "signup": "open",
-   "description": "一个月创建初创公司。\n\n要求：\n  * 团队人数少于3人\n  * 项目必须是开源的\n\n赛道：待定\n本届黑客松的优秀项目将获准入选我们的加速器计划。",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/luma894f96d35143ec8352a6bb4b30fac20f"
     }
    ]
   },
@@ -2719,7 +2628,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "lumab8e89e986286af5361955da8bdfd3a14",
    "name": "戴尔x英伟达黑客松 / 戴尔Pro Max上的本地AI -- 迈阿密",
    "organizer": "BUILDERBASE",
@@ -2880,30 +2789,6 @@
     {
      "name": "AI赛事通",
      "url": "https://www.competehub.dev/zh/competitions/lumadfb216cef5e060d6b1ee0ca1319ebf09"
-    }
-   ]
-  },
-  {
-   "detail": "$14",
-   "id": "lumaecfaff6e3b05381d96e4a6c2820a52bb",
-   "name": "黑客园速跑启动：公开成长，赢得一席之地",
-   "organizer": "HACKYARD",
-   "official_url": "https://luma.com/g2hrbx8v",
-   "type": "工程开发赛",
-   "tags": [
-    "机器学习/AI"
-   ],
-   "city": "线上",
-   "prize": null,
-   "start": "2026-12-21",
-   "deadline": null,
-   "end": "2026-12-31",
-   "signup": "open",
-   "description": "11天。真实数字。公开排行榜。",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/lumaecfaff6e3b05381d96e4a6c2820a52bb"
     }
    ]
   },
@@ -3394,7 +3279,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "lumaevt-2tIsRYJnypM7YQN",
    "name": "人工智能黑客松——用AI变革银行业务",
    "organizer": "PERSONAL、ANDREW LEE、EMILY CHEN",
@@ -3799,7 +3684,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "lumaevt-6JqxxX7a4KjRUAf",
    "name": "每月黑客松：AI代理黑客松系列",
    "organizer": "TECHEQUITY AI - SILICON VALLEY、TECHEQUITY AI、SHEENA TU、MAHAN SOLTANZADEH、DAVE NIELSEN、SILICON VALLEY AI HUB",
@@ -4771,7 +4656,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "lumaevt-CFJblzyBORyJqv0",
    "name": "构建于Claude代码：中级/高级构建者研讨会",
    "organizer": "MN WOMEN IN AI",
@@ -5154,33 +5039,7 @@
    ]
   },
   {
-   "detail": "# Hackyard 比赛内容概括\n\n## 1. 比赛简介\n🚀 Hackyard 是一个汇集来自15+国家的创作者的平台，旨在在线和线下共同打造、展示和庆祝作品。这个比赛的核心目的是提供一个无幻灯片、无演讲的环境，让创作者们能够直接展示他们的产品成果。参赛者无需进行传统的演讲或展示，而是通过实际的产品展示来吸引观众和评委的注意。\n\n比赛背景：Hackyard 致力于推动创新和创意的交流，通过这个比赛，它为全球的创作者提供了一个展示自己才华的舞台。\n\n比赛目的：\n- 鼓励创新和创意\n- 促进全球创作者之间的交流与合作\n- 展示和庆祝优秀作品\n\n主要内容：\n- 参赛者需提交他们的作品，可以是任何形式的产品或项目\n- 作品将在 Hackyard 平台上展示，供全球观众和评委评审\n- 评委将根据创新性、实用性、美观度等方面进行评分\n- 最终获奖者将获得荣誉证书和一定的曝光机会\n\n## 4. 要求\n✅ 参赛者需是来自15+国家的创作者\n✅ 参赛作品需为原创，且未在其他比赛中获奖\n✅ 参赛者需确保作品符合比赛的主题和标准\n✅ 参赛者需同意作品在 Hackyard 平台上展示\n\n## 5. 重要细节\n- 参赛者需在规定时间内提交作品\n- 作品提交后，不得进行任何修改\n- 评委的评分将作为最终结果，不对外公开\n- 获奖者将有机会在 Hackyard 的后续活动中担任评委或嘉宾",
-   "id": "lumaevt-Ec7MhFtc7nxjFZd",
-   "name": "最新提交 2026 · 欢度除夕夜",
-   "organizer": "HACKYARD、SHYAMOL KONWAR、PRANTIK PRATIM MEDHI",
-   "official_url": "https://luma.com/pzbw2836",
-   "type": "黑客松",
-   "tags": [
-    "机器学习/AI",
-    "游戏",
-    "社会公益"
-   ],
-   "city": "印度，卡纳塔克邦，班加罗尔，BTM布局",
-   "prize": null,
-   "start": "2026-12-31",
-   "deadline": null,
-   "end": "2026-12-31",
-   "signup": "upcoming",
-   "description": "无甲板，无闲聊，仅限建造者发货。Hackyard将来自15+国家的制造商聚集一室，线上线下，共同建造、展示和庆祝他们的成果。展示你的作品。",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/lumaevt-Ec7MhFtc7nxjFZd"
-    }
-   ]
-  },
-  {
-   "detail": "$14",
+   "detail": "$19",
    "id": "lumaevt-EeAu3qm6hn6ubZF",
    "name": "2027年BuildArena黑客马拉松",
    "organizer": "BUILDERBASE HACKATHONS、OSCAR BENVENISTE",
@@ -6761,7 +6620,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "lumaevt-R2b238tUVM9VrFv",
    "name": "建筑与酿造：黑客版 墨西哥城",
    "organizer": "BUILDERS & BREWS、TAVILY EVENTS、CHRISTOPHER MARTINEZ",
@@ -7215,7 +7074,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "lumaevt-Sx37ELArSy03kWC",
    "name": "海拔实验室黑客马拉松 | 2027犹他科技周",
    "organizer": "PERSONAL、ALTITUDE LAB、KAPIL SHARMA、CARMEN KIVISILD、DANIEL RODRIGUEZ-GRANROSE",
@@ -7641,7 +7500,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "lumaevt-YJ67macieIllYMo",
    "name": "第一层：3D打印黑客松",
    "organizer": "LOCALHOST:NYC、SOMYA GUPTA、OLIVIA IARMAK、CELIA DAVIS",
@@ -8118,7 +7977,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "lumaevt-apxZzCcFfwwLfxC",
    "name": "建造工坊：从想法到施工图",
    "organizer": "AI DISCUSSION CLUB、LILAH SCHAEFFER、WILLIAM ZHU",
@@ -8317,32 +8176,6 @@
     {
      "name": "AI赛事通",
      "url": "https://www.competehub.dev/zh/competitions/lumaevt-cOGkoWl4E6cQc8K"
-    }
-   ]
-  },
-  {
-   "detail": "# 新年夜AI创客/建造者特刊\n\n## 1. 比赛简介\n🚀 与首尔AI建造者共度新年夜，这是一个专注于智能系统设计、评估和部署的交流活动。活动旨在提供一个平台，让参与者讨论模型与工具、记忆、评估、故障模式、延迟、成本和可靠性等关键议题，并展望2027年的发展趋势。\n\n**背景**：随着人工智能技术的飞速发展，智能系统的设计、评估和部署变得越来越重要。本次活动旨在促进AI领域的专业人士和爱好者之间的交流与合作。\n\n**目的**：\n- 促进AI领域专业人士和爱好者的交流。\n- 讨论智能系统设计、评估和部署的关键议题。\n- 展望2027年AI领域的发展趋势。\n\n**主要内容**：\n- **建造者网络**：讨论2026年趋势、AI失败案例及2027年展望。\n- **设计选择**：比较模型与工具、记忆策略、评估、故障模式、部署权衡。\n\n## 2. 时间安排\n📅 12月31日\n🕗 18:30 - 22:00 GMT+9\n\n## 4. 要求\n✅ 活动参与者需对AI领域有一定了解，并愿意参与讨论和交流。\n\n## 5. 重要细节\n- **地点**：首尔梨泰院派对室贝弗利，13 Itaewon-ro 27ga-gil, Yongsan District, Seoul, South Korea\n- **主办人**：Allan\n- **报名**：欢迎注册参加。",
-   "id": "lumaevt-ceRY2CA7VrfHjHU",
-   "name": "除夕AI创客/建造者特别之夜",
-   "organizer": "PERSONAL、ALLAN",
-   "official_url": "https://luma.com/5as70jtj",
-   "type": "黑客松",
-   "tags": [
-    "机器学习/AI",
-    "机器人",
-    "智能体"
-   ],
-   "city": "伊太园派对室 Beverly，首尔龙山区伊太园路27街5号",
-   "prize": null,
-   "start": "2026-12-31",
-   "deadline": null,
-   "end": "2026-12-31",
-   "signup": "upcoming",
-   "description": "",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/lumaevt-ceRY2CA7VrfHjHU"
     }
    ]
   },
@@ -9572,7 +9405,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "lumaevt-p5Dof5G5v6DgT0M",
    "name": "开发者对话：预算内服务泰国AI | HackMamba 遇见 曼谷 | 嘉宾：OnlyDevs & SEAWEB3",
    "organizer": "PERSONAL、DARPAN KESWANI、KRISTIN STEWART、DYLAN JAY",
@@ -9874,7 +9707,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "lumaevt-rjhFNuDO0RSp32I",
    "name": "建造之夜：AI社区与氛围编码网络展示——欢迎所有技能水平",
    "organizer": "CTRL+ALT+CREATE LIVE: AI / VIBE CODING MEETUPS FOR EVERYONE、CHRIS PIRILLO",
@@ -10865,28 +10698,6 @@
   },
   {
    "detail": "暂无内容",
-   "id": "modelscope394",
-   "name": "AI造游戏，人人都是游戏制作人｜AI+∞开发者创作大赛第三期",
-   "organizer": "魔搭社区、QODER、盛趣游戏",
-   "official_url": "https://modelscope.cn/events/394",
-   "type": "AI大模型赛",
-   "tags": [],
-   "city": "线上",
-   "prize": null,
-   "start": "2026-11-02",
-   "deadline": null,
-   "end": "2026-12-31",
-   "signup": "open",
-   "description": "本期以「AI 造游戏」为主题，邀请你用 AI 创作一款原创游戏，发布到魔搭创空间，让大家点开就能玩。",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/modelscope394"
-    }
-   ]
-  },
-  {
-   "detail": "暂无内容",
    "id": "modelscope395",
    "name": "DDC2026地瓜机器人开发者大会招募开启！",
    "organizer": "地瓜机器人",
@@ -11092,7 +10903,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "unstop1782514",
    "name": "CMR黑客松4.0",
    "organizer": null,
@@ -11518,7 +11329,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "unstop1832178",
    "name": "2026 BuildWithBold 印度全国黑客马拉松",
    "organizer": null,
@@ -11823,7 +11634,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "unstop1847928",
    "name": "英格尼乌姆PRAGYAN'27 - 硬件黑客松",
    "organizer": null,
@@ -12093,57 +11904,6 @@
    ]
   },
   {
-   "detail": "# “诗文里的滁州”AI创作挑战赛\n\n## 1. 比赛简介\n🚀 由滁州市委宣传部、滁州市委网信办、滁州市文旅局、滁州市妇联、滁州市文联主办的“诗文里的滁州”全网AI创作挑战赛，旨在探寻亭城人文底蕴，让诗文中的滁州意象重新“活”起来。活动鼓励创作者以AI为媒介，追先贤足迹、撷江淮灵秀，用崭新的创意表达唤醒、续写滁州绵延千年的诗境风华。\n\n## 2. 时间安排\n📅 活动将持续至2026年12月31日。\n\n## 3. 奖金\n💳 比赛奖金丰厚，具体金额未提及。\n\n## 4. 要求\n✅ 参赛作品须使用AI工具生成，结合滁州诗文意境，画面须融入滁州元素。\n✅ 创作内容须紧扣主题，将古典诗韵与AI创意深度融合，弘扬传统文化，传递正能量。\n✅ 尊重史实与历史人物，二创不得恶意歪曲、抹黑历史人物与典故。\n✅ 强化AI创作规范，作品需使用已完成国家备案的生成式AI模型创作，AIGC占比≥70%。\n✅ 落实AI合规披露，严格执行《人工智能生成合成内容标识办法》，AI生成内容必须明确标识，杜绝抄袭、侵权素材。\n✅ 保障版权合法合规，作品必须原创合规，不得侵犯他人著作权及其他合法权益。\n✅ 创作形式开放包容，风格不限，古风、Q版漫剧、氛围感写意等形式都可以。\n\n## 5. 重要细节\n🤝 不限年龄、不限职业、不限专业！短视频博主、AI爱好者、学生及广大网民均可参与。\n👨‍💻 同一参赛者（个人/团队）仅计一次参赛资格，可提交多幅/多部作品参与评选，但最终仅可获得一个奖项。\n🛠️ 以团队形式参赛，团队作者限5人以内，须指定1名主创成员作为报名联系人，人员不得跨团队重复报送。",
-   "id": "urls1317760afa7459ee8826f92468f0669d",
-   "name": "万元奖金已就位！‘诗文里的滁州’AI创作挑战赛火热进行中",
-   "organizer": "滁州市委网信办",
-   "official_url": "https://mp.weixin.qq.com/s/krBQjmhb0y4a31cADr47gw",
-   "type": "AI大模型赛",
-   "tags": [
-    "机器学习/AI",
-    "艺术/设计",
-    "计算机视觉"
-   ],
-   "city": "安徽",
-   "prize": null,
-   "start": "2026-12-01",
-   "deadline": null,
-   "end": "2026-12-31",
-   "signup": "open",
-   "description": "",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/urls1317760afa7459ee8826f92468f0669d"
-    }
-   ]
-  },
-  {
-   "detail": "# 重磅赛事｜2026“AI生成世界”——AI图像图形技术创新大赛火热报名中！\n\n## 1. 比赛简介\n近年来，人工智能成为国家战略核心力量，政策驱动下需加快技术创新、基础攻关与人才培养。在此背景下，中国图像图形学会发起2026年“AI生成世界”——AI图像图形技术创新大赛，旨在推动AI图像图形技术创新，培养相关领域人才。\n\n**比赛背景**： \n- 人工智能成为国家战略核心力量\n- 政策驱动下需加快技术创新、基础攻关与人才培养\n\n**比赛目的**：\n- 推动AI图像图形技术创新\n- 培养相关领域人才\n\n**主要内容**：\n- 开放双赛道：AI生成图像赛道和AI生成视频赛道\n- 参赛对象：全国高校在校大学生（包含研究生、本科生、专科生、高职高专等，不限专业）\n- 报名时间：即日起-12月31日\n- 作品提交时间：8月31日-10月31日（第二场）、11月1日-12月31日（第三场）\n- 考察内容：AI生成图像和AI生成视频\n- 奖项设置：一、二、三等奖及成功参赛奖\n\n## 2. 时间安排\n- 报名时间：即日起-12月31日\n- 第二场作品提交时间：8月31日-10月31日\n- 第三场作品提交时间：11月1日-12月31日\n\n## 3. 奖金\n（无奖金信息）\n\n## 4. 要求\n- 参赛对象：全国高校在校大学生（包含研究生、本科生、专科生、高职高专等，不限专业）\n- 作品要求：AI生成图像或AI生成视频\n- 评估标准：图像/视频质量、创意性、技术实现等\n\n## 5. 重要细节\n- 报名后无需选择场次，作品提交时间决定所参与的场次\n- 比赛为平行赛事，效力相同仅时间不同\n- 报名后只能选择一场参与\n- 成功参赛奖：完整参与竞赛并获得60分以上可获得该奖项",
-   "id": "urls1a786964b3e2e6169add286be5879354",
-   "name": "2026“AI生成世界”——AI图像图形技术创新大赛",
-   "organizer": "中国图像图形学会",
-   "official_url": "https://mp.weixin.qq.com/s/o-aOCFojeiY-hn6vy60Emw",
-   "type": "AI大模型赛",
-   "tags": [
-    "计算机视觉",
-    "机器学习/AI"
-   ],
-   "city": "线上",
-   "prize": null,
-   "start": "2026-09-22",
-   "deadline": null,
-   "end": "2026-12-31",
-   "signup": "open",
-   "description": "近年来，人工智能已成为国家战略核心力量，政策驱动下需加快技术创新、基础攻关与人才培养，重点突破多模态数据处理与内容生成等前沿技术，最终赋能实体经济高质量发展。",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/urls1a786964b3e2e6169add286be5879354"
-    }
-   ]
-  },
-  {
    "detail": "$14",
    "id": "urls1bb7b401178996e63ecbbca30ed57b04",
    "name": "盐城黑客松",
@@ -12222,32 +11982,6 @@
    ]
   },
   {
-   "detail": "# 2026首届江苏省消防宣传AIGC短视频创作大赛\n\n## 1. 比赛简介\n首届江苏省消防宣传AIGC短视频创作大赛旨在探索AI宣传新实践，拓宽消防安全科普的传播渠道。比赛由中共江苏省委宣传部、中共江苏省委网络安全和信息化委员会办公室等主办，江苏省广播电视总台承办。参赛者需运用AIGC工具创作短视频，传递消防安全知识，让消防安全走进千家万户。\n\n## 2. 时间安排\n- 设计赛：2026年12月8日 17:45 北京\n- 作品征集：截至2026年12月31日24时\n- 网络投票：2027年1月1日至20日\n- 专家评审：1月21日起\n\n## 3. 奖金\n大赛将评选出好作品30部，其中最佳作品奖1部、优秀作品奖2部、优质作品奖3部；另设最佳创意奖、最佳传播奖、最佳视觉效果奖各1部，优秀组织奖若干。奖金丰厚，并由主办单位颁发证书、奖杯、奖牌。\n\n## 4. 要求\n- 参赛对象：个人、团队、单位均可参赛，团队参赛须明确1名负责人。\n- 创作方向：聚焦五类重点领域，每部作品限报一类。\n- 作品规格：单条短视频作品15秒至2分钟；系列短剧3至10集、总时长不超过10分钟。作品分辨率应选720P或1080P，横屏竖屏不限，需采用MP4（H.264）格式。\n- 技术规范：作品中人工智能生成合成内容务必按照《人工智能生成合成内容标识办法》进行标注。\n- 语言字幕：语种不限，非中文作品需配中文字幕。\n\n## 5. 重要细节\n- 参赛作品须符合大赛主题，遵守相关法律法规，内容积极健康，消防知识准确。\n- 参赛作品须为个人或团队创作的原创作品，版权明晰，无争议。\n- 参赛材料以邮箱系统记录时间为准，参赛作品以最后一次提交为准。\n- 本次大赛不收取任何费用。\n- 参赛作品所涉名誉权、肖像权、著作权等法律责任，由参赛者承担。\n- 咨询邮箱：jsxfai@qq.com",
-   "id": "urls6e3355774f84b9abca8653d661f71252",
-   "name": "2026首届江苏省消防宣传AIGC短视频创作大赛",
-   "organizer": "中共江苏省委宣传部、中共江苏省委网络安全和信息化委员会办公室、江苏省人力资源和社会保障厅、江苏省数据局、江苏省广播电视局、江苏省消防救援总队",
-   "official_url": "https://mp.weixin.qq.com/s/fs7Ld-MLIS5uYalQqnaVdw",
-   "type": "AI大模型赛",
-   "tags": [
-    "机器学习/AI",
-    "计算机视觉",
-    "社会公益"
-   ],
-   "city": "北京",
-   "prize": null,
-   "start": "2026-12-01",
-   "deadline": null,
-   "end": "2026-12-31",
-   "signup": "open",
-   "description": "当消防宣传遇上人工智能，会碰撞出怎样精彩的创意灵感？为探索AI宣传新实践，拓宽消防安全科普的传播渠道，首届江苏省消防宣传AIGC短视频创作大赛参赛作品广泛征集中！我们诚邀广大创作者、爱好者大展身手，灵活运用AIGC工具，用短视频诉说消防声音、传递安全提醒，让消防安全走进千家万户。",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/urls6e3355774f84b9abca8653d661f71252"
-    }
-   ]
-  },
-  {
    "detail": "# 全球AI黑客松大赛\n\n## 1. 比赛简介\n🚀 **比赛背景**：由剑桥大学学生黑客松社团 Hackbridge 与香港 neXus 联合发起，OpenI启智社区作为合作伙伴，旨在汇聚全球AI创新智慧，推动产业与商业模式变革。\n\n🎯 **比赛目的**：汇聚全球青年智慧，推动产业与商业模式变革，让来自不同国家和地区、不同学校、不同专业的年轻人组队，用AI回应真实世界的问题。\n\n📚 **主要内容**：\n- **赛道**：六大赛道，包括世界模型AI、可解释与安全、科学智能、语音与多模态、产业落地、高中生专属赛道。\n- **参赛对象**：面向任何高校、任何专业，3-5人一队，跨校跨专业；高中生专属赛道只向高中生开放。\n- **赛程**：分为线上初赛、广州半决赛和剑桥总决赛。\n- **资源**：OpenI启智社区提供一站式AI开发平台及澎湃算力支持，助力开发者释放创新潜能。\n\n## 2. 时间安排\n- **线上初赛**：2026年12月 - 2027年1月\n- **广州半决赛**：2027年1月22-24日\n- **剑桥总决赛**：半决赛之后，具体时间以正式通知为准\n\n## 4. 要求\n- **团队组成**：3-5人一队，跨校跨专业\n- **作品提交**：线上初赛提交代码与说明或演示视频\n- **半决赛**：200支队伍、1000名选手同场，初评、复评、擂台夜、排名赛\n\n## 5. 重要细节\n- **算力支持**：OpenI启智社区提供一站式AI开发平台，汇聚国内外23款算力，报名成功可领取赛事启动资源包，进入半决赛可领取赛事冲刺资源包。\n- **评委**：评委席上有香港大学、剑桥大学、Google DeepMind 与 OpenAI 的研究者。\n- **报名方式**：大赛官网、大赛报名、注册 OpenI 启智社区。",
    "id": "urlsc8d319c5431202f71c1e9431253af5bd",
    "name": "全球AI黑客松大赛",
@@ -12274,7 +12008,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "urlscb7e1ddf89ff51f8d301090c1aa0a626",
    "name": "AI4S黑客松",
    "organizer": "新物种SINOVUM联合主办",
@@ -12298,7 +12032,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "urlse0d4b087ddff11e7a8c76e66adf6c78b",
    "name": "最高5000元！邹城这场大赛即将开始报名！",
    "organizer": "中共邹城市委宣传部、邹城市文化和旅游局、邹城市融媒体中心",

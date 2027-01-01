@@ -1,98 +1,6 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "competitions": [
-  {
-   "id": "aibetas-103",
-   "name": "粤港澳大湾区AIGC短剧制作征集大赛",
-   "organizer": "广州妙笔华章文化传媒有限公司、广州广播电视大学",
-   "official_url": "https://docs.qq.com/form/page/DUktrRENKakxsbHBm",
-   "type": "AI创作赛",
-   "tags": [
-    "AI视频",
-    "AIGC"
-   ],
-   "city": null,
-   "prize": null,
-   "start": null,
-   "deadline": "2026-12-31",
-   "end": null,
-   "description": "大赛主题 大赛简介 大赛以国家网络视听领域最新政策为指引，立足AI技术与文艺创作的深度融合，聚焦粤港澳大湾区（ […]",
-   "sources": [
-    {
-     "name": "AIBetas",
-     "url": "https://www.aibetas.com/aigc_events/103"
-    }
-   ]
-  },
-  {
-   "id": "aibetas-631",
-   "name": "B站AI创造公开赛S2",
-   "organizer": "哔哩哔哩",
-   "official_url": "https://www.bilibili.com/blackboard/era/StMnSSLw06phBtHM.html",
-   "type": "创意应用赛",
-   "tags": [
-    "AI应用",
-    "AIGC"
-   ],
-   "city": null,
-   "prize": "按公布名额合计220万元税前奖金；一等奖100万元",
-   "start": null,
-   "deadline": "2026-12-31",
-   "end": null,
-   "description": "B站AI创造公开赛S2面向哔哩哔哩全体用户，征集以AI工具为核心创造的可运行、可交互产品及原创展示视频。一等奖税前奖金100万元，活动自2026年10月24日开始持续进行，截止时间将由官方至少提前30个自然日另行公告。",
-   "sources": [
-    {
-     "name": "AIBetas",
-     "url": "https://www.aibetas.com/aigc_events/bilibili-ai-creation-open-competition-s2-2026"
-    }
-   ]
-  },
-  {
-   "id": "aibetas-641",
-   "name": "“阳光下的红十字”河北省首届公益AI创作大赛作品征集启事",
-   "organizer": "河北广播电视台新闻广播、河北省红十字会",
-   "official_url": "https://mp.weixin.qq.com/s/ATRO2zjd-ScZIJ_NrdBXHQ",
-   "type": "AI创作赛",
-   "tags": [
-    "综合创作",
-    "AIGC"
-   ],
-   "city": null,
-   "prize": "大赛设最佳奖项若干名",
-   "start": null,
-   "deadline": "2026-12-31",
-   "end": null,
-   "description": "用AI传递温度，以创意致敬生命。 为弘扬“人道、博爱、奉献”的红十字精神，深入挖掘燕赵大地上的感人故事，河北广 […]",
-   "sources": [
-    {
-     "name": "AIBetas",
-     "url": "https://www.aibetas.com/aigc_events/641"
-    }
-   ]
-  },
-  {
-   "id": "aibetas-661",
-   "name": "“用AI讲好潍坊故事”潍坊AIGC创意视频大赛",
-   "organizer": "潍坊市融媒体中心、潍坊银行",
-   "official_url": "https://www.wfcmw.cn/334165/2026/11/45559397.html",
-   "type": "AI创作赛",
-   "tags": [
-    "AI视频",
-    "AIGC"
-   ],
-   "city": null,
-   "prize": "一等奖1名、二等奖3名、三等奖5名，均含奖金；具体金额及税务口径未公布",
-   "start": null,
-   "deadline": "2026-12-31",
-   "end": null,
-   "description": "潍坊AIGC创意视频大赛面向社会征集30—180秒原创AI视频，个人、团队和单位均可参加，设文脉潍坊、活力潍坊、山海潍坊、温暖潍坊四个创作方向。大赛设一、二、三等奖等多个奖项，奖金金额尚未公布，作品征集截至2026年12月底。",
-   "sources": [
-    {
-     "name": "AIBetas",
-     "url": "https://www.aibetas.com/aigc_events/weifang-aigc-video-competition-2026"
-    }
-   ]
-  },
   {
    "id": "aibetas-673",
    "name": "一等奖10万！微博短剧年度AI创作大赛【微博AI片场】重磅启幕",
@@ -113,29 +21,6 @@
     {
      "name": "AIBetas",
      "url": "https://www.aibetas.com/aigc_events/weibo-short-drama-ai-creation-competition-2026"
-    }
-   ]
-  },
-  {
-   "id": "aibetas-680",
-   "name": "2026镇江首届AIGC视频创作大赛",
-   "organizer": "镇江高新技术产业开发区管委会、镇江市文化广电和旅游局、镇江市人力资源和社会保障局、镇江市总工会、共青团镇江市委员会、镇江市中国电信股份有限公司镇江分公司",
-   "official_url": "https://www.actiontv.cn/event/26fb4cbacba3495b88b8188f98c26f4f",
-   "type": "AI创作赛",
-   "tags": [
-    "AI视频",
-    "AIGC"
-   ],
-   "city": null,
-   "prize": "最高单项15,000元（税前）＋200,000积分，奖项不重复",
-   "start": null,
-   "deadline": "2026-12-31",
-   "end": null,
-   "description": "“创新视界·心宜镇江”2026镇江首届AIGC视频创作大赛面向个人及团队，征集至少1分钟的原创AI视频，内容不少于60%须通过Action平台创作并公开画布。最高单项15,000元税前现金奖励，投稿截至2026年12月31日23:59（北京时间）。",
-   "sources": [
-    {
-     "name": "AIBetas",
-     "url": "https://www.aibetas.com/aigc_events/zhenjiang-aigc-video-competition-2026"
     }
    ]
   },
@@ -205,52 +90,6 @@
     {
      "name": "AIBetas",
      "url": "https://www.aibetas.com/aigc_events/zoucheng-hi-cultural-ai-competition-2026"
-    }
-   ]
-  },
-  {
-   "id": "aibetas-701",
-   "name": "FlovaAI×HappyWan×阿里云AI视频创作大赛",
-   "organizer": "FlovaAI、HappyWan、阿里云（联合发起）",
-   "official_url": "https://flova-team.feishu.cn/share/base/form/shrcnMJ2D4JPZS8VVSLc7ph2tWg",
-   "type": "AI创作赛",
-   "tags": [
-    "AI视频",
-    "AIGC"
-   ],
-   "city": null,
-   "prize": "现金总奖池50万元（税前）；全场大奖50万元×1，须达100万有效赞；仅大奖空缺时启动5万元×最多10人优质作品奖",
-   "start": null,
-   "deadline": "2026-12-31",
-   "end": null,
-   "description": "FlovaAI、HappyWan与阿里云联合发起AI视频创作大赛，征集不少于3分钟的原创视频，题材不限。现金总奖池50万元税前，全场大奖须达到100万有效点赞；仅大奖空缺时启动优质作品奖。投稿及数据统计于2026年12月31日23:59截止。",
-   "sources": [
-    {
-     "name": "AIBetas",
-     "url": "https://www.aibetas.com/aigc_events/flova-happywan-aliyun-video-competition-2026"
-    }
-   ]
-  },
-  {
-   "id": "aibetas-703",
-   "name": "首届江苏省消防宣传AIGC短视频创作大赛",
-   "organizer": "中共江苏省委宣传部、中共江苏省委网络安全和信息化委员会办公室、江苏省人力资源和社会保障厅、江苏省数据局、江苏省广播电视局、江苏省消防救援总队",
-   "official_url": "https://mp.weixin.qq.com/s/zELDZd-TxUtO84KPkaTe5g",
-   "type": "AI创作赛",
-   "tags": [
-    "AI视频",
-    "AIGC"
-   ],
-   "city": null,
-   "prize": "设奖金（具体金额未公布），并颁发证书、奖杯、奖牌",
-   "start": null,
-   "deadline": "2026-12-31",
-   "end": null,
-   "description": "首届江苏省消防宣传AIGC短视频创作大赛围绕“AI赋新能 安全入人心”，面向个人、团队和单位征集五类消防主题短视频及系列短剧，不限创作平台、不收费用。设奖金及证书等奖励，具体金额未公布，作品于2026年12月31日24时截止征集。",
-   "sources": [
-    {
-     "name": "AIBetas",
-     "url": "https://www.aibetas.com/aigc_events/jiangsu-fire-aigc-video-competition-2026"
     }
    ]
   },
