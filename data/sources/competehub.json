@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "competitions": [
   {
    "detail": "$14",
@@ -28,7 +28,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "baidu780",
    "name": "基于文心NLP大模型的阅读理解可解释评测",
    "organizer": "百度AI STUDIO",
@@ -78,7 +78,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "baidu783",
    "name": "飞桨学习赛：眼底OCT层分割（GOALS挑战赛任务一）",
    "organizer": "百度AI STUDIO",
@@ -104,7 +104,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "baidu784",
    "name": "飞桨学习赛：文档检测优化赛",
    "organizer": "百度AI STUDIO",
@@ -129,7 +129,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "baidu785",
    "name": "飞桨学习赛：水印智能消除赛",
    "organizer": "百度AI STUDIO",
@@ -154,7 +154,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "baidu786",
    "name": "飞桨学习赛：手写文字擦除",
    "organizer": "百度AI STUDIO",
@@ -204,7 +204,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "baidu788",
    "name": "飞桨学习赛：乒乓球时序动作定位",
    "organizer": "百度AI STUDIO",
@@ -256,7 +256,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "baidu798",
    "name": "飞桨学习赛：手机行为识别",
    "organizer": "百度AI STUDIO",
@@ -333,7 +333,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "baidu801",
    "name": "飞桨学习赛：螺旋桨RNA结构预测竞赛",
    "organizer": "百度AI STUDIO",
@@ -409,7 +409,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "baidu804",
    "name": "飞桨学习赛：花样滑冰选手骨骼点动作识别",
    "organizer": "百度AI STUDIO",
@@ -434,7 +434,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "baidu805",
    "name": "飞桨学习赛：视杯视盘分割（GAMMA挑战赛任务三）",
    "organizer": "百度AI STUDIO",
@@ -460,7 +460,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "baidu806",
    "name": "飞桨学习赛：黄斑中央凹定位（GAMMA挑战赛任务二）",
    "organizer": "百度AI STUDIO",
@@ -1157,7 +1157,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "dorahacksbytex-trading-engine",
    "name": "比特源交易引擎黑客松",
    "organizer": "BYTEX",
@@ -1183,7 +1183,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "dorahackslnmhacks9",
    "name": "LNMHacks 9.0\nLNMHacks 9.0",
    "organizer": "LNMHACKS",
@@ -1209,7 +1209,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "dorahackssolieum-testnet-bounty",
    "name": "索利乌姆 - Solana Layer2 测试网建设赏金",
    "organizer": "SOLIEUM",
@@ -1386,7 +1386,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "huawei1300000328",
    "name": "openJiuwen智能体创新大赛",
    "organizer": "华为技术有限公司",
@@ -1437,7 +1437,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "innocentive43ee6c7c98fd4802a780c0bb3b09a7a0",
    "name": "寻求水合氯化铝副产物新用途、处理方法及价值链解决方案",
    "organizer": null,
@@ -1959,7 +1959,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "luma480eabccc4227f9fb82dbe475cba0fb9",
    "name": "苔藓推断黑客松（普纳版）",
    "organizer": "AI HOUSE",
@@ -2180,7 +2180,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "luma72dc829ad62c80f670fcf50f17286ea1",
    "name": "速度恶魔II：金门大奖赛",
    "organizer": "HACKATHON RAPTORS",
@@ -3407,32 +3407,6 @@
    ]
   },
   {
-   "detail": "# Grok Bot Hackathon Toronto - December\n\n## 1. 比赛简介\nGrok Bot Hackathon Toronto - December 是一个专注于AI自动化的编程马拉松活动。该活动在多伦多的800 Bay举行，旨在提供一个平台，让参与者学习如何使用Grok Bot自动化生活，并分享AI自动化的经验。活动内容包括专题讨论、编程马拉松、展示和评审等环节。\n\n**背景**：随着人工智能技术的不断发展，自动化生活已成为可能。Grok Bot是一个强大的自动化工具，可以帮助用户实现日常任务的自动化。\n\n**目的**：\n- 提供一个学习使用Grok Bot的平台。\n- 分享AI自动化的经验。\n- 促进参与者之间的交流与合作。\n\n**主要内容**：\n- 专题讨论：专家分享AI自动化的经验和技巧。\n- 编程马拉松：参与者使用Grok Bot进行编程，实现自动化任务。\n- 展示和评审：参与者展示自己的项目，并由专家进行评审。\n- 自由交流：参与者之间交流心得和经验。\n\n## 2. 时间安排\n- 5:30 - 自由交流\n- 6:00 - 专题讨论\n- 6:30 - 编程马拉松\n- 8:00 - 展示和评审\n- 8:30 - 活动结束\n\n## 4. 要求\n- 参与者需携带笔记本电脑。\n- 活动需提前注册。\n- 活动需审核报名。\n\n## 5. 重要细节\n- 活动地点：多伦多的800 Bay。\n- 主办方：Neerav、Jia & Kaan。\n- 志愿者团队：Dhanush、Kurt、Daniel、Ruhao、Monica、Mariia、Sahil、Shreya。\n- 活动时间：GMT-5 17:30 - 20:30。",
-   "id": "lumaevt-3P2NRSiQaEanrxw",
-   "name": "多伦多Grok Bot黑客松 - 12月",
-   "organizer": "SPACEXSI FOR TORONTO、CANADA、JIA MING HUANG",
-   "official_url": "https://luma.com/764wucsf",
-   "type": "黑客松",
-   "tags": [
-    "机器学习/AI",
-    "生活技巧",
-    "生产力/效率"
-   ],
-   "city": "多伦多，安大略省",
-   "prize": null,
-   "start": "2026-12-31",
-   "deadline": null,
-   "end": "2027-01-01",
-   "signup": "upcoming",
-   "description": "SpaceX活动在多伦多，加拿大",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/lumaevt-3P2NRSiQaEanrxw"
-    }
-   ]
-  },
-  {
    "detail": "# HCBA x Buerk Center: Health Innovation Challenge Team Mixer 比赛内容概括\n\n## 1. 比赛简介\n🚀 **比赛背景**：HCBA（医疗保健与生物技术协会）和伯克创业中心联合举办，旨在寻找有潜力的健康创新项目。\n🎯 **比赛目的**：鼓励跨学科团队合作，推动健康领域的创新项目发展。\n📚 **主要内容**：活动将简要介绍2027年霍洛蒙健康创新挑战赛，并提供一个平台让有健康想法但需要队友的参与者与来自不同领域的同学交流，共同创造。\n\n## 2. 时间安排\n(无具体时间安排信息)\n\n## 3. 奖金\n(无奖金信息)\n\n## 4. 要求\n✅ **参与者资格**：仅限UW研究生和职业学生。\n✅ **报名方式**：使用UW邮箱报名并告知您的专业。\n\n## 5. 重要细节\n🌍 **地点**：Founders Hall (FNDR), 4215 E Stevens Way NE, Seattle, WA 98195, USA\n📅 **申请截止日期**：1月25日\n🤝 **主办方**：医疗保健与生物技术协会（HCBA）和伯克创业中心\n👨‍💻 **联系方式**：Riley Hsia，联系主办人获取更多信息。",
    "id": "lumaevt-3ZpH1dobC0fo8oZ",
    "name": "HCBA x Buerk中心：健康创新挑战赛团队混合",
@@ -3635,31 +3609,6 @@
    ]
   },
   {
-   "detail": "# Humanoid Hack Countdown 比赛内容概括\n\n## 1. 比赛简介\n🚀 **Humanoid Hack Countdown** 是一场专注于真实机器人应用开发的国际性黑客松活动。该比赛由Orboh主办，旨在鼓励开发者创造和展示他们的机器人应用。比赛背景是机器人技术的快速发展，以及其在各个领域的潜在应用。比赛目的在于激发创新思维，推动机器人技术的实际应用，并促进全球开发者之间的交流与合作。\n\n比赛的主要内容是参与者需要开发能够实现特定功能的机器人应用。这些应用可以是用于教育、娱乐、医疗、工业自动化等领域的。比赛鼓励参与者发挥创意，利用现有的机器人平台和技术，开发出具有实际应用价值的机器人解决方案。\n\n## 4. 要求\n✅ 参赛者需要具备一定的机器人技术基础，包括编程、机械设计、电子工程等相关知识。\n✅ 参赛者需在规定时间内完成机器人应用的开发，并提交相应的演示视频和文档。\n✅ 参赛作品需符合比赛主题，具有创新性和实用性。\n\n## 5. 重要细节\n🌍 比赛将在东京，日本举行。\n📅 比赛时间：2027年1月1日，具体时间待定。\n👨‍💻 报名已截止，活动详情待定，请关注官方更新。",
-   "id": "lumaevt-5b1pvrOOA5KeN9j",
-   "name": "人形黑客倒计时",
-   "organizer": "HUMANOID HACK、SOTA MIYAJIMA",
-   "official_url": "https://luma.com/wbrzxhmc",
-   "type": "黑客松",
-   "tags": [
-    "机器人",
-    "机器学习/AI"
-   ],
-   "city": "东京，日本",
-   "prize": null,
-   "start": "2026-12-31",
-   "deadline": null,
-   "end": "2027-01-01",
-   "signup": "upcoming",
-   "description": "Orboh举办的仿人机器人黑客松系列。开发者在实际仿人机器人上构建真实应用——东京、新加坡等地。详情及报名：https://www.orboh.com/ja/humanoidhack",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/lumaevt-5b1pvrOOA5KeN9j"
-    }
-   ]
-  },
-  {
    "detail": "# Builders & Operators Dinner in Stockholm 比赛内容概括\n\n## 1. 比赛简介\n🎯 **比赛概述**： Builders & Operators Dinner in Stockholm 是一场由 Kiran Modi、Christian Eggert 和 Neil S W Murray 主办的高端晚宴活动。该活动旨在为行业内的建造师和运营商提供一个交流的平台，共同探讨行业趋势、分享经验，并建立业务联系。\n\n🌍 **背景**： 随着全球经济的发展，建筑和运营行业面临着诸多挑战和机遇。为了促进这一领域内的交流与合作，主办方决定举办这场晚宴。\n\n👨‍💻 **目的**： \n- 促进建造师和运营商之间的交流与合作。\n- 分享行业最佳实践和最新趋势。\n- 建立业务联系，拓展人脉资源。\n\n📚 **主要内容**：\n- 行业专家分享经验与见解。\n- 圆桌讨论，深入探讨行业热点话题。\n- 网络交流，拓展人脉资源。\n\n## 2. 时间安排\n📅 **活动时间**： 1月14日 18:30 - 21:30 GMT+1\n\n## 3. 奖金\n💳 **奖金信息**： 暂无奖金信息。\n\n## 4. 要求\n🔍 **报名要求**： \n- 需要审核报名资格。\n- 活动面向建筑和运营行业的专业人士。\n\n## 5. 重要细节\n📝 **重要提示**：\n- 活动地点：Stockholm, Sweden\n- 主办人：Kiran Modi, Christian Eggert, Neil S W Murray\n- 参与人数：13人\n- 报名方式：点击报名链接，提交相关信息，等待审核。",
    "id": "lumaevt-62KiJYdzW8aHxCK",
    "name": "斯德哥尔摩建筑商与运营商晚宴",
@@ -3684,7 +3633,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "lumaevt-6JqxxX7a4KjRUAf",
    "name": "每月黑客松：AI代理黑客松系列",
    "organizer": "TECHEQUITY AI - SILICON VALLEY、TECHEQUITY AI、SHEENA TU、MAHAN SOLTANZADEH、DAVE NIELSEN、SILICON VALLEY AI HUB",
@@ -4312,7 +4261,7 @@
    "start": "2027-01-01",
    "deadline": null,
    "end": "2027-01-03",
-   "signup": "upcoming",
+   "signup": "open",
    "description": "",
    "sources": [
     {
@@ -5317,7 +5266,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "lumaevt-G6iGQyb0OvOoJBI",
    "name": "电装×液态AI黑客松",
    "organizer": "PERSONAL、YAN、KATSUSKI、SAKO",
@@ -6620,7 +6569,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "lumaevt-R2b238tUVM9VrFv",
    "name": "建筑与酿造：黑客版 墨西哥城",
    "organizer": "BUILDERS & BREWS、TAVILY EVENTS、CHRISTOPHER MARTINEZ",
@@ -6877,7 +6826,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "lumaevt-RmfbGzaEyvyN6I9",
    "name": "戴尔x英伟达黑客松 / 戴尔Pro Max本地AI与GB10 -- 华盛顿特区",
    "organizer": "BUILDERBASE HACKATHONS、BUILDERBASE、SEAN CHIU",
@@ -7074,7 +7023,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "lumaevt-Sx37ELArSy03kWC",
    "name": "海拔实验室黑客马拉松 | 2027犹他科技周",
    "organizer": "PERSONAL、ALTITUDE LAB、KAPIL SHARMA、CARMEN KIVISILD、DANIEL RODRIGUEZ-GRANROSE",
@@ -7500,7 +7449,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "lumaevt-YJ67macieIllYMo",
    "name": "第一层：3D打印黑客松",
    "organizer": "LOCALHOST:NYC、SOMYA GUPTA、OLIVIA IARMAK、CELIA DAVIS",
@@ -8964,7 +8913,7 @@
    "start": "2026-12-31",
    "deadline": null,
    "end": "2027-01-02",
-   "signup": "upcoming",
+   "signup": "open",
    "description": "",
    "sources": [
     {
@@ -9707,7 +9656,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "lumaevt-rjhFNuDO0RSp32I",
    "name": "建造之夜：AI社区与氛围编码网络展示——欢迎所有技能水平",
    "organizer": "CTRL+ALT+CREATE LIVE: AI / VIBE CODING MEETUPS FOR EVERYONE、CHRIS PIRILLO",
@@ -10270,7 +10219,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "lumaevt-wy08C6VTxygdTK7",
    "name": "清河科技聚会 - TIQC黑客马拉松",
    "organizer": "TECH INCUBATOR AT QUEENS COLLEGE EVENTS、TECH INCUBATOR AT QUEENS COLLEGE",
@@ -10903,7 +10852,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "unstop1782514",
    "name": "CMR黑客松4.0",
    "organizer": null,
@@ -11634,7 +11583,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "unstop1847928",
    "name": "英格尼乌姆PRAGYAN'27 - 硬件黑客松",
    "organizer": null,
@@ -11751,31 +11700,6 @@
    ]
   },
   {
-   "detail": "# 神经库：黑盒机器学习挑战 | 神经枢纽'27\n\n## 1. 比赛简介\n神经库：黑盒机器学习挑战是一个基于机器学习的预测建模竞赛，由D.Y. Patil Ramrao Adik Institute of Technology (RAIT)主办。该比赛旨在提供一个平台，让参赛者展示他们的分析思维、技术熟练度和实用的机器学习技能。参赛者将分析一个不熟悉的数据库，并开发能够生成准确预测的模型。\n\n**背景**：\n- 比赛背景是机器学习领域，特别是黑盒预测建模。\n- 目的是评估参赛者开发有效预测解决方案的能力。\n\n**主要内容**：\n- 参赛者需要使用提供的数据，揭示隐藏的模式。\n- 进行数据预处理和特征工程。\n- 构建和优化机器学习模型。\n\n## 2. 时间安排\n- **注册截止日期**：2026年12月31日，上午10:30\n\n## 3. 奖金\n- **奖金池**：₹8,000 现金\n- **冠军**：₹4,000 现金 + 证书\n- **亚军**：₹3,000 现金 + 证书\n- **季军**：证书 + 奖杯\n- **参与证书**：所有参与者都将获得参与证书\n\n## 4. 要求\n- **团队规模**：1 - 2 名成员\n- **资格要求**：本科生、研究生、工程学生、管理、艺术、商业、科学及其他领域的学生均可参加。\n\n## 5. 重要细节\n- **活动流程**：\n  - 筛选轮：提交团队简历用于筛选，说明团队资格和比赛所需的技能集。\n  - 比赛期间，参赛者将根据在整个挑战期间保持不可访问的隐藏测试数据集进行评估。\n- **提交内容**：参赛者需要提交他们的机器学习模型和预测结果。\n- **评分标准**：根据模型的准确性和效率进行评分。",
-   "id": "unstop1880095",
-   "name": "神经宝库：黑盒机器学习挑战 | 神经枢纽'27",
-   "organizer": null,
-   "official_url": "https://unstop.com/hackathons/neural-vault-the-black-box-ml-challenge-neural-nexus27-neural-nexus27-the-ai-bootcamp-dy-patil-ramrao-adik-in-1880095",
-   "type": "黑客松",
-   "tags": [
-    "机器学习/AI",
-    "计算机视觉"
-   ],
-   "city": "印度，IN",
-   "prize": "¥600",
-   "start": "2026-12-23",
-   "deadline": null,
-   "end": "2027-01-01",
-   "signup": "open",
-   "description": "《神经宝库：黑盒机器学习挑战》是由纳西克D.Y.帕蒂尔拉姆劳阿迪克理工学院（RAIT）主办的基于机器学习的预测建模竞赛。两名参赛者的团队将被挑战分析一个不熟悉的数据库，并开发能够生成准确预测的模型。该竞赛旨在评估参赛者开发有效预测解决方案的能力，提交作品将根据隐藏的测试数据集进行评估。活动面向本科生、研究生、工程学生以及来自管理、艺术、商业、科学和其他学科的学生开放。注册截止日期为2026年12月31日，奖金池包括8000卢比现金奖、证书和奖杯。",
-   "sources": [
-    {
-     "name": "AI赛事通",
-     "url": "https://www.competehub.dev/zh/competitions/unstop1880095"
-    }
-   ]
-  },
-  {
    "detail": "# UNBound 1.0：24小时黑客马拉松\n\n## 1. 比赛简介\nUNBound 1.0 是由 Mozilla Firefox 俱乐部 VIT Bhopal 举办的 24 小时黑客马拉松。该活动旨在提供一个平台，让学生们展示他们的创新能力和编程技能。比赛没有特定的问题陈述，参与者可以自由选择他们想要构建的项目。\n\n**背景**：随着科技的发展，编程和黑客马拉松已成为培养学生创新思维和实践能力的重要方式。UNBound 1.0 旨在激发学生的创造力，并为他们提供一个展示才华的舞台。\n\n**目的**：\n- 鼓励学生创新和编程技能。\n- 促进跨学科合作。\n- 提供一个实践平台，让学生将理论知识应用于实际项目中。\n\n**主要内容**：\n- 24 小时不间断的黑客马拉松。\n- 参与者可以自由选择项目主题。\n- 提供丰富的奖品和奖金。\n\n## 2. 时间安排\n- **日期**：2027年1月2日\n- **时间**：下午3:00 至 1月3日下午3:00\n- **地点**：VIT Bhopal大学，博帕尔-印多尔高速公路，科特里卡拉恩，谢霍尔，马哈拉施特拉邦466114，博帕尔，马哈拉施特拉邦，印度\n\n## 3. 奖金\n- **总奖金池**：16万卢比AI积分\n- **所有注册的参与者**：1个月的ElevenLabs Creator，价值22美元。\n- **获胜者**：\n  - 3个月的ElevenLabs Pro（价值297美元）和3个月的ElevenLabs Scale（价值897美元）。\n  - SSOJet商业许可证，每年价值948美元。\n  - ElevenLabs赛道奖。\n  - GitHub和AWS礼品，如贴纸、书籍和T恤。\n\n## 4. 要求\n- **团队规模**：1 - 6人\n- **参与者资格**：本科生、研究生、工程学生、管理、艺术、商业、科学、法律、医学等领域的学生均可参加。\n\n## 5. 重要细节\n- **注册截止日期**：2026年12月31日\n- **注册费**：150卢比\n- **联系方式**：向组织者发送查询\n- **更多信息**：请访问比赛官网或联系组织者获取更多信息。",
    "id": "unstop1882095",
    "name": "UNBound 1.0：24小时黑客马拉松",
@@ -11878,7 +11802,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "unstop1887398",
    "name": "VibeX 2.0 – 感应编码黑客松 | 校园谷歌开发者小组",
    "organizer": null,
@@ -11904,7 +11828,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "urls1bb7b401178996e63ecbbca30ed57b04",
    "name": "盐城黑客松",
    "organizer": "OPENCSG（开放传神）×盐东方产业投资集团有限公司",
@@ -12008,7 +11932,7 @@
    ]
   },
   {
-   "detail": "$14",
+   "detail": "$19",
    "id": "urlscb7e1ddf89ff51f8d301090c1aa0a626",
    "name": "AI4S黑客松",
    "organizer": "新物种SINOVUM联合主办",
@@ -12032,7 +11956,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "urlse0d4b087ddff11e7a8c76e66adf6c78b",
    "name": "最高5000元！邹城这场大赛即将开始报名！",
    "organizer": "中共邹城市委宣传部、邹城市文化和旅游局、邹城市融媒体中心",
@@ -12057,7 +11981,7 @@
    ]
   },
   {
-   "detail": "$19",
+   "detail": "$14",
    "id": "urlse17ecf729ad6f64a56706838d14088bf",
    "name": "TikTok全球AI创作大赛",
    "organizer": "TIKTOK",
